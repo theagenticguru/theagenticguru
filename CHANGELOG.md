@@ -1,22 +1,49 @@
 # Changelog
 
-This log highlights changes to Agentic Guru by date, starting in December 2026.
+All notable changes to TheAgenticGuru will be
+documented in this file.
 
-## Unreleased
+## [Unreleased]
 
-- Clarified licensing for code (MIT) and educational content (CC BY 4.0),
-  excluding the project name, logos and visual brand assets from both grants.
-- Updated the contributor guide, About page and site footer.
+## [0.1.0] - 2026-12-20
 
-## 2026-12-20
+### Added
 
-- Reorganised navigation around Career Paths, Knowledge, Interview Prep,
-  and About.
-- Redesigned the homepage, header, and career cards with shared theme colours.
-- Made the author profile accessible directly from About and added links
-  to GitHub and LinkedIn.
+- Role-based career navigation.
+- Redesigned homepage and career cards.
+- Shared brand identity and theme colours.
+- Author and maintainer profile.
+- GitHub and LinkedIn profile links.
+- Pull request template.
 
-## 2026-12-16
 
-- Updated the GitHub Actions workflow that builds and deploys the MkDocs site
-  when changes reach `main`.
+### Changed
+
+- Reorganised navigation around Career Paths,
+  Knowledge, Interview Prep and About.
+- Updated the contributor guide, About page
+  and site footer.
+- Clarified licensing for source code (MIT)
+  and educational content (CC BY 4.0).
+- Excluded the project name, logos and visual
+  brand assets from both license grants.
+
+### Infrastructure
+
+- Updated GitHub organization and repository
+  names to theagenticguru.
+- Established automated GitHub Pages deployment
+  when changes reach main.
+
+### Development History
+
+#### 2026-12-20
+
+- Redesigned homepage, header and career cards.
+- Reorganised website navigation.
+- Improved author profile accessibility.
+
+#### 2026-12-16
+
+- Updated the GitHub Actions workflow for
+  building and deploying the MkDocs website.
