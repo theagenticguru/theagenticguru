@@ -1,4 +1,5 @@
 site_name: TheAgenticGuru
+site_url: https://theagenticguru.com
 
 site_description: >
   A practical guide to master Agentic AI Engineering and build your own Agentic AI applications.
@@ -7,7 +8,7 @@ site_description: >
 site_author: Arpan Saini
 
 repo_name: agentic-guru
-repo_url: https://github.com/agentic-ai-trace/agentic-guru
+repo_url: https://github.com/theagenticguru/theagenticguru
 
 copyright: >
   &copy; 2026 Arpan Saini · TheAgenticGuru<br>
