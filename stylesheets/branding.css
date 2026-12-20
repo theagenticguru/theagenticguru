@@ -1,0 +1,47 @@
+/* TheAgenticGuru brand-specific styling. Load after header.css. */
+:root {
+  --tag-logo-color: #075d62;
+  --tag-logo-color-dark: #91e2d8;
+}
+
+/* The existing Material header retains search and the mobile drawer. */
+.md-header__button.md-logo img {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* The dark symbol color is chosen for navy/dark surfaces. */
+[data-md-color-scheme="slate"] .md-header__button.md-logo img,
+.md-nav--primary .md-nav__title .md-logo img {
+  content: url("../assets/brand/logo-dark.svg");
+}
+
+.md-nav--primary .md-nav__title .md-logo img {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Optional two-color wordmark, if the header snippet is installed. */
+.tag-wordmark {
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  white-space: nowrap;
+}
+
+[data-md-color-scheme="default"] .tag-wordmark {
+  color: var(--tag-primary, #14263e);
+}
+
+[data-md-color-scheme="default"] .tag-wordmark-accent {
+  color: var(--tag-logo-color);
+}
+
+[data-md-color-scheme="slate"] .tag-wordmark {
+  color: #f4fafc;
+}
+
+[data-md-color-scheme="slate"] .tag-wordmark-accent {
+  color: var(--tag-logo-color-dark);
+}

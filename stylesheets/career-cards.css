@@ -1,0 +1,211 @@
+/* .md-typeset .grid.cards > ul > li {
+    position: relative;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.md-typeset .grid.cards > ul > li:has(.card-link):hover {
+    border-color: var(--tag-accent);
+    box-shadow: 0 4px 12px var(--tag-card-shadow);
+    cursor: pointer;
+}
+
+.card-link::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+} */
+
+/* Card layout */
+.md-typeset .career-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* Individual card */
+.md-typeset .career-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--tag-card-bg);
+    border: 1px solid var(--tag-border);
+    border-radius: 12px;
+    padding: 24px;
+    min-height: 220px;
+    color: var(--tag-text-primary);
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+/* Icon and status */
+.career-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.career-icon {
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    background: #e5f4f2;
+    color: var(--tag-accent);
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    font-family: monospace;
+}
+
+.career-status {
+    background: #eef2f5;
+    color: var(--tag-text-secondary);
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 0.65rem;
+    font-weight: 600;
+}
+
+.career-status.available {
+    background: #e5f4f2;
+    color: var(--tag-accent);
+}
+
+/* Card content */
+.md-typeset .career-card h3 {
+    margin: 0 0 10px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--tag-text-primary);
+}
+
+.md-typeset .career-card p {
+    margin: 0 0 24px;
+    color: var(--tag-text-secondary);
+    line-height: 1.6;
+}
+
+.career-action {
+    margin-top: auto;
+    font-size: 0.75rem;
+    color: var(--tag-text-secondary);
+}
+
+/* Available card */
+.md-typeset .career-card.is-available {
+    border-color: #71aaa7;
+}
+
+.is-available .career-action {
+    color: var(--tag-accent);
+    font-weight: 700;
+}
+
+.md-typeset .career-card.is-available:hover {
+    border-color: var(--tag-accent);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    transform: translateY(-3px);
+}
+
+.md-typeset .career-card:focus-visible {
+    outline: 2px solid var(--tag-accent);
+    outline-offset: 3px;
+}
+
+/* Tablet */
+@media (max-width: 1000px) {
+    .md-typeset .career-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .md-typeset .career-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* # support for dark mode */
+[data-md-color-scheme="slate"] .md-typeset .career-card {
+    background: #203b54;
+    border-color: #385364;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .career-card h3 {
+    color: #ffffff;
+}
+
+[data-md-color-scheme="slate"] .career-card p,
+[data-md-color-scheme="slate"] .career-action {
+    color: #c4d0dc;
+}
+
+[data-md-color-scheme="slate"] .is-available .career-action {
+    color: var(--tag-logo-color-dark);
+}
+
+
+/* Section width */
+.md-typeset .career-section {
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+/* Section heading */
+.career-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.md-typeset .career-section-header h2 {
+    font-size: 1.45rem;
+    font-weight: 800;
+    color: var(--tag-text-primary);
+    margin: 0 0 10px;
+}
+
+.md-typeset .career-section-header p {
+    color: var(--tag-text-secondary);
+    margin: 0;
+}
+
+.md-typeset .career-section-header a {
+    color: var(--tag-accent);
+    font-weight: 600;
+    font-size: 0.75rem;
+}
+
+/* Card sizing */
+.md-typeset .career-grid {
+    gap: 18px;
+    grid-auto-rows: 1fr;
+}
+
+.md-typeset .career-card {
+    box-sizing: border-box;
+    padding: 22px;
+    min-height: 210px;
+    border-radius: 12px;
+}
+
+.md-typeset .career-card h3 {
+    font-size: 0.95rem;
+    font-weight: 750;
+}
+
+.md-typeset .career-card p {
+    font-size: 0.8rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.career-icon {
+    width: 44px;
+    height: 44px;
+}
