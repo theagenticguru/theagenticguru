@@ -1,4 +1,5 @@
-site_name: agentic-guru
+site_name: TheAgenticGuru
+site_url: https://theagenticguru.com
 
 site_description: >
   A practical guide to master Agentic AI Engineering and build your own Agentic AI applications.
@@ -7,10 +8,13 @@ site_description: >
 site_author: Arpan Saini
 
 repo_name: agentic-guru
-repo_url: https://github.com/agentic-ai-trace/agentic-guru
+repo_url: https://github.com/theagenticguru/theagenticguru
 
 copyright: >
-  Copyright &copy; 2026 Arpan Saini
+  &copy; 2026 Arpan Saini · TheAgenticGuru<br>
+  Code licensed under <a href="https://opensource.org/license/mit">MIT</a> ·
+  Educational content licensed under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><br>
+  An independent, free educational initiative.
 
 extra:
   social:
@@ -21,6 +25,8 @@ extra:
 theme:
   name: material
   custom_dir: overrides
+  logo: assets/brand/logo.svg
+  favicon: assets/brand/favicon.svg
 
   language: en
 
@@ -71,8 +77,13 @@ plugins:
   - awesome-nav
 
 extra_css:
+  - stylesheets/theme.css 
   - stylesheets/question-list.css
   - stylesheets/page-navigation.css
+  - stylesheets/career-cards.css
+  - stylesheets/home.css
+  - stylesheets/header.css
+  - stylesheets/branding.css
 
 markdown_extensions:
   - admonition

@@ -1,0 +1,120 @@
+.md-typeset .hero {
+    background: var(--tag-hero-bg);
+    padding: 48px;
+    border-radius: 12px;
+    margin-bottom: 40px;
+}
+
+.md-typeset .hero h1 {
+    font-size: 2.6rem;
+    font-weight: 800;
+    color: var(--tag-text-primary);
+    margin-bottom: 20px;
+}
+
+.md-typeset .hero p {
+    font-size: 1.1rem;
+    color: var(--tag-text-secondary);
+    margin-bottom: 24px;
+}
+
+.md-typeset .hero-button {
+    display: inline-block;
+    background: var(--tag-accent);
+    color: var(--tag-button-text);
+    padding: 12px 20px;
+    border-radius: 6px;
+    margin: 5px;
+    font-weight: 600;
+}
+
+.md-typeset .hero-button.secondary {
+    background: transparent;
+    color: var(--tag-accent);
+    border: 1px solid var(--tag-accent);
+}
+
+@media (max-width: 600px) {
+    .md-typeset .hero {
+        padding: 24px;
+    }
+
+    .md-typeset .hero h1 {
+        font-size: 1.8rem;
+    }
+}
+
+/* Homepage body background */
+body[data-md-color-scheme="default"]:has(.hero) .md-main {
+    background: var(--tag-body-bg);
+}
+
+/* Remove space between header and hero */
+body:has(.hero) .md-main__inner {
+    margin-top: 0;
+}
+
+body:has(.hero) .md-content__inner {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+body:has(.hero) .md-content__inner::before {
+    display: none;
+}
+
+/* Full-width hero background */
+.md-typeset .hero {
+    background: var(--tag-hero-bg);
+    border-radius: 0;
+    box-shadow: 0 0 0 100vmax var(--tag-hero-bg);
+    clip-path: inset(0 -100vmax);
+}
+
+/* White career cards */
+body[data-md-color-scheme="default"]:has(.hero)
+.md-typeset .grid.cards > ul > li {
+    background: var(--tag-card-bg);
+}
+
+.md-typeset .hero {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-visual img {
+    display: block;
+    width: 100%;
+    max-width: 460px;
+    height: auto;
+    margin: auto;
+}
+
+/* Responsive mobile layout */
+@media (max-width: 768px) {
+    .md-typeset .hero {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .hero-visual img {
+        max-width: 280px;
+    }
+}
+
+.md-typeset .hero {
+    padding: 28px 0;
+    gap: 32px;
+    margin-bottom: 28px;
+}
+
+.md-typeset .hero h1 {
+    margin-top: 0;
+    line-height: 1.2;
+}
+
+.hero-visual img {
+    max-width: 340px;
+}
