@@ -109,7 +109,7 @@ hide:
       <path d="M4.5 21a7.5 7.5 0 0 1 15 0"/>
     </svg>
     <div>
-      <p class="author-role">FOUNDER &amp; LEAD MAINTAINER</p>
+      <p class="author-role">AUTHOR &amp; MAINTAINER</p>
       <h1>Arpan Saini</h1>
       <p>Data Science &amp; AI Professional</p>
       <p class="author-mission">Building open educational resources for the next generation of AI engineers.</p>
@@ -147,3 +147,5 @@ hide:
     <span role="listitem">AI Architecture</span>
   </div>
 </div>
+
+TheAgenticGuru is an independent, community-driven educational initiative created and maintained by Arpan Saini. All resources are freely accessible. The content reflects my personal learning and experience. It does not represent the views of any employer or affiliated organization.
