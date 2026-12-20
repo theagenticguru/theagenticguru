@@ -1,54 +1,157 @@
 ---
-title: Home
 hide:
+  - navigation
   - toc
 ---
 
+<section class="hero">
 
-# Python for Agentic AI
+    <div class="hero-content">
 
+        <h1>Build the skills.<br>
+            Master the interview.</h1>
 
-**Master Python. Build intelligent systems. Engineer with confidence.**
+        <p>
+            Structured learning paths, practical engineering
+            concepts and interview preparation for AI professionals.
+        </p>
 
-A practical learning and interview preparation guide for developers, data scientists and aspiring AI engineers — from Python fundamentals to agentic AI systems.
+        <a href="roles/ai-engineer/" class="hero-button">
+            Explore AI Engineer
+        </a>
 
-<hr>
+        <a href="interview/" class="hero-button secondary">
+            Interview Preparation
+        </a>
 
-<h2 style="font-size: 1.5rem; font-weight: 600;
-             color: var(--md-default-fg-color);">
-    An experience-driven approach
-  </h2>
-
-<div style="display: flex; gap: 15px; margin-bottom: 20px;">
-    <span style="color: #009688; font-size: 1.3rem;">✓</span>
-    <div>
-      <strong style="font-size: 1.1rem;">Understand</strong>
-      <p style="margin: 5px 0; color: var(--md-default-fg-color--light);">
-        Build a strong conceptual foundation.
-      </p>
     </div>
-  </div>
 
-<div style="display: flex; gap: 15px; margin-bottom: 20px;">
-    <span style="color: #009688; font-size: 1.3rem;">✓</span>
-    <div>
-      <strong style="font-size: 1.1rem;">Implement</strong>
-      <p style="margin: 5px 0; color: var(--md-default-fg-color--light);">
-        Apply concepts through practical examples.
-      </p>
+    <div class="hero-visual">
+        <img src="assets/brand/hero-illustration.png"
+             alt="AI engineering and continuous learning">
     </div>
-  </div>
 
-<div style="display: flex; gap: 15px; margin-bottom: 20px;">
-    <span style="color: #009688; font-size: 1.3rem;">✓</span>
-    <div>
-      <strong style="font-size: 1.1rem;">Master</strong>
-      <p style="margin: 5px 0; color: var(--md-default-fg-color--light);">
-        Capture mistakes, solutions and interview insights.
-      </p>
+</section>
+
+
+<section class="career-section">
+
+    <div class="career-section-header">
+
+        <div>
+            <h2>Choose your career path</h2>
+            <p>Learn in a sequence designed around your target role.</p>
+        </div>
+
+        <a href="roles/">View all career paths</a>
+
     </div>
-  </div>
 
-<section style="padding: 15px 0;">
+    <div class="career-grid">
+
+        <!-- AI Engineer -->
+
+        <a href="roles/ai-engineer/"
+           class="career-card is-available">
+
+            <div class="career-card-top">
+                <span class="career-icon">ai</span>
+                <span class="career-status available">Available</span>
+            </div>
+
+            <h3>AI Engineer</h3>
+
+            <p>Python, APIs, LLMs, RAG and production AI systems.</p>
+
+            <span class="career-action">Explore learning path</span>
+
+        </a>
+
+        <!-- Agentic AI Engineer -->
+
+        <div class="career-card">
+
+            <div class="career-card-top">
+                <span class="career-icon">◎</span>
+                <span class="career-status">Planned</span>
+            </div>
+
+            <h3>Agentic AI Engineer</h3>
+
+            <p>Tools, orchestration, agent workflows and evaluation.</p>
+
+            <span class="career-action">Curriculum in development</span>
+
+        </div>
+
+        <!-- Machine Learning Engineer -->
+
+        <div class="career-card">
+
+            <div class="career-card-top">
+                <span class="career-icon">ML</span>
+                <span class="career-status">Planned</span>
+            </div>
+
+            <h3>Machine Learning Engineer</h3>
+
+            <p>Training, deployment, model performance and MLOps.</p>
+
+            <span class="career-action">Curriculum in development</span>
+
+        </div>
+
+        <!-- Data Scientist -->
+
+        <div class="career-card">
+
+            <div class="career-card-top">
+                <span class="career-icon">DS</span>
+                <span class="career-status">Planned</span>
+            </div>
+
+            <h3>Data Scientist</h3>
+
+            <p>Statistics, machine learning and experimentation.</p>
+
+            <span class="career-action">Curriculum in development</span>
+
+        </div>
+
+        <!-- AI Solution Architect -->
+
+        <div class="career-card">
+
+            <div class="career-card-top">
+                <span class="career-icon">◇</span>
+                <span class="career-status">Planned</span>
+            </div>
+
+            <h3>AI Solution Architect</h3>
+
+            <p>Scalable, secure and reliable AI architecture.</p>
+
+            <span class="career-action">Curriculum in development</span>
+
+        </div>
+
+        <!-- LLMOps Engineer -->
+
+        <div class="career-card">
+
+            <div class="career-card-top">
+                <span class="career-icon">Ops</span>
+                <span class="career-status">Planned</span>
+            </div>
+
+            <h3>LLMOps Engineer</h3>
+
+            <p>AI infrastructure, monitoring and operations.</p>
+
+            <span class="career-action">Curriculum in development</span>
+
+        </div>
+
+    </div>
 
 </section>

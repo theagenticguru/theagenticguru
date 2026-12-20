@@ -1,157 +1,149 @@
 ---
 title: About Author
 hide:
+  - navigation
   - toc
 ---
 
-<div style="padding: 20px 0;">
+<style>
+.md-typeset .author-card {
+  --heading: var(--tag-text-primary);
+  --accent: var(--tag-accent);
+  --divider: var(--tag-border);
+  --surface: var(--tag-body-bg);
+  --tint: color-mix(in srgb, var(--accent) 8%, var(--surface));
+  background: var(--surface);
+  color: var(--tag-text-secondary);
+  border-radius: .8rem;
+  padding: .8rem;
+  font-size: .8rem;
+}
+[data-md-color-scheme="slate"] .author-card {
+  --heading: var(--md-default-fg-color);
+  --accent: var(--tag-logo-color-dark);
+  --divider: var(--md-default-fg-color--lightest);
+  --surface: var(--md-code-bg-color);
+  color: var(--md-default-fg-color--light);
+}
+.author-card .author-intro {
+  display: flex;
+  gap: .8rem;
+}
+.author-card .author-avatar {
+  flex: none;
+  width: 4.4rem;
+  height: 4.4rem;
+  padding: 1.4rem;
+  border-radius: 50%;
+  background: var(--tint);
+  color: var(--accent);
+}
+.author-card :is(h1, h2, strong) {
+  margin: 0;
+  color: var(--heading);
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: normal;
+}
+.author-card p { margin: .2rem 0 0; }
+.author-card .author-role {
+  margin: 0 0 .2rem;
+  font-size: .6rem;
+  font-weight: 600;
+  letter-spacing: .03em;
+  color: var(--accent);
+}
+.author-card .author-mission,
+.author-card .author-links,
+.author-card .author-stats,
+.author-card .author-interests { font-size: .7rem; }
+.author-card .author-links {
+  display: flex;
+  gap: .8rem;
+  margin-top: .1rem;
+}
+.author-card .author-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: .2rem;
+  color: var(--accent);
+  font-weight: 500;
+}
+.author-card .author-links a:hover { text-decoration: underline; }
+.author-card .author-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: .6rem;
+  margin: 1.2rem 0;
+  padding: 1rem 0;
+  border-block: 1px solid var(--divider);
+  color: var(--md-default-fg-color--light);
+}
+.author-card strong { display: block; }
+.author-card h2 { font-size: .9rem; margin: 1rem 0 .8rem; }
+.author-card .author-interests {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  margin: 0;
+  list-style: none;
+}
+.author-card .author-interests > span {
+  flex: 0 0 auto;
+  margin: 0;
+  padding: .33rem .4rem;
+  border-radius: .4rem;
+  background: var(--tint);
+  color: var(--accent);
+}
+@media (max-width: 36em) {
+  .author-card .author-intro { flex-direction: column; }
+  .author-card .author-stats { grid-template-columns: 1fr; }
+}
+</style>
 
-  <p style="color: var(--md-primary-fg-color);
-            font-weight: 600;
-            letter-spacing: 1.5px;">
-    MEET THE AUTHOR
-  </p>
-
-  <h1 style="font-size: 2.2rem; font-weight: 700;
-             color: var(--md-default-fg-color);">
-    Arpan Saini
-  </h1>
-
-  <p style="font-size: 1.2rem; font-weight: 600;
-            color: var(--md-primary-fg-color);">
-    Data Science &amp; AI Professional
-  </p>
-
-  <p style="color: var(--md-default-fg-color--light);">
-    Technology · Engineering · Continuous Learning
-  </p>
-
-</div>
-
-<hr>
-
-<div style="display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-            gap: 20px; padding: 20px 0;">
-
-  <div>
-    <strong style="font-size: 1.8rem;
-                   color: var(--md-primary-fg-color);">
-      14+
-    </strong>
-    <p>Years of professional experience</p>
+<div class="author-card">
+  <div class="author-intro">
+    <svg class="author-avatar" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <circle cx="12" cy="7" r="4"/>
+      <path d="M4.5 21a7.5 7.5 0 0 1 15 0"/>
+    </svg>
+    <div>
+      <p class="author-role">FOUNDER &amp; LEAD MAINTAINER</p>
+      <h1>Arpan Saini</h1>
+      <p>Data Science &amp; AI Professional</p>
+      <p class="author-mission">Building open educational resources for the next generation of AI engineers.</p>
+      <div class="author-links">
+        <a href="https://github.com/arpansaini21" target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 22v-4c0-1 .3-1.6 1-2-4.5-.5-7-2.5-7-7 0-1.5.5-2.6 1.5-3.6C4 4 4.2 2.8 4.6 2c1.6 0 3 .8 4 1.5a13 13 0 0 1 6.8 0C16.4 2.8 17.8 2 19.4 2c.4.8.6 2 .1 3.4C20.5 6.4 21 7.5 21 9c0 4.5-2.5 6.5-7 7 .7.4 1 1 1 2v4M9 19c-6 2-4-3-7-3"/>
+          </svg>
+          GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/arpan-saini-343a7243" target="_blank" rel="noopener noreferrer" aria-label="Arpan Saini on LinkedIn">
+          <svg aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="4" cy="4" r="2"/>
+            <path d="M2 9h4v13H2zM10 9h4v2a4 4 0 0 1 8 2v9h-4v-7a2 2 0 0 0-4 0v7h-4z"/>
+          </svg>
+          LinkedIn
+        </a>
+      </div>
+    </div>
   </div>
-
-  <div>
-    <strong style="font-size: 1.8rem;
-                   color: var(--md-primary-fg-color);">
-      AI &amp; ML
-    </strong>
-    <p>Professional expertise</p>
+  <div class="author-stats">
+    <div><strong>14+</strong>Years of professional experience</div>
+    <div><strong>AI &amp; ML</strong>Professional expertise</div>
+    <div><strong>100%</strong>Commitment to free learning</div>
   </div>
-
-  <div>
-    <strong style="font-size: 1.8rem;
-                   color: var(--md-primary-fg-color);">
-      100%
-    </strong>
-    <p>Open learning</p>
+  <h2>Why I started TheAgenticGuru</h2>
+  <p>I started TheAgenticGuru to bridge the gap between theoretical knowledge, practical AI engineering and technical interview preparation.</p>
+  <h2>Areas of interest</h2>
+  <div class="author-interests" role="list">
+    <span role="listitem">Agentic AI</span>
+    <span role="listitem">Machine Learning</span>
+    <span role="listitem">AI Engineering</span>
+    <span role="listitem">System Design</span>
+    <span role="listitem">Python</span>
+    <span role="listitem">AI Architecture</span>
   </div>
-
 </div>
-
-<hr>
-
-## **Professional Background**
-
-I am a technology professional with over 14 years of
-experience across data science, machine learning,
-product analytics and enterprise solutions.
-
-Throughout my professional journey, I have focused on
-solving complex business problems through data,
-technology, automation and analytical innovation.
-
-My current learning focus is modern AI engineering,
-software architecture and the development of
-intelligent agentic systems.
-
-## **Areas of Expertise & Interest**
-
-<div style="display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-            padding: 15px 0;">
-
-  <span style="padding: 8px 14px;">Python</span>
-
-  <span style="padding: 8px 14px;">Data Science</span>
-
-  <span style="padding: 8px 14px;">Machine Learning</span>
-
-  <span style="padding: 8px 14px;">Product Analytics</span>
-
-  <span style="padding: 8px 14px;">Enterprise Automation</span>
-
-  <span style="padding: 8px 14px;">Solution Architecture</span>
-
-  <span style="padding: 8px 14px;">Large Language Models</span>
-
-  <span style="padding: 8px 14px;">Agentic AI</span>
-
-  <span style="padding: 8px 14px;">Software Engineering</span>
-
-</div>
-
-<hr>
-
-## Why I Created This Knowledge Base
-
-Python for Agentic AI is an initiative to document
-my continuous learning journey and share practical
-engineering knowledge with the developer community.
-
-Rather than simply documenting theoretical concepts,
-this platform focuses on:
-
-- Hands-on technical implementation.
-- Real-world problem-solving.
-- Technical interview preparation.
-- Engineering decisions and trade-offs.
-- Lessons learned from mistakes and experimentation.
-- Building maintainable and scalable AI applications.
-
-## My Learning Philosophy
-
-<div style="border-left: 4px solid var(--md-primary-fg-color);
-            padding: 15px 20px;
-            background: var(--md-code-bg-color);
-            border-radius: 4px;">
-
-  <strong>
-    Understand deeply. Build practically.
-    Share openly. Never stop learning.
-  </strong>
-
-</div>
-
-## Long-Term Vision
-
-My goal is to build a comprehensive, experience-driven
-engineering knowledge base that helps professionals
-strengthen their technical foundations and transition
-toward modern AI engineering.
-
-This documentation will continue to evolve as I explore
-new technologies, solve engineering challenges and
-develop practical AI applications.
-
-## Connect With Me
-
-- [GitHub](https://github.com/arpansaini21)
-
----
-
-*This is an independent educational initiative.
-The views and content presented here are personal
-and do not represent any employer or organization.*

@@ -1,4 +1,4 @@
-site_name: agentic-guru
+site_name: TheAgenticGuru
 
 site_description: >
   A practical guide to master Agentic AI Engineering and build your own Agentic AI applications.
@@ -21,6 +21,8 @@ extra:
 theme:
   name: material
   custom_dir: overrides
+  logo: assets/brand/logo.svg
+  favicon: assets/brand/favicon.svg
 
   language: en
 
@@ -71,8 +73,13 @@ plugins:
   - awesome-nav
 
 extra_css:
+  - stylesheets/theme.css 
   - stylesheets/question-list.css
   - stylesheets/page-navigation.css
+  - stylesheets/career-cards.css
+  - stylesheets/home.css
+  - stylesheets/header.css
+  - stylesheets/branding.css
 
 markdown_extensions:
   - admonition

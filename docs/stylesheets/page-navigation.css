@@ -12,8 +12,8 @@
   display: block;
   padding: 0.35rem 0.5rem;
   border-radius: 0.2rem;
-  background-color: #1565c0;
-  color: #fff;
+  background-color: var(--tag-nav-bg);
+  color: var(--tag-button-text);
   overflow-wrap: anywhere;
 }
 
@@ -21,8 +21,8 @@
 .page-navigation a:focus-visible,
 .md-typeset .page-navigation a:hover,
 .md-typeset .page-navigation a:focus-visible {
-  background-color: #0d47a1;
-  color: #fff;
+  background-color: var(--tag-nav-hover-bg);
+  color: var(--tag-button-text);
 }
 
 .page-navigation a span {
