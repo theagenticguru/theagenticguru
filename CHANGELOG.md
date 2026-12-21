@@ -5,6 +5,13 @@ documented in this file.
 
 ## [Unreleased]
 
+### Added
+- Structured GitHub bug report template to standardize issue reporting and triage.
+- pull request template is added for auto detection
+- CNAME bug fix, website won't crash after every merge
+- Github name is fixed on the website
+
+
 ## [0.1.0] - 2026-12-20
 
 ### Added
