@@ -10,6 +10,21 @@ documented in this file.
 - pull request template is added for auto detection
 - CNAME bug fix, website won't crash after every merge
 - Github name is fixed on the website
+- Integrated Google Analytics 4 for website traffic and user engagement measurement.
+- Added opt-in cookie consent for Google Analytics and GitHub repository statistics.
+- Added cookie settings and Privacy Policy links to the Website Footer. 
+
+
+### Changed
+- Updated the Privacy Policy to disclose analytics
+- Separated development and production MkDocs configurations.
+- Updated GitHub Actions to deploy using the production configuration.
+  
+
+### Security
+- Disabled optional analytics and GitHub repository  statistics by default to respect visitor privacy.
+ 
+
 
 
 ## [0.1.0] - 2026-12-20

@@ -1,0 +1,32 @@
+INHERIT: mkdocs.yml
+
+extra:
+  analytics:
+    provider: google
+    property: G-NRM12WFC7G
+
+  consent:
+    title: Cookie consent
+    description: >-
+      We use optional analytics cookies to understand
+      how visitors use our educational content and
+      improve the learning experience.
+    cookies:
+      analytics:
+        name: Google Analytics
+        checked: false
+      github:
+        name: GitHub Repository Statistics
+        checked: false
+    actions:
+      - accept
+      - reject
+      - manage
+
+copyright: >
+  &copy; 2026 Arpan Saini · TheAgenticGuru<br>
+  Code licensed under <a href="https://opensource.org/license/mit">MIT</a> ·
+  Educational content licensed under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><br>
+  An independent, free educational initiative.<br>
+  <a href="/welcome/privacy/">Privacy Policy</a> ·
+  <a href="#__consent">Cookie Settings</a>
