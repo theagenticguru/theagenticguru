@@ -43,5 +43,5 @@ jobs:
         run: uv sync --locked
 
       - name: Build and deploy website
-        run: uv run mkdocs gh-deploy --strict
+        run: uv run mkdocs gh-deploy --strict -f mkdocs.production.yml
 
