@@ -5,6 +5,8 @@ documented in this file.
 
 ## [Unreleased]
 
+
+## [0.2.0] - 2026-12-23
 ### Added
 - Structured GitHub bug report template to standardize issue reporting and triage.
 - pull request template is added for auto detection
@@ -43,7 +45,6 @@ documented in this file.
 
 
 ## [0.1.0] - 2026-12-20
-
 ### Added
 
 - Role-based career navigation.
