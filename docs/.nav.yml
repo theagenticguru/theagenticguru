@@ -6,9 +6,12 @@ nav:
       - roles/index.md
       - AI Engineer: roles/ai-engineer/index.md
 
+
   - Knowledge:
       - learn/index.md
-      - Python Engineering: learn/python/index.md
+      - Python Engineering:
+          - learn/python/index.md
+          - Composition: learn/python/composition.md
 
   - Interview Prep:
       - Overview: interview/index.md
