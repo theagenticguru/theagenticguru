@@ -1,0 +1,278 @@
+[data-md-color-scheme="default"]:has(.contribute-overview) .md-main {
+    background: var(--tag-body-bg);
+}
+
+:is(.contribute-overview, .article-guide, .contribute-resources) {
+    --icon-bg: var(--tag-hero-bg);
+    --icon-fg: var(--tag-accent);
+}
+
+[data-md-color-scheme="slate"] :is(.contribute-overview, .article-guide, .contribute-resources) {
+    --tag-card-bg: var(--md-code-bg-color);
+    --tag-border: var(--md-default-fg-color--lightest);
+    --tag-text-primary: var(--md-default-fg-color);
+    --tag-text-secondary: var(--md-default-fg-color--light);
+    --icon-bg: #75ded81a;
+    --icon-fg: #75ded8;
+}
+
+.md-typeset :is(.contribute-overview, .contribute-resources) h2 {
+    margin: 1.4rem 0 1rem;
+    color: var(--tag-text-primary);
+    font-size: 1.45em;
+    font-weight: 700;
+}
+
+.md-typeset .contribute-overview :is(ul, ol) {
+    display: grid;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.md-typeset .contribute-overview :is(ul, ol) > li {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    color: var(--tag-text-primary);
+}
+
+.contribute-cards ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.md-typeset .contribute-cards ul > li {
+    background: var(--tag-card-bg);
+    border: 1px solid var(--tag-border);
+    border-radius: 16px;
+    padding: 1rem;
+    transition: border-color .2s, box-shadow .2s;
+}
+
+.md-typeset .contribute-cards li:is(:hover, :focus-within) {
+    border-color: var(--icon-fg);
+    box-shadow: 0 4px 12px var(--tag-card-shadow);
+}
+
+.contribute-cards li p {
+    margin: 0;
+    color: var(--tag-text-secondary);
+}
+
+.contribute-cards li p + p {
+    margin-top: .55rem;
+}
+
+.contribute-cards strong {
+    color: var(--tag-text-primary);
+    font-size: 1.15em;
+}
+
+.md-typeset .contribute-cards a:not([class]) {
+    text-decoration: none;
+}
+
+.md-typeset .contribute-cards a:not([class]):hover {
+    text-decoration: underline;
+}
+
+.md-typeset .contribute-overview .twemoji {
+    display: grid;
+    place-items: center;
+    width: 2.8em;
+    height: 2.8em;
+    margin-bottom: .65em;
+    background: var(--icon-bg);
+    color: var(--icon-fg);
+    border-radius: 12px;
+}
+
+.md-typeset .contribute-overview .twemoji svg {
+    width: 1.45em;
+    height: 1.45em;
+}
+
+.contribute-steps ol {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.md-typeset .contribute-steps ol > li,
+.md-typeset .article-guide {
+    background: var(--tag-card-bg);
+    border: 1px solid var(--tag-border);
+    border-radius: 12px;
+    padding: 1.25em 1em;
+}
+
+.contribute-steps li::before {
+    content: counter(list-item);
+    display: grid;
+    place-items: center;
+    width: 2.2em;
+    height: 2.2em;
+    margin-bottom: .85em;
+    border-radius: 50%;
+    background: var(--icon-bg);
+    color: var(--icon-fg);
+    font-weight: 700;
+}
+
+.md-typeset .contribute-steps li p {
+    margin: 0;
+}
+
+.md-typeset .contribute-steps li p + p {
+    margin-top: .4em;
+    color: var(--tag-text-secondary);
+    font-size: .95em;
+}
+
+.md-typeset .article-guide {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(15em, 27%);
+    align-items: start;
+    gap: 2em;
+    margin-block: 2.75em;
+    padding: clamp(1em, 3vw, 2em);
+    color: var(--tag-text-primary);
+    box-shadow: 0 8px 28px rgb(20 38 62 / 4%);
+}
+
+.md-typeset .article-guide :is(h2, h3) {
+    margin: 0 0 .65em;
+    color: inherit;
+    font-weight: 700;
+}
+
+.md-typeset .article-guide p {
+    margin: 0;
+    color: var(--tag-text-secondary);
+}
+
+.md-typeset .article-guide ol {
+    margin: 1.25em 0 0;
+}
+
+.article-guide li::marker {
+    color: var(--icon-fg);
+    font-weight: 700;
+}
+
+.article-guide a {
+    font-weight: 700;
+}
+
+.article-actions {
+    background: var(--icon-bg);
+    padding: 1.25em;
+    border-radius: 10px;
+    font-size: .95em;
+}
+
+.article-actions p:last-child {
+    display: grid;
+    gap: .65em;
+    margin-top: 1.8em;
+}
+
+.md-typeset .article-actions .md-button {
+    padding: .7em .45em;
+    text-align: center;
+    border: 1px solid var(--icon-fg);
+    border-radius: 8px;
+    background: var(--tag-card-bg);
+    color: var(--icon-fg);
+}
+
+.md-typeset .article-actions .md-button--primary {
+    background: var(--icon-fg);
+    color: var(--tag-card-bg);
+}
+
+.article-actions .md-button:is(:hover, :focus-visible) {
+    text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+    .contribute-steps ol {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .md-typeset .article-guide {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1em;
+    }
+}
+
+@media (max-width: 700px) {
+    .contribute-cards ul {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .contribute-steps ol {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+.md-typeset .contribute-resources ul {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .9em;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.md-typeset .contribute-resources ul > li,
+.contribute-license {
+    margin: 0;
+    padding: 1.15em;
+    background: var(--tag-card-bg);
+    border: 1px solid var(--tag-border);
+    border-radius: 12px;
+    box-shadow: 0 8px 28px rgb(20 38 62 / 4%);
+    color: var(--tag-text-secondary);
+}
+
+.md-typeset .contribute-resources p {
+    margin: 0;
+}
+
+.contribute-resources a {
+    font-weight: 700;
+}
+
+.md-typeset .contribute-resources li p + p {
+    margin-top: .45em;
+    font-size: .95em;
+}
+
+.contribute-license {
+    margin-top: 2.75em;
+    padding: 1.5em;
+    border-left: 4px solid var(--icon-fg);
+}
+
+.md-typeset .contribute-license h2 {
+    margin-top: 0;
+}
+
+.md-typeset .contribute-license h3 {
+    color: var(--tag-text-primary);
+    font-weight: 700;
+}
+
+@media (max-width: 900px) {
+    .md-typeset .contribute-resources ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .md-typeset .contribute-resources ul {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

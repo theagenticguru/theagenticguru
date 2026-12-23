@@ -118,3 +118,59 @@ body[data-md-color-scheme="default"]:has(.hero)
 .hero-visual img {
     max-width: 340px;
 }
+
+.md-typeset .contribute-hero {
+    background: var(--tag-hero-bg);
+    border-radius: 12px;
+    padding: clamp(24px, 5vw, 56px) 16px;
+    text-align: center;
+    text-wrap: balance;
+}
+
+[data-md-color-scheme="slate"] .contribute-hero {
+    --tag-hero-bg: var(--md-code-bg-color);
+    --tag-text-primary: var(--md-default-fg-color);
+    --tag-text-secondary: var(--md-default-fg-color--light);
+    --tag-accent: #75ded8;
+    --tag-button-text: #14263e;
+}
+
+.contribute-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: var(--tag-accent);
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.contribute-label .twemoji {
+    font-size: 1.6rem;
+}
+
+.md-typeset .contribute-hero h1 {
+    margin: 16px 0;
+    color: var(--tag-text-primary);
+    font-size: clamp(1.65rem, 5vw, 2.6rem);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.md-typeset .contribute-hero p {
+    max-width: 56ch;
+    margin: 0 auto 24px;
+    color: var(--tag-text-secondary);
+    font-size: clamp(.9rem, 2vw, 1.1rem);
+}
+
+.contribute-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.contribute-actions .hero-button:hover {
+    text-decoration: underline;
+}
