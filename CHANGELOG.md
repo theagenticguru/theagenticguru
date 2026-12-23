@@ -18,6 +18,13 @@ documented in this file.
 - Separated pull request validation from production   deployment.
 - Configured read-only permissions and pinned GitHub Actions dependencies for improved security.
 - Enforced successful CI status checks before merging pull requests into the main branch.
+- Introduced a standardized educational article template.
+- Added an article quality, SEO and publishing checklist.
+- Added the first Python learning article on object composition and dependency injection.
+- Linked educational content with interview preparation.
+- Improved hyperlink and table of contents styling across light and dark themes.
+  
+
 
 
 ### Changed
