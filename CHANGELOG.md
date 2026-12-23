@@ -13,6 +13,11 @@ documented in this file.
 - Integrated Google Analytics 4 for website traffic and user engagement measurement.
 - Added opt-in cookie consent for Google Analytics and GitHub repository statistics.
 - Added cookie settings and Privacy Policy links to the Website Footer. 
+- Configured branch protection for the main branch to enforce pull request-based changes.
+- Added an automated CI workflow to validate development and production MkDocs builds before merging.
+- Separated pull request validation from production   deployment.
+- Configured read-only permissions and pinned GitHub Actions dependencies for improved security.
+- Enforced successful CI status checks before merging pull requests into the main branch.
 
 
 ### Changed
