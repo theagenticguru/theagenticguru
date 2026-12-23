@@ -23,14 +23,17 @@ documented in this file.
 - Added the first Python learning article on object composition and dependency injection.
 - Linked educational content with interview preparation.
 - Improved hyperlink and table of contents styling across light and dark themes.
+- Dedicated Contribute page with structured contribution options.
+- Step-by-step contributor journey for article creation, code examples and interview questions.
+- Contributor resources with direct links to templates, publishing checklist and contribution guidelines.
+- Licensing and contributor attribution information.
   
-
-
 
 ### Changed
 - Updated the Privacy Policy to disclose analytics
 - Separated development and production MkDocs configurations.
 - Updated GitHub Actions to deploy using the production configuration.
+- Added Contribute to the primary website navigation.
   
 
 ### Security
