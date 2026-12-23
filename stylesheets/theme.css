@@ -43,20 +43,56 @@
     --md-accent-fg-color: var(--tag-accent);
 }
 
+
+/* Content hyperlinks — Light theme */
+
+.md-typeset a:not([class]),
 .md-typeset a.privacy-link {
     color: #1565c0;
     text-decoration: underline;
     text-underline-offset: 3px;
 }
 
+.md-typeset a:not([class]):hover,
 .md-typeset a.privacy-link:hover {
     color: #0d47a1;
 }
 
+/* Content hyperlinks — Dark theme */
+
+[data-md-color-scheme="slate"] .md-typeset a:not([class]),
 [data-md-color-scheme="slate"] .md-typeset a.privacy-link {
     color: #90caf9;
 }
 
+[data-md-color-scheme="slate"] .md-typeset a:not([class]):hover,
 [data-md-color-scheme="slate"] .md-typeset a.privacy-link:hover {
     color: #bbdefb;
 }
+
+/* Table of contents — Light theme */
+
+[data-md-color-scheme="default"] .md-nav--secondary .md-nav__link {
+    color: #1565c0;
+}
+
+/* Table of contents — Dark theme */
+
+[data-md-color-scheme="slate"] .md-nav--secondary .md-nav__link {
+    color: #90caf9;
+}
+
+/* Active section */
+
+.md-nav--secondary .md-nav__link--active {
+    font-weight: 600;
+    border-left: 2px solid currentColor;
+    padding-left: 8px;
+}
+
+/* Hover effect */
+
+.md-nav--secondary .md-nav__link:hover {
+    text-decoration: underline;
+}
+
