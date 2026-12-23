@@ -20,27 +20,5 @@ nav:
           - "interview/questions/QL-*.md"
 
   - About: welcome/author.md
+  - Contribute: contribute/index.md
 
-
-
-#   - Welcome:
-#       - Introduction: index.md
-#       - Learning Roadmap: welcome/roadmap.md
-#       - About Author: welcome/author.md
-
-#   - Interview Prep:
-#       - Overview: interview/index.md
-#       # - Python Fundamentals: interview/python.md
-#       # - Object-Oriented Programming: interview/oop.md
-#       # - Advanced Python: interview/advanced-python.md
-#       # - UV & Environment Management: interview/uv.md
-#       # - Solution Architecture: interview/architecture.md
-#       - Questions:
-#           - interview/questions/index.md
-#           - "interview/questions/QL-*.md"
-
-#   - AI Engineering:
-#       - Overview: ai/index.md
-#       - Large Language Models: ai/llm.md
-#       - RAG: ai/rag.md
-#       - AI Agents: ai/agents.md

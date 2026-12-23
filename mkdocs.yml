@@ -82,6 +82,7 @@ extra_css:
   - stylesheets/page-navigation.css
   - stylesheets/career-cards.css
   - stylesheets/home.css
+  - stylesheets/contribute.css
   - stylesheets/header.css
   - stylesheets/branding.css
 
