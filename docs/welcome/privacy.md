@@ -26,3 +26,19 @@ Optional analytics services are disabled by default. You can manage or withdraw 
 - [Google Privacy Policy](https://policies.google.com/privacy){ .privacy-link }
 - [How Google uses collected information](https://policies.google.com/technologies/partner-sites){ .privacy-link }
 - [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement){ .privacy-link }
+
+
+## Article comments and discussions
+
+TheAgenticGuru uses Giscus, a third-party comment system
+powered by GitHub Discussions.
+
+- Discussions are loaded only when visitors select "Load discussion". 
+- A GitHub account is required to post comments or reactions.
+- Comments and reactions are publicly visible.
+- Giscus and GitHub may process information when visitors interact with the discussion feature.
+- Participation is optional.
+
+For more information, refer to the
+- [Giscus documentation](https://giscus.app/)
+- [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).

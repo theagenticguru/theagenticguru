@@ -1,6 +1,8 @@
 INHERIT: mkdocs.yml
 
 extra:
+  comments_enabled: true
+  
   analytics:
     provider: google
     property: G-NRM12WFC7G

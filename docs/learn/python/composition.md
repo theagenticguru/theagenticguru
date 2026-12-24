@@ -10,6 +10,7 @@ tags:
   - OOP
   - Composition
   - Dependency Injection
+comments: true
 ---
 
 # Composition in Python

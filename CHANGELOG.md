@@ -5,6 +5,18 @@ documented in this file.
 
 ## [Unreleased]
 
+### Added
+- Article discussions and comments powered by Giscus and GitHub Discussions.
+- GitHub authentication and article reactions.
+- Article-level discussion configuration.
+- Light and dark theme support for discussions.
+- Privacy-friendly, click-to-load discussion mechanism.
+
+## changed
+- Updated the Privacy Policy to disclose the discussion  integration.
+- Restricted article discussions to the production configuration.
+  
+
 
 ## [0.2.0] - 2026-12-23
 ### Added
