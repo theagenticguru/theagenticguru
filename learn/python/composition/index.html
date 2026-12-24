@@ -1752,6 +1752,84 @@ making an external API call.</p>
 
 
 
+
+<h2 id="__comments">Article Discussion</h2>
+
+<p>
+  Ask questions, share feedback and discuss this article
+  with the community.
+</p>
+
+<button id="load-discussion" class="md-button md-button--primary">
+  Load discussion
+</button>
+
+<div id="giscus-container"></div>
+
+<script>
+  const container = document.getElementById("giscus-container");
+  const button = document.getElementById("load-discussion");
+
+  function getDiscussionTheme() {
+    return document.body.getAttribute("data-md-color-scheme") === "slate"
+      ? "dark"
+      : "light";
+  }
+
+  button.addEventListener("click", function () {
+    const script = document.createElement("script");
+
+    const settings = {
+      "repo": "theagenticguru/theagenticguru",
+      "repo-id": "R_kgDOV_mqNg",
+      "category": "Article Discussions",
+      "category-id": "DIC_kwDOV_mqNs4DOS_h",
+      "mapping": "pathname",
+      "strict": "1",
+      "reactions-enabled": "1",
+      "emit-metadata": "0",
+      "input-position": "top",
+      "theme": getDiscussionTheme(),
+      "lang": "en",
+      "loading": "lazy"
+    };
+
+    Object.entries(settings).forEach(([key, value]) => {
+      script.setAttribute("data-" + key, value);
+    });
+
+    script.src = "https://giscus.app/client.js";
+    script.crossOrigin = "anonymous";
+    script.async = true;
+
+    container.appendChild(script);
+    button.style.display = "none";
+  }, { once: true });
+
+  function syncDiscussionTheme() {
+    const frame = container.querySelector(".giscus-frame");
+
+    frame?.contentWindow.postMessage(
+      {
+        giscus: {
+          setConfig: {
+            theme: getDiscussionTheme()
+          }
+        }
+      },
+      "https://giscus.app"
+    );
+  }
+
+  new MutationObserver(syncDiscussionTheme).observe(document.body, {
+    attributes: true,
+    attributeFilter: ["data-md-color-scheme"]
+  });
+
+  container.addEventListener("load", syncDiscussionTheme, true);
+</script>
+
+
                 
 
               </article>
