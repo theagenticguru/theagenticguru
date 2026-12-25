@@ -15,6 +15,8 @@ documented in this file.
 ## changed
 - Updated the Privacy Policy to disclose the discussion  integration.
 - Restricted article discussions to the production configuration.
+- template/article-template is updated to enable discussion on the article
+- template/article-bublishing-checklist is updated
   
 
 
