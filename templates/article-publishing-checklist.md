@@ -10,6 +10,14 @@
 - [ ] References are provided where applicable.
 - [ ] No confidential or proprietary information is included.
 
+## Article Comments and Discussions
+
+- [x] Article metadata includes `comments: true`.
+- [x] Discussion section renders in production configuration.
+- [x] Giscus loads only after clicking Load discussion.
+- [x] Discussion is associated with the correct article.
+- [x] Discussion section is verified after production deployment.
+
 ## SEO and Discoverability
 
 - [ ] Article has a clear and unique title.
