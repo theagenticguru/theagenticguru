@@ -2,9 +2,10 @@
 title: "Composition in Python"
 description: "Learn object composition in Python and how it improves flexibility, reusability and testability through practical examples."
 authors:
-  - Arpan Saini
+  - arpan-saini
 date: 2026-12-23
-difficulty: Intermediate
+difficulty: intermediate
+topic_id : python
 tags:
   - Python
   - OOP
@@ -15,9 +16,6 @@ comments: true
 
 # Composition in Python
 
-**Author:** Arpan Saini
-
-**Difficulty:** Intermediate
 
 ## Learning objectives
 

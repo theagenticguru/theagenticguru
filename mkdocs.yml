@@ -3,9 +3,9 @@ site_url: https://theagenticguru.com
 
 site_description: >
   A practical guide to master Agentic AI Engineering and build your own Agentic AI applications.
-  
-
 site_author: Arpan Saini
+
+
 
 repo_name: theagenticguru
 repo_url: https://github.com/theagenticguru/theagenticguru
@@ -15,6 +15,8 @@ copyright: >
   Code licensed under <a href="https://opensource.org/license/mit">MIT</a> ·
   Educational content licensed under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><br>
   An independent, free educational initiative.
+
+
 
 extra:
   social:
@@ -101,3 +103,9 @@ markdown_extensions:
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+hooks:
+  - hooks/article_metadata.py
+
+extra_javascript:
+  - javascripts/article-table.js

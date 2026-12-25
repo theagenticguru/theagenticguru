@@ -1,0 +1,104 @@
+{% set analytics = (config.extra.author_analytics or {}).get(
+    page.meta.author_id
+) %}
+
+{% set topics = config.extra.topic_registry or {} %}
+
+{% if analytics %}
+
+<aside class="author-analytics-sidebar">
+
+  <!-- Contributor Insights -->
+
+  <section class="author-analytics-card">
+
+    <h3>Contributor insights</h3>
+
+    <div class="analytics-stat">
+      <span>Published articles</span>
+      <strong>{{ analytics.total_articles }}</strong>
+    </div>
+
+    <div class="analytics-stat">
+      <span>Topics covered</span>
+      <strong>{{ analytics.topics_covered }}</strong>
+    </div>
+
+    <div class="analytics-stat">
+      <span>This month</span>
+      <strong>{{ analytics.articles_this_month }}</strong>
+    </div>
+
+    <hr class="analytics-divider">
+
+    <div class="analytics-member-since">
+
+      <span>First published</span>
+
+      <strong>
+        {% if analytics.first_published %}
+          {{ analytics.first_published | e }}
+        {% else %}
+          Not yet published
+        {% endif %}
+      </strong>
+
+    </div>
+
+  </section>
+
+
+  <!-- Contributor Achievements -->
+
+  {% include "partials/author-achievements.html" %}
+
+
+  <!-- Topic Distribution -->
+
+  <section class="author-analytics-card">
+
+    <h3>Topic distribution</h3>
+
+    {% for item in analytics.topic_distribution %}
+
+      {% set topic = topics.get(item.topic_id) %}
+
+      <div class="topic-distribution-item">
+
+        <div class="topic-distribution-heading">
+
+          <span>
+            {{ (topic.name if topic else item.topic_id) | e }}
+          </span>
+
+          <strong>{{ item.percentage }}%</strong>
+
+        </div>
+
+        <progress
+          class="topic-distribution-progress"
+          value="{{ item.percentage }}"
+          max="100"
+          aria-label="Topic contribution percentage">
+        </progress>
+
+        <span class="topic-distribution-count">
+
+          {{ item.count }}
+          {{ "article" if item.count == 1 else "articles" }}
+
+        </span>
+
+      </div>
+
+    {% else %}
+
+      <p>No topic contributions yet.</p>
+
+    {% endfor %}
+
+  </section>
+
+</aside>
+
+{% endif %}

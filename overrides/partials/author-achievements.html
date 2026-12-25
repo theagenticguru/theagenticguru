@@ -1,0 +1,194 @@
+{% set achievement_icons = {
+  "file-check": "file",
+  "book-open": "book-open",
+  "trophy": "trophy",
+  "award": "award",
+  "medal": "medal",
+  "graduation-cap": "graduation-cap"
+} %}
+
+
+{% macro achievement_row(achievement) %}
+
+<div class="achievement-item{% if achievement.unlocked %} achievement-unlocked{% endif %}">
+
+  <div class="achievement-icon">
+
+    {% set icon = achievement_icons.get(
+        achievement.icon, "award"
+    ) %}
+
+    {% include ".icons/fontawesome/solid/" ~ icon ~ ".svg" ignore missing %}
+
+  </div>
+
+  <div class="achievement-details">
+
+    <div class="achievement-name">
+      {{ achievement.name | e }}
+    </div>
+
+    <progress
+      class="achievement-progress"
+      value="{{ achievement.completed }}"
+      max="{{ achievement.target }}"
+      aria-label="{{ achievement.name | e }} progress">
+    </progress>
+
+    <div class="achievement-status">
+
+      <span>
+        {% if achievement.unlocked %}
+          Unlocked
+        {% else %}
+          {{ achievement.remaining }} to go
+        {% endif %}
+      </span>
+
+      <span>
+        {{ achievement.completed }}/{{ achievement.target }}
+      </span>
+
+    </div>
+
+  </div>
+
+</div>
+
+{% endmacro %}
+
+
+<section class="author-analytics-card">
+
+  <!-- Achievement Summary -->
+
+  <div class="analytics-card-heading">
+
+    <h3>Achievements</h3>
+
+    <span class="achievement-count">
+      {{ analytics.achievements_unlocked }}/{{ analytics.achievements_total }}
+    </span>
+
+  </div>
+
+
+  <!-- Primary Achievements -->
+
+  <div class="achievement-list">
+
+    {% for achievement in analytics.achievements[:4] %}
+
+      {{ achievement_row(achievement) }}
+
+    {% endfor %}
+
+  </div>
+
+
+  <!-- Additional Achievements -->
+
+  {% if analytics.achievements | length > 4 %}
+
+    <details class="achievement-expand">
+
+      <summary>View all achievements</summary>
+
+      {% for achievement in analytics.achievements[4:] %}
+
+        {{ achievement_row(achievement) }}
+
+      {% endfor %}
+
+    </details>
+
+  {% endif %}
+
+
+  <!-- Next Achievement Milestone -->
+
+  {% if analytics.next_achievement %}
+
+    <div class="next-achievement">
+
+      <div class="next-achievement-header">
+
+        <div class="next-achievement-icon">
+
+          {% include ".icons/fontawesome/solid/trophy.svg" %}
+
+        </div>
+
+        <div class="next-achievement-info">
+
+          <strong class="next-achievement-title">
+            Next achievement —
+            {{ analytics.next_achievement.name | e }}
+          </strong>
+
+          <span class="next-achievement-description">
+
+            {{ analytics.next_achievement.remaining }}
+            more published
+            {{ "article" if analytics.next_achievement.remaining == 1 else "articles" }}
+            required
+
+          </span>
+
+        </div>
+
+        <strong class="next-achievement-percentage">
+          {{ analytics.next_achievement.progress }}%
+        </strong>
+
+      </div>
+
+      <progress
+        class="achievement-progress"
+        value="{{ analytics.next_achievement.completed }}"
+        max="{{ analytics.next_achievement.target }}"
+        aria-label="Next achievement progress">
+      </progress>
+
+    </div>
+
+  {% else %}
+
+    <div class="next-achievement">
+
+      <div class="next-achievement-header">
+
+        <div class="next-achievement-icon">
+          {% include ".icons/fontawesome/solid/trophy.svg" %}
+        </div>
+
+        <div class="next-achievement-info">
+
+          <strong class="next-achievement-title">
+            All achievements unlocked!
+          </strong>
+
+          <span class="next-achievement-description">
+            Congratulations on reaching every current milestone.
+          </span>
+
+        </div>
+
+        <strong class="next-achievement-percentage">
+          100%
+        </strong>
+
+      </div>
+
+      <progress
+        class="achievement-progress"
+        value="100"
+        max="100"
+        aria-label="All achievements completed">
+      </progress>
+
+    </div>
+
+  {% endif %}
+
+</section>

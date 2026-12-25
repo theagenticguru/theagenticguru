@@ -1,0 +1,143 @@
+<section class="author-articles" data-article-table>
+
+    <div class="author-articles-toolbar">
+
+        <div class="author-articles-heading">
+
+            <h2>Published articles</h2>
+
+            <span class="author-article-count">
+                {{ articles | length }}
+            </span>
+
+        </div>
+
+        <div class="author-table-search"
+             data-search-controls hidden>
+
+            <input
+                type="search"
+                placeholder="Search articles..."
+                aria-label="Search published articles"
+                data-table-search>
+
+        </div>
+
+    </div>
+
+    <div class="active-article-filters"
+         data-active-filters hidden>
+    </div>
+
+    {% if articles %}
+
+    <div class="author-table-container">
+
+        <table class="author-article-table">
+
+            <thead>
+                <tr>
+                    <th scope="col" data-sort-key="title">
+                        Article title
+                    </th>
+
+                    <th scope="col"
+                        data-sort-key="topic"
+                        data-filter-key="topic">
+                        Topic
+                    </th>
+
+                    <th scope="col"
+                        data-sort-key="difficulty"
+                        data-filter-key="difficulty">
+                        Difficulty
+                    </th>
+
+                    <th scope="col"
+                        data-sort-key="date"
+                        data-filter-key="year">
+                        Published
+                    </th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                {% for article in articles %}
+
+                {% set topic = config.extra.topic_registry.get(
+                    article.topic_id
+                ) %}
+
+                {% set difficulty = config.extra.difficulty_registry.get(
+                    article.difficulty
+                ) %}
+
+                <tr data-article-row
+                    data-title="{{ article.title | e }}"
+                    data-description="{{ article.description | e }}"
+                    data-topic="{{ (topic.name if topic else '') | e }}"
+                    data-difficulty="{{ (difficulty.name if difficulty else '') | e }}"
+                    data-date="{{ article.date | e }}"
+                    data-year="{{ article.date[:4] | e }}">
+
+                    <td>
+                        <a class="article-table-title"
+                           href="{{ article.url | url }}">
+                            {{ article.title | e }}
+                        </a>
+                    </td>
+
+                    <td>
+                        {% if topic %}
+                        <span class="article-badge">
+                            {{ topic.name | e }}
+                        </span>
+                        {% else %}
+                            —
+                        {% endif %}
+                    </td>
+
+                    <td>
+                        {% if difficulty %}
+                        <span class="article-badge article-difficulty-{{ article.difficulty | e }}">
+                            {{ difficulty.name | e }}
+                        </span>
+                        {% else %}
+                            —
+                        {% endif %}
+                    </td>
+
+                    <td>
+                        {{ article.date | e }}
+                    </td>
+
+                </tr>
+
+                {% endfor %}
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <p class="author-table-result-count"
+       data-table-result-count
+       aria-live="polite">
+        Showing {{ articles | length }}
+        of {{ articles | length }} articles
+    </p>
+
+    <p class="author-table-empty"
+       data-table-empty hidden>
+        No matching articles found.
+    </p>
+
+    {% else %}
+
+    <p>No published articles yet.</p>
+
+    {% endif %}
+
+</section>

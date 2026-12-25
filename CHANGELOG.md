@@ -11,12 +11,22 @@ documented in this file.
 - Article-level discussion configuration.
 - Light and dark theme support for discussions.
 - Privacy-friendly, click-to-load discussion mechanism.
+- Centralized author, topic, difficulty and achievement registries.
+- Individual contributor profiles with social links and biographies.
+- Searchable published articles table with metadata filters.
+- Contributor analytics and topic distribution.
+- Achievement system with progression tracking and next milestone.
+- Author profile discovery link and contributor statistics in articles.
 
 ## changed
 - Updated the Privacy Policy to disclose the discussion  integration.
 - Restricted article discussions to the production configuration.
 - template/article-template is updated to enable discussion on the article
 - template/article-bublishing-checklist is updated
+- Redesigned article headers with standardized metadata and author attribution.
+- Standardized difficulty levels and badges.
+- Improved contributor profile layout with light and dark theme support.
+- Updated article template and publishing checklist.
   
 
 

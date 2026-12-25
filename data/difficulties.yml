@@ -1,0 +1,11 @@
+beginner:
+  name: Beginner
+  description: No prior experience required
+
+intermediate:
+  name: Intermediate
+  description: Requires foundational knowledge
+
+advanced:
+  name: Advanced
+  description: Requires strong technical understanding

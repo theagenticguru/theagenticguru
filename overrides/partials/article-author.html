@@ -1,0 +1,136 @@
+{% set authors = config.extra.author_registry or {} %}
+
+{% if page.meta.authors %}
+
+<div class="article-authors">
+
+    {% for author_id in page.meta.authors %}
+
+    {% set author = authors.get(author_id) %}
+    {% set analytics = (config.extra.author_analytics or {}).get(author_id) %}
+
+    {% if author %}
+
+    <div class="article-author">
+
+        {% if author.avatar %}
+        <img class="article-author-avatar"
+             src="{{ author.avatar | url }}"
+             alt="{{ author.name | e }}">
+        {% endif %}
+
+        <div class="article-author-details">
+
+            <!-- Author identity -->
+
+            <div class="article-author-identity">
+
+                {% if author.profile_url %}
+                <a class="article-author-name"
+                   href="{{ author.profile_url | url }}">
+                    {{ author.name | e }}
+                </a>
+                {% else %}
+                <span class="article-author-name">
+                    {{ author.name | e }}
+                </span>
+                {% endif %}
+
+                {% if author.github %}
+                <a class="article-author-social"
+                   href="{{ author.github | e }}"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="GitHub"
+                   title="GitHub">
+                    {% include ".icons/fontawesome/brands/github.svg" %}
+                </a>
+                {% endif %}
+
+                {% if author.linkedin %}
+                <a class="article-author-social"
+                   href="{{ author.linkedin | e }}"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="LinkedIn"
+                   title="LinkedIn">
+                    {% include ".icons/fontawesome/brands/linkedin.svg" %}
+                </a>
+                {% endif %}
+
+                {% if author.profile_url %}
+                <a class="article-author-explore"
+                   href="{{ author.profile_url | url }}">
+
+                    {% include ".icons/material/open-in-new.svg" %}
+
+                    <span>Explore author profile</span>
+
+                </a>
+                {% endif %}
+
+            </div>
+
+            <!-- Professional information -->
+
+            {% if author.role %}
+            <span class="article-author-role">
+                {{ author.role | e }}
+            </span>
+            {% endif %}
+
+            {% if page.meta.date %}
+            <span class="article-author-date">
+                Published {{ page.meta.date }}
+            </span>
+            {% endif %}
+
+            <!-- Contributor statistics -->
+
+            {% if analytics %}
+
+            <div class="article-author-engagement">
+
+                <div class="article-author-stats">
+
+                    <span class="article-author-stat">
+
+                        <span class="article-stat-icon"
+                              aria-hidden="true">
+                            {% include ".icons/fontawesome/solid/file.svg" %}
+                        </span>
+
+                        {{ analytics.total_articles }}
+                        {{ "article" if analytics.total_articles == 1 else "articles" }}
+                        published
+
+                    </span>
+
+                    <span class="article-author-stat">
+
+                        <span class="article-stat-icon"
+                              aria-hidden="true">
+                            {% include ".icons/fontawesome/solid/trophy.svg" %}
+                        </span>
+
+                        {{ analytics.achievements_unlocked }}
+                        {{ "achievement" if analytics.achievements_unlocked == 1 else "achievements" }}
+
+                    </span>
+
+                </div>
+
+            </div>
+
+            {% endif %}
+
+        </div>
+
+    </div>
+
+    {% endif %}
+    {% endfor %}
+
+</div>
+
+{% endif %}

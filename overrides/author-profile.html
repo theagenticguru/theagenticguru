@@ -1,0 +1,103 @@
+{% extends "main.html" %}
+
+{% block content %}
+
+{% set author = (config.extra.author_registry or {}).get(
+    page.meta.author_id
+) %}
+
+{% if author %}
+
+{% set articles = (config.extra.author_articles or {}).get(
+    page.meta.author_id, []
+) %}
+
+<div class="author-profile author-profile-dashboard">
+
+    <!-- LEFT COLUMN -->
+
+    <div class="author-profile-main">
+
+        <!-- Author Profile Card -->
+
+        <div class="author-profile-card">
+
+            <div class="author-profile-header">
+
+                {% if author.avatar %}
+                <img class="author-avatar"
+                     src="{{ author.avatar | url }}"
+                     alt="{{ author.name | e }}">
+                {% endif %}
+
+                <div class="author-profile-info">
+
+                    <div class="author-profile-title">
+
+                        <h1>{{ author.name | e }}</h1>
+
+                        <div class="author-social-links">
+
+                            {% if author.github %}
+                            <a href="{{ author.github | e }}"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               title="GitHub"
+                               aria-label="{{ author.name | e }} on GitHub">
+                                {% include ".icons/fontawesome/brands/github.svg" %}
+                            </a>
+                            {% endif %}
+
+                            {% if author.linkedin %}
+                            <a href="{{ author.linkedin | e }}"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               title="LinkedIn"
+                               aria-label="{{ author.name | e }} on LinkedIn">
+                                {% include ".icons/fontawesome/brands/linkedin.svg" %}
+                            </a>
+                            {% endif %}
+
+                        </div>
+
+                    </div>
+
+                    {% if author.role %}
+                    <p class="author-role">
+                        {{ author.role | e }}
+                    </p>
+                    {% endif %}
+
+                </div>
+
+            </div>
+
+            {% if author.bio %}
+            <p class="author-bio">
+                {{ author.bio | e }}
+            </p>
+            {% endif %}
+
+        </div>
+
+
+        <!-- Published Articles -->
+
+        {% include "partials/author-articles.html" %}
+
+    </div><!-- author-profile-main -->
+
+
+    <!-- RIGHT COLUMN: Contributor Analytics -->
+
+    {% include "partials/author-analytics.html" %}
+
+</div><!-- author-profile-dashboard -->
+
+{% else %}
+
+    {{ super() }}
+
+{% endif %}
+
+{% endblock %}

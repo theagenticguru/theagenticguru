@@ -1,21 +1,56 @@
 ---
 title: "Article title"
 description: "A concise description of what the reader will learn."
+
 authors:
-  - "Author name"
+  - author-id
+
+topic_id: python
+difficulty: beginner
 date: YYYY-MM-DD
-difficulty: Beginner
+
 tags:
+  - Python
   - Topic
-  - Technology
+
 comments: true
 ---
 
+<!--
+ARTICLE METADATA GUIDELINES
+
+authors:
+  Use registered author IDs from data/authors.yml.
+  Multiple authors are supported.
+
+topic_id:
+  Use a registered topic ID from data/topics.yml.
+
+difficulty:
+  Use a registered difficulty ID from data/difficulties.yml.
+
+  Supported levels:
+    beginner
+    intermediate
+    advanced
+
+date:
+  Publication date in YYYY-MM-DD format.
+
+tags:
+  Relevant keywords for article discoverability.
+
+comments:
+  Enable article discussions using comments: true.
+
+The article header, author profile links, social icons,
+difficulty badges, contributor statistics and achievements
+are generated automatically.
+
+Do not manually duplicate this information in the article.
+-->
+
 # Article title
-
-**Author:** Author name
-
-**Difficulty:** Beginner
 
 ## Learning objectives
 
