@@ -96,3 +96,1411 @@
     text-decoration: underline;
 }
 
+/* Author profile */
+
+.author-profile {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.author-profile-card {
+    padding: 28px;
+    background: var(--md-code-bg-color);
+    border: 1px solid var(--md-default-fg-color--lightest);
+    border-radius: 12px;
+    margin-bottom: 32px;
+}
+
+.author-profile-header {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.author-avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.md-typeset .author-profile-header h1 {
+    margin: 0;
+    font-weight: 700;
+    color: var(--md-default-fg-color);
+}
+
+.author-role {
+    margin: 6px 0;
+    color: var(--md-default-fg-color--light);
+}
+
+.author-social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.md-typeset .author-social-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    border: 1px solid var(--md-default-fg-color--lightest);
+    border-radius: 6px;
+    background: var(--md-default-bg-color);
+    color: var(--md-default-fg-color);
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.author-social-links svg {
+    width: 18px;
+    height: 18px;
+    fill: currentColor;
+}
+
+.md-typeset .author-social-links a:hover {
+    color: #008078;
+    border-color: #008078;
+}
+
+.md-typeset .author-bio {
+    margin: 24px 0 0;
+    line-height: 1.8;
+}
+
+/* Mobile responsiveness */
+
+@media screen and (max-width: 600px) {
+    .author-profile-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .author-social-links {
+        justify-content: center;
+    }
+
+    .author-profile-card {
+        padding: 20px;
+    }
+}
+
+/* Author's published articles */
+
+.author-articles {
+    margin-top: 32px;
+}
+
+.md-typeset .author-articles h2 {
+    font-weight: 600;
+    color: var(--md-default-fg-color);
+}
+
+.author-article-card {
+    padding: 20px;
+    margin-bottom: 16px;
+    border: 1px solid var(--md-default-fg-color--lightest);
+    border-radius: 8px;
+    background: var(--md-default-bg-color);
+    transition: border-color 0.2s ease;
+}
+
+.author-article-card:hover {
+    border-color: #008078;
+}
+
+.md-typeset .author-article-card h3 {
+    margin: 0 0 10px;
+    font-weight: 600;
+}
+
+.md-typeset .author-article-card h3 a {
+    color: var(--md-default-fg-color);
+    text-decoration: none;
+}
+
+.md-typeset .author-article-card h3 a:hover {
+    color: #008078;
+}
+
+.article-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 12px 0;
+}
+
+.article-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 5px;
+    background: var(--md-code-bg-color);
+    color: var(--md-default-fg-color--light);
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.md-typeset .article-date {
+    font-size: 0.75rem;
+    color: var(--md-default-fg-color--light);
+    margin: 8px 0 0;
+}
+
+/* ==================================================
+   Article Author Attribution
+   ================================================== */
+
+.article-authors {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+    margin: 1rem 0 1.5rem;
+}
+
+.article-author {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.article-author-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.article-author-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+}
+
+.md-typeset .article-author-name {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--md-typeset-a-color);
+    text-decoration: none;
+}
+
+.md-typeset a.article-author-name:hover {
+    text-decoration: underline;
+}
+
+.article-author-role {
+    font-size: 0.65rem;
+    color: var(--md-default-fg-color--light);
+    line-height: 1.4;
+}
+
+/* Article Author Social Links */
+
+.article-author-identity {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+}
+
+.md-typeset .article-author-social {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--md-default-fg-color--light);
+    transition: color 0.2s ease;
+}
+
+.article-author-social svg {
+    width: 16px;
+    height: 16px;
+    fill: currentColor;
+}
+
+.md-typeset .article-author-social:hover {
+    color: var(--md-typeset-a-color);
+}
+
+.article-author-date {
+    font-size: 0.65rem;
+    color: var(--md-default-fg-color--light);
+}
+
+
+/* ==================================================
+   Premium Article Header Card
+   Shares the contributor profile palette defined below.
+   ================================================== */
+
+.article-header-card {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem 0.75rem;
+    padding: 0.8rem 0.9rem;
+    margin-bottom: 1.2rem;
+    background: var(--profile-card-bg, var(--md-default-bg-color));
+    border: 1px solid var(--profile-divider, var(--md-default-fg-color--lightest));
+    border-left: 3px solid var(--profile-accent, var(--tag-accent));
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(20, 45, 55, 0.04);
+}
+
+.md-typeset .article-header-card h1 {
+    flex: 0 0 100%;
+    margin: 0;
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    color: var(--profile-title, var(--md-default-fg-color));
+}
+
+.article-header-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+}
+
+.article-header-badge {
+    display: inline-flex;
+    padding: 0.15rem 0.4rem;
+    border-radius: 4px;
+    font-size: 0.6rem;
+    font-weight: 600;
+    background: var(--profile-topic-bg, var(--md-code-bg-color));
+    color: var(--profile-role, var(--md-default-fg-color));
+}
+
+.md-typeset .article-header-divider {
+    width: 100%;
+    margin: 0.1rem 0;
+    border: 0;
+    border-top: 1px solid var(--profile-divider, var(--md-default-fg-color--lightest));
+}
+
+.article-header-card .article-authors {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+}
+
+.article-header-card .article-author {
+    min-width: 0;
+}
+
+.article-header-card .article-author-avatar {
+    width: 36px;
+    height: 36px;
+    border: 1px solid var(--profile-divider);
+}
+
+.article-header-card .article-author-details {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.05rem 0.35rem;
+    min-width: 0;
+}
+
+.article-header-card .article-author-identity {
+    flex-basis: 100%;
+}
+
+.md-typeset .article-header-card .article-author-name {
+    color: var(--profile-title);
+    font-weight: 600;
+}
+
+.md-typeset .article-header-card a.article-author-name:hover {
+    color: var(--profile-accent);
+}
+
+.article-header-card .article-author-role {
+    color: var(--profile-role);
+    font-weight: 500;
+}
+
+.article-header-card .article-author-date {
+    color: var(--profile-body);
+}
+
+.article-header-card .article-author-date::before {
+    content: "·";
+    margin-right: 0.35rem;
+}
+
+.md-typeset .article-header-card .article-author-social {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    border-radius: 5px;
+    border: 1px solid var(--profile-divider);
+    background: var(--profile-social-bg);
+    color: var(--profile-social-color);
+}
+
+.article-header-card .article-author-social svg {
+    width: 12px;
+    height: 12px;
+    fill: currentColor;
+}
+
+.md-typeset .article-header-card .article-author-social:hover {
+    background: var(--profile-accent);
+    border-color: var(--profile-accent);
+    color: var(--profile-social-hover-text, #ffffff);
+}
+
+
+/* ==================================================
+   Author Profile Dashboard Layout
+   ================================================== */
+
+/* Wider container for author profile pages only */
+
+.md-main__inner:has(.author-profile-dashboard) {
+    max-width: 76rem;
+    width: 100%;
+}
+
+.md-content__inner:has(.author-profile-dashboard) {
+    margin: 0;
+    padding: 0.8rem 1rem 1.5rem;
+}
+
+/* Two-column dashboard */
+
+.author-profile.author-profile-dashboard {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 7fr)
+        minmax(13rem, 3fr);
+    align-items: start;
+    gap: 1.2rem;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+}
+
+.author-profile-main {
+    min-width: 0;
+}
+
+/* Analytics sidebar */
+
+.author-analytics-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    min-width: 0;
+}
+
+.author-analytics-card {
+    padding: 0.8rem;
+    border: 1px solid var(--md-default-fg-color--lightest);
+    border-radius: 8px;
+    background: var(--md-default-bg-color);
+}
+
+.md-typeset .author-analytics-card h3 {
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin: 0 0 0.6rem;
+}
+
+/* Responsive layout */
+
+@media screen and (max-width: 900px) {
+
+    .author-profile.author-profile-dashboard {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+}
+
+
+/* ==================================================
+   Contributor Analytics
+   ================================================== */
+
+.analytics-stat,
+.analytics-member-since,
+.analytics-card-heading,
+.topic-distribution-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.4rem;
+}
+
+.analytics-stat {
+    margin: 0.35rem 0;
+    font-size: 0.65rem;
+}
+
+.analytics-stat strong {
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.analytics-member-since {
+    font-size: 0.6rem;
+    color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .analytics-divider {
+    border: 0;
+    border-top: 1px solid var(--md-default-fg-color--lightest);
+    margin: 0.6rem 0;
+}
+
+/* ==================================================
+   Contributor Achievements
+   ================================================== */
+
+.md-typeset .analytics-card-heading h3 {
+    margin: 0;
+}
+
+.achievement-count {
+    font-size: 0.6rem;
+    font-weight: 600;
+    color: #078579;
+}
+
+.achievement-list {
+    margin-top: 0.8rem;
+}
+
+.achievement-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.7rem;
+}
+
+/* Compact achievement icons */
+
+.achievement-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    flex: 0 0 34px;
+    border-radius: 50%;
+    background: var(--md-code-bg-color);
+    color: var(--md-default-fg-color--light);
+}
+
+.achievement-icon svg {
+    display: block;
+    width: 16px;
+    height: 16px;
+    fill: currentColor;
+}
+
+.achievement-unlocked .achievement-icon {
+    background: #d9efeb;
+    color: #087e82;
+}
+
+[data-md-color-scheme="slate"]
+.achievement-unlocked .achievement-icon {
+    background: #254747;
+    color: #a0dfd8;
+}
+
+/* Achievement information */
+
+.achievement-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.achievement-name {
+    font-size: 0.62rem;
+    font-weight: 600;
+    line-height: 1.4;
+    margin-bottom: 0.2rem;
+}
+
+.achievement-status {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 0.2rem;
+    font-size: 0.55rem;
+    color: var(--md-default-fg-color--light);
+}
+
+/* Progress bars */
+
+.achievement-progress,
+.topic-distribution-progress {
+    display: block;
+    appearance: none;
+    -webkit-appearance: none;
+    width: 100%;
+    height: 5px;
+    border: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--md-default-fg-color--lightest);
+    accent-color: #078579;
+}
+
+.achievement-progress::-webkit-progress-bar,
+.topic-distribution-progress::-webkit-progress-bar {
+    background: var(--md-default-fg-color--lightest);
+    border-radius: 10px;
+}
+
+.achievement-progress::-webkit-progress-value,
+.topic-distribution-progress::-webkit-progress-value {
+    background: #078579;
+    border-radius: 10px;
+}
+
+.achievement-progress::-moz-progress-bar,
+.topic-distribution-progress::-moz-progress-bar {
+    background: #078579;
+    border-radius: 10px;
+}
+
+/* Expandable achievements */
+
+.md-typeset details.achievement-expand {
+    border: 0;
+    box-shadow: none;
+    background: transparent;
+    margin: 0.4rem 0;
+    padding: 0;
+}
+
+.md-typeset .achievement-expand > summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.35rem;
+    margin: 0;
+    font-size: 0.6rem;
+    font-weight: 500;
+    background: transparent;
+    cursor: pointer;
+    color: var(--md-typeset-a-color);
+}
+
+.md-typeset .achievement-expand > summary::before,
+.md-typeset .achievement-expand > summary::after {
+    display: none;
+}
+
+.achievement-expand[open] .achievement-item {
+    margin-top: 0.5rem;
+}
+
+/* Next milestone */
+
+/* Next Achievement Card */
+
+.next-achievement {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.65rem;
+    margin-top: 0.6rem;
+    border: 1px solid var(--md-default-fg-color--lightest);
+    border-radius: 8px;
+    background: var(--md-default-bg-color);
+}
+
+.next-achievement-header {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.next-achievement-icon {
+    display: flex;
+    align-items: center;
+    color: #078579;
+}
+
+.next-achievement-icon svg {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+}
+
+.next-achievement-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+}
+
+.next-achievement-title {
+    font-size: 0.65rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.next-achievement-description {
+    font-size: 0.6rem;
+    color: var(--md-default-fg-color--light);
+}
+
+.next-achievement-percentage {
+    font-size: 0.85rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.next-achievement .achievement-progress {
+    height: 6px;
+}
+
+/* ==================================================
+   Topic Distribution
+   ================================================== */
+
+.topic-distribution-item {
+    margin-bottom: 0.5rem;
+}
+
+.topic-distribution-heading {
+    font-size: 0.65rem;
+    margin-bottom: 0.3rem;
+}
+
+.topic-distribution-count {
+    display: block;
+    font-size: 0.55rem;
+    margin-top: 0.25rem;
+    color: var(--md-default-fg-color--light);
+}
+
+/* ==================================================
+   Contributor Article Table
+   ================================================== */
+
+.author-articles-toolbar,
+.author-articles-heading {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.author-articles-toolbar {
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 0.7rem;
+}
+
+.md-typeset .author-articles-heading h2 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.author-article-count {
+    padding: 0.1rem 0.4rem;
+    border-radius: 5px;
+    background: var(--md-code-bg-color);
+    font-size: 0.65rem;
+}
+
+.author-table-container {
+    overflow-x: auto;
+    border: 1px solid var(--md-default-fg-color--lightest);
+    border-radius: 8px;
+}
+
+.md-typeset .author-article-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.7rem;
+}
+
+.author-article-table th {
+    padding: 0.6rem;
+    text-align: left;
+    font-size: 0.65rem;
+    font-weight: 600;
+    background: var(--md-code-bg-color);
+    white-space: nowrap;
+}
+
+.author-article-table td {
+    padding: 0.7rem 0.6rem;
+    border-top: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.author-article-table tbody tr:hover {
+    background: var(--md-code-bg-color);
+}
+
+.md-typeset .article-table-title {
+    font-weight: 600;
+    color: var(--md-typeset-a-color);
+}
+
+.author-table-result-count {
+    font-size: 0.6rem;
+    color: var(--md-default-fg-color--light);
+}
+
+.author-articles [hidden] {
+    display: none !important;
+}
+
+/* Difficulty badge colors */
+
+.article-difficulty-beginner {
+    background: var(--difficulty-beginner-bg, #e5f3e9);
+    color: var(--difficulty-beginner-text, #267341);
+}
+
+.article-difficulty-intermediate {
+    background: var(--difficulty-intermediate-bg, #fff1da);
+    color: var(--difficulty-intermediate-text, #946200);
+}
+
+.article-difficulty-advanced {
+    background: var(--difficulty-advanced-bg, #fce8e8);
+    color: var(--difficulty-advanced-text, #a33232);
+}
+
+/* ==================================================
+   Article Search and Sorting
+   ================================================== */
+
+.author-table-search input {
+    width: 180px;
+    padding: 0.35rem 0.55rem;
+    border: 1px solid var(--md-default-fg-color--lightest);
+    border-radius: 6px;
+    background: var(--md-default-bg-color);
+    color: var(--md-default-fg-color);
+    font-size: 0.65rem;
+}
+
+.author-table-search input:focus {
+    outline: 1px solid var(--md-typeset-a-color);
+}
+
+.article-sort-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.article-sort-indicator {
+    color: var(--md-default-fg-color--light);
+    font-size: 0.6rem;
+}
+
+.article-sort-button:hover {
+    color: var(--md-typeset-a-color);
+}
+
+.author-table-empty {
+    padding: 0.8rem;
+    text-align: center;
+    font-size: 0.7rem;
+    color: var(--md-default-fg-color--light);
+}
+
+/* ==================================================
+   Article Table Dropdown Filters
+   ================================================== */
+
+.md-typeset .author-table-search input {
+    width: 190px;
+    padding: 0.4rem 0.6rem;
+    border: 1px solid var(--md-default-fg-color--lighter);
+    border-radius: 6px;
+}
+
+.article-column-menu {
+    position: fixed;
+    z-index: 1000;
+    width: min(220px, calc(100vw - 16px));
+    max-height: calc(100dvh - 16px);
+    overflow-y: auto;
+    padding: 8px;
+    border: 1px solid var(--md-default-fg-color--lightest);
+    border-radius: 8px;
+    background: var(--md-default-bg-color);
+    color: var(--md-default-fg-color);
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
+    font-size: 13px;
+}
+
+.article-menu-heading {
+    padding: 6px 8px;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--md-default-fg-color--light);
+}
+
+.article-menu-option,
+.article-menu-filter-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    padding: 7px 8px;
+    border: none;
+    border-radius: 4px;
+    background: transparent;
+    color: inherit;
+    text-align: left;
+    font: inherit;
+    cursor: pointer;
+}
+
+.article-menu-option:hover,
+.article-menu-filter-option:hover,
+.article-menu-option.selected {
+    background: var(--md-code-bg-color);
+}
+
+.article-menu-filter-option input {
+    width: 14px;
+    height: 14px;
+    margin: 0;
+    accent-color: #078579;
+    cursor: pointer;
+}
+
+.article-filter-count {
+    margin-left: auto;
+    font-size: 11px;
+    color: var(--md-default-fg-color--light);
+}
+
+.article-menu-clear {
+    padding: 6px 8px;
+    color: var(--md-typeset-a-color);
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.article-sort-button.is-filtered {
+    color: var(--md-typeset-a-color);
+}
+
+.active-article-filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 0.6rem;
+}
+
+.article-filter-chip {
+    padding: 4px 8px;
+    border: 1px solid var(--md-default-fg-color--lightest);
+    border-radius: 5px;
+    background: var(--md-code-bg-color);
+    color: var(--md-typeset-a-color);
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.article-clear-filters {
+    padding: 4px 8px;
+    font-size: 11px;
+    color: var(--md-typeset-a-color);
+    cursor: pointer;
+}
+
+/* ==================================================
+   Contributor Dashboard — Visual Refinement
+   ================================================== */
+
+/* Centralized dashboard theme colors */
+
+[data-md-color-scheme="default"] .author-profile-dashboard {
+    --dashboard-card-bg: #ffffff;
+    --dashboard-border: #d7e2e4;
+    --dashboard-header-bg: #f0f5f5;
+    --dashboard-accent-bg: #eaf5f4;
+    --dashboard-accent-border: #c5ddda;
+    --dashboard-shadow: 0 2px 6px rgba(20, 45, 55, 0.04);
+}
+
+[data-md-color-scheme="slate"] .author-profile-dashboard {
+    --dashboard-card-bg: #242c35;
+    --dashboard-border: #394750;
+    --dashboard-header-bg: #293540;
+    --dashboard-accent-bg: #193334;
+    --dashboard-accent-border: #355858;
+    --dashboard-shadow: none;
+}
+
+/* Author page background only */
+
+[data-md-color-scheme="default"]
+.md-main:has(.author-profile-dashboard) {
+    background: #f3f7f7;
+}
+
+[data-md-color-scheme="slate"]
+.md-main:has(.author-profile-dashboard) {
+    background: #1c232b;
+}
+
+/* Consistent section cards */
+
+.author-profile-dashboard .author-profile-card,
+.author-profile-dashboard .author-analytics-card,
+.author-profile-dashboard .author-articles {
+    border: 1px solid var(--dashboard-border);
+    border-radius: 10px;
+    box-shadow: var(--dashboard-shadow);
+}
+
+/* Profile card */
+
+.author-profile-dashboard .author-profile-card {
+    background: var(--dashboard-accent-bg);
+    border-color: var(--dashboard-accent-border);
+}
+
+/* Published articles card */
+
+.author-profile-dashboard .author-articles {
+    padding: 0.8rem;
+    margin-top: 0.8rem;
+    background: var(--dashboard-card-bg);
+}
+
+.author-profile-dashboard .author-article-count {
+    background: var(--dashboard-accent-bg);
+    border: 1px solid var(--dashboard-accent-border);
+}
+
+/* Analytics cards */
+
+.author-profile-dashboard .author-analytics-card {
+    background: var(--dashboard-card-bg);
+    padding: 0.8rem;
+}
+
+/* Section heading separators */
+
+.md-typeset .author-analytics-card > h3,
+.author-analytics-card .analytics-card-heading {
+    padding-bottom: 0.45rem;
+    border-bottom: 1px solid var(--dashboard-border);
+    margin-bottom: 0.6rem;
+}
+
+.md-typeset .analytics-card-heading h3 {
+    margin: 0;
+}
+
+/* Table appearance */
+
+.author-profile-dashboard .author-table-container {
+    border-color: var(--dashboard-border);
+    border-radius: 6px;
+}
+
+.author-profile-dashboard .author-article-table th {
+    background: var(--dashboard-header-bg);
+}
+
+.author-profile-dashboard .author-article-table td {
+    border-top-color: var(--dashboard-border);
+}
+
+.author-profile-dashboard .author-article-table tbody tr:hover {
+    background: var(--dashboard-accent-bg);
+}
+
+/* Achievement count badge */
+
+.author-profile-dashboard .achievement-count {
+    padding: 0.1rem 0.35rem;
+    border-radius: 4px;
+    background: var(--dashboard-accent-bg);
+    border: 1px solid var(--dashboard-accent-border);
+}
+
+/* Highlight the next achievement */
+
+.author-profile-dashboard .next-achievement {
+    background: var(--dashboard-accent-bg);
+    border-color: var(--dashboard-accent-border);
+}
+
+/* Analytics divider */
+
+.md-typeset .author-profile-dashboard .analytics-divider {
+    border-top-color: var(--dashboard-border);
+}
+
+
+/* ==================================================
+   Compact Contributor Profile
+   ================================================== */
+
+.author-profile-dashboard .author-profile-card {
+    padding: 0.85rem;
+    border-radius: 8px;
+}
+
+[data-md-color-scheme="default"]
+.author-profile-dashboard .author-profile-card {
+    background: #eaf5f4;
+    border-color: #c5ddda;
+}
+
+[data-md-color-scheme="slate"]
+.author-profile-dashboard .author-profile-card {
+    background: #193334;
+    border-color: #2c5050;
+}
+
+.author-profile-dashboard .author-profile-header {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin: 0;
+}
+
+.author-profile-dashboard .author-avatar {
+    width: 48px;
+    height: 48px;
+    flex: 0 0 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.author-profile-title {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.md-typeset .author-profile-title h1 {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--md-default-fg-color);
+}
+
+.author-profile-dashboard .author-role {
+    font-size: 0.7rem;
+    margin: 0.1rem 0 0;
+}
+
+.author-profile-dashboard .author-social-links {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin: 0;
+}
+
+.md-typeset .author-profile-dashboard
+.author-social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.1rem;
+    margin: 0;
+    background: transparent;
+    border: 0;
+    color: var(--md-default-fg-color--light);
+}
+
+.author-profile-dashboard .author-social-links svg {
+    width: 15px;
+    height: 15px;
+    fill: currentColor;
+}
+
+.md-typeset .author-profile-dashboard
+.author-social-links a:hover {
+    color: var(--md-typeset-a-color);
+}
+
+.md-typeset .author-profile-dashboard .author-bio {
+    margin: 0.6rem 0 0;
+    font-size: 0.7rem;
+    line-height: 1.6;
+}
+
+
+/* ==================================================
+   Premium Author Profile Card
+   ================================================== */
+
+/* Shared author profile and article header palette */
+
+[data-md-color-scheme="default"]
+:is(.author-profile-dashboard, .article-header-card) {
+    --profile-card-bg: #ffffff;
+    --profile-accent: #087e82;
+    --profile-title: #172d3a;
+    --profile-role: #087e82;
+    --profile-body: #455a64;
+    --profile-social-bg: #f2f6f6;
+    --profile-social-color: #405d65;
+    --profile-divider: #e0e8e9;
+    --profile-topic-bg: #eaf5f4;
+    --profile-social-hover-text: #ffffff;
+    --difficulty-beginner-bg: #e5f3e9;
+    --difficulty-beginner-text: #267341;
+    --difficulty-intermediate-bg: #fff1da;
+    --difficulty-intermediate-text: #946200;
+    --difficulty-advanced-bg: #fce8e8;
+    --difficulty-advanced-text: #a33232;
+}
+
+[data-md-color-scheme="slate"]
+:is(.author-profile-dashboard, .article-header-card) {
+    --profile-card-bg: #242c35;
+    --profile-accent: #63c5b9;
+    --profile-title: #e7f0f2;
+    --profile-role: #85d4ca;
+    --profile-body: #c0cdd2;
+    --profile-social-bg: #303e46;
+    --profile-social-color: #b8d0d3;
+    --profile-divider: #394750;
+    --profile-topic-bg: #254747;
+    --profile-social-hover-text: #172d3a;
+    --difficulty-beginner-bg: #203c2d;
+    --difficulty-beginner-text: #95d5a8;
+    --difficulty-intermediate-bg: #493b22;
+    --difficulty-intermediate-text: #f4cd83;
+    --difficulty-advanced-bg: #492b30;
+    --difficulty-advanced-text: #f2a5ae;
+}
+
+/* White profile card with subtle accent */
+
+[data-md-color-scheme]
+.author-profile-dashboard .author-profile-card {
+    background: var(--profile-card-bg);
+    border: 1px solid var(--dashboard-border);
+    border-left: 3px solid var(--profile-accent);
+    border-radius: 10px;
+    padding: 0.9rem;
+    box-shadow: var(--dashboard-shadow);
+}
+
+/* Author header */
+
+.author-profile-dashboard .author-profile-header {
+    gap: 0.7rem;
+}
+
+.author-profile-dashboard .author-avatar {
+    width: 56px;
+    height: 56px;
+    flex: 0 0 56px;
+    border: 1px solid var(--dashboard-border);
+    border-radius: 50%;
+}
+
+/* Author name */
+
+.md-typeset .author-profile-title h1 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    color: var(--profile-title);
+}
+
+/* Author role */
+
+.md-typeset .author-profile-dashboard .author-role {
+    color: var(--profile-role);
+    font-size: 0.68rem;
+    font-weight: 500;
+    margin-top: 0.2rem;
+}
+
+/* Social icon buttons */
+
+.md-typeset .author-profile-dashboard
+.author-social-links a {
+    width: 26px;
+    height: 26px;
+    padding: 0;
+    border-radius: 5px;
+    border: 1px solid var(--profile-divider);
+    background: var(--profile-social-bg);
+    color: var(--profile-social-color);
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.md-typeset .author-profile-dashboard
+.author-social-links a:hover {
+    background: var(--profile-accent);
+    border-color: var(--profile-accent);
+    color: var(--profile-social-hover-text, #ffffff);
+}
+
+.author-profile-dashboard .author-social-links svg {
+    width: 13px;
+    height: 13px;
+}
+
+/* Biography */
+
+.md-typeset .author-profile-dashboard .author-bio {
+    border-top: 1px solid var(--profile-divider);
+    padding-top: 0.6rem;
+    margin: 0.7rem 0 0;
+    color: var(--profile-body);
+    font-size: 0.72rem;
+    line-height: 1.65;
+}
+
+/* Compact identity alignment for narrow author profiles */
+@media screen and (max-width: 600px) {
+    .author-profile-dashboard .author-profile-header {
+        flex-direction: row;
+        text-align: left;
+    }
+
+    .author-profile-dashboard .author-profile-info {
+        min-width: 0;
+    }
+
+    .author-profile-dashboard .author-profile-title {
+        overflow-wrap: anywhere;
+    }
+}
+
+
+/* ==================================================
+   Article Author Engagement & Profile Discovery
+   ================================================== */
+
+.article-header-card .article-author {
+    flex: 1 1 100%;
+    width: 100%;
+    min-width: 0;
+    align-items: center;
+}
+
+.article-header-card .article-author-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.article-header-card .article-author-identity {
+    flex-basis: 100%;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+}
+
+/* Explore Author Profile */
+
+.md-typeset .article-header-card .article-author-explore {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    margin-left: auto;
+    padding: 0.25rem 0.4rem;
+    border-radius: 5px;
+    font-size: 0.65rem;
+    font-weight: 500;
+    color: var(--profile-accent);
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color 0.2s ease;
+}
+
+.article-header-card .article-author-explore svg {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+    fill: currentColor;
+}
+
+.md-typeset .article-header-card .article-author-explore:hover {
+    background: var(--profile-social-bg);
+    text-decoration: underline;
+}
+
+.article-header-card .article-author-explore:focus-visible {
+    outline: 2px solid var(--profile-accent);
+    outline-offset: 2px;
+}
+
+/* Contributor Statistics */
+
+.article-header-card .article-author-engagement {
+    flex-basis: 100%;
+    margin-top: 0.2rem;
+}
+
+.article-header-card .article-author-stats {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.75rem;
+}
+
+.article-header-card .article-author-stat {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    font-size: 0.6rem;
+    font-weight: 400;
+    color: var(--profile-body);
+}
+
+.article-header-card .article-stat-icon {
+    display: inline-flex;
+    align-items: center;
+}
+
+.article-header-card .article-stat-icon svg {
+    width: 12px;
+    height: 12px;
+    fill: currentColor;
+}
+
+/* Mobile Responsiveness */
+
+@media screen and (max-width: 600px) {
+
+    .article-header-card .article-author {
+        align-items: flex-start;
+    }
+
+    .md-typeset .article-header-card .article-author-explore {
+        margin-left: 0;
+        padding-left: 0;
+        flex-basis: 100%;
+    }
+
+}
