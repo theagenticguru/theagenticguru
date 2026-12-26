@@ -1393,12 +1393,12 @@
   
 
 
-<h1 id="ql-003">QL-003<a class="headerlink" href="#ql-003" title="Permanent link">&para;</a></h1>
-<h2 id="question">Question<a class="headerlink" href="#question" title="Permanent link">&para;</a></h2>
+<h1 id="ql-003">QL-003</h1>
+<h2 id="question">Question</h2>
 <p>What is the difference between <code>super().__init__()</code> and <code>ParentClass.__init__()</code>?</p>
 <p>Topic: Inheritance</p>
 <p>Favorite: Yes</p>
-<h2 id="answer">Answer<a class="headerlink" href="#answer" title="Permanent link">&para;</a></h2>
+<h2 id="answer">Answer</h2>
 <p><div class="highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="k">class</span><span class="w"> </span><span class="nc">Parent</span><span class="p">:</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">):</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>        <span class="bp">self</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="n">name</span>
@@ -1408,7 +1408,7 @@
 </span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>        <span class="c1"># Alternative: Parent.__init__(self, name)</span>
 </span></code></pre></div>
 Do not pass self explicitly to the bound super method. In a diamond D(B,C), where B and C inherit A, MRO is D, B, C, A, object. Cooperative super calls follow that order; direct calls can bypass it.</p>
-<h2 id="recall">Recall<a class="headerlink" href="#recall" title="Permanent link">&para;</a></h2>
+<h2 id="recall">Recall</h2>
 <p>super follows MRO and binds self; direct parent call requires self; prefer cooperative inheritance.</p>
 <p><em>Consolidated reconstruction from available learning records, not a verbatim transcript.</em></p>
 
@@ -1577,6 +1577,8 @@ Do not pass self explicitly to the bound super method. In a diamond D(B,C), wher
         <script src="../../../javascripts/article-table.js"></script>
       
         <script src="../../../javascripts/article-sharing.js"></script>
+      
+        <script src="../../../javascripts/article-quiz.js"></script>
       
     
   </body>

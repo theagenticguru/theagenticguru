@@ -1393,12 +1393,12 @@
   
 
 
-<h1 id="ql-004">QL-004<a class="headerlink" href="#ql-004" title="Permanent link">&para;</a></h1>
-<h2 id="question">Question<a class="headerlink" href="#question" title="Permanent link">&para;</a></h2>
+<h1 id="ql-004">QL-004</h1>
+<h2 id="question">Question</h2>
 <p>Can we define private properties in a module instead of a class?</p>
 <p>Topic: Encapsulation</p>
 <p>Favorite: Yes</p>
-<h2 id="answer">Answer<a class="headerlink" href="#answer" title="Permanent link">&para;</a></h2>
+<h2 id="answer">Answer</h2>
 <p><div class="highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="c1"># settings.py</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="n">_internal</span> <span class="o">=</span> <span class="mi">42</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="n">__secret</span> <span class="o">=</span> <span class="s1">'example'</span>
@@ -1407,7 +1407,7 @@
 </span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="k">return</span> <span class="n">_internal</span>
 </span></code></pre></div>
 Module attributes remain explicitly accessible. Double underscores do not cause class-style name mangling at module level. <code>__all__</code> controls wildcard imports, not security. Never store real secrets in source.</p>
-<h2 id="recall">Recall<a class="headerlink" href="#recall" title="Permanent link">&para;</a></h2>
+<h2 id="recall">Recall</h2>
 <p>_name is internal convention; __name is mangled in classes, not modules; <strong>all</strong> controls wildcard imports.</p>
 <p><em>Consolidated reconstruction from available learning records, not a verbatim transcript.</em></p>
 
@@ -1576,6 +1576,8 @@ Module attributes remain explicitly accessible. Double underscores do not cause 
         <script src="../../../javascripts/article-table.js"></script>
       
         <script src="../../../javascripts/article-sharing.js"></script>
+      
+        <script src="../../../javascripts/article-quiz.js"></script>
       
     
   </body>
