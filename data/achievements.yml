@@ -1,0 +1,41 @@
+first-article:
+  name: First Article
+  description: Publish your first article.
+  metric: published_articles
+  target: 1
+  icon: file-check
+
+knowledge-builder:
+  name: Knowledge Builder
+  description: Publish 5 learning articles.
+  metric: published_articles
+  target: 5
+  icon: book-open
+
+knowledge-champion:
+  name: Knowledge Champion
+  description: Publish 10 learning articles.
+  metric: published_articles
+  target: 10
+  icon: trophy
+
+community-pillar:
+  name: Community Pillar
+  description: Publish 25 learning articles.
+  metric: published_articles
+  target: 25
+  icon: award
+
+distinguished-contributor:
+  name: Distinguished Contributor
+  description: Publish 50 learning articles.
+  metric: published_articles
+  target: 50
+  icon: medal
+
+knowledge-architect:
+  name: Knowledge Architect
+  description: Publish 100 learning articles.
+  metric: published_articles
+  target: 100
+  icon: graduation-cap

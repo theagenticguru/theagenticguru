@@ -1,0 +1,19 @@
+python:
+  name: Python
+  description: Python programming and software engineering
+
+machine-learning:
+  name: Machine Learning
+  description: Machine learning concepts and implementations
+
+ai-engineering:
+  name: AI Engineering
+  description: Engineering AI-powered applications
+
+agentic-ai:
+  name: Agentic AI
+  description: AI agents, workflows and orchestration
+
+system-design:
+  name: System Design
+  description: Software architecture and scalable systems

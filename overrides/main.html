@@ -25,10 +25,66 @@
 {% endblock %}
 
 {% block content %}
+
   {% if is_question and (page.previous_page or page.next_page) %}
     <div class="page-navigation-inline{% if "toc" not in page.meta.hide and "toc.integrate" not in features %} page-navigation-inline--compact{% endif %}">
       {% include "partials/page-navigation.html" %}
     </div>
   {% endif %}
-  {{ super() }}
+
+  {% if page and page.file.src_path.startswith("learn/") and page.meta.authors %}
+
+    {% set article_content = super() %}
+    {% set sections = article_content.split("</h1>", 1) %}
+    {% set heading = sections[0].split("<h1", 1) %}
+
+    {% if sections | length == 2 and heading | length == 2 %}
+
+      {{ heading[0] | safe }}
+
+      <div class="article-header-card">
+
+        <h1{{ heading[1] | safe }}</h1>
+
+        {% set topics = config.extra.topic_registry or {} %}
+        {% set difficulties = config.extra.difficulty_registry or {} %}
+
+        {% set topic = topics.get(page.meta.topic_id) %}
+        {% set difficulty = difficulties.get(page.meta.difficulty) %}
+
+        <div class="article-header-badges">
+          {% if topic %}
+            <span class="article-header-badge">
+              {{ topic.name | e }}
+            </span>
+          {% endif %}
+
+          {% if difficulty %}
+            <span class="article-header-badge article-difficulty-{{ page.meta.difficulty | e }}">
+              {{ difficulty.name | e }}
+            </span>
+          {% endif %}
+        </div>
+
+        <hr class="article-header-divider">
+
+        {% include "partials/article-author.html" %}
+
+      </div>
+
+      {{ sections[1] | safe }}
+
+    {% else %}
+
+      {% include "partials/article-author.html" %}
+      {{ article_content | safe }}
+
+    {% endif %}
+
+  {% else %}
+
+    {{ super() }}
+
+  {% endif %}
+
 {% endblock %}
