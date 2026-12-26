@@ -1,0 +1,57 @@
+{% set public_url = config.extra.public_site_url %}
+{% set share_url = public_url.rstrip("/") ~ "/" ~ share_path.lstrip("/") %}
+
+<div class="article-share-actions" data-article-share>
+
+    <!-- LinkedIn -->
+
+    <a class="article-share-button share-linkedin"
+       href="https://www.linkedin.com/sharing/share-offsite/?url={{ share_url | urlencode }}"
+       target="_blank"
+       rel="noopener noreferrer"
+       title="Share on LinkedIn"
+       aria-label="Share {{ share_title | e }} on LinkedIn">
+
+        <span aria-hidden="true">
+            {% include ".icons/fontawesome/brands/linkedin.svg" %}
+        </span>
+
+    </a>
+
+    <!-- WhatsApp -->
+
+    <a class="article-share-button share-whatsapp"
+       href="https://wa.me/?text={{ (share_title ~ ' ' ~ share_url) | urlencode }}"
+       target="_blank"
+       rel="noopener noreferrer"
+       title="Share on WhatsApp"
+       aria-label="Share {{ share_title | e }} on WhatsApp">
+
+        <span aria-hidden="true">
+            {% include ".icons/fontawesome/brands/whatsapp.svg" %}
+        </span>
+
+    </a>
+
+    <!-- Copy Link -->
+
+    <button type="button"
+            class="article-share-button share-copy"
+            data-copy-link="{{ share_url | e }}"
+            title="Copy article link"
+            aria-label="Copy link to {{ share_title | e }}">
+
+        <span aria-hidden="true">
+            {% include ".icons/material/link-variant.svg" %}
+        </span>
+
+    </button>
+
+    <!-- Copy Confirmation -->
+
+    <span class="article-share-status"
+          data-share-status
+          role="status"
+          aria-live="polite"></span>
+
+</div>

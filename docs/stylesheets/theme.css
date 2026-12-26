@@ -1504,3 +1504,243 @@
     }
 
 }
+
+/* ==================================================
+   Article Sharing Actions
+   ================================================== */
+
+.article-share-actions {
+    --share-linkedin-color: #0a66c2;
+    --share-linkedin-bg: #edf5fc;
+
+    --share-whatsapp-color: #168c58;
+    --share-whatsapp-bg: #e8f6ee;
+
+    --share-copy-color: #64748b;
+    --share-copy-bg: #f1f5f9;
+
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+}
+
+/* Shared icon buttons */
+
+.md-typeset .article-share-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 28px;
+    height: 28px;
+    padding: 0;
+
+    border: 1px solid transparent;
+    border-radius: 5px;
+
+    cursor: pointer;
+    text-decoration: none;
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.article-share-button > span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.md-typeset .article-share-button svg {
+    display: block;
+    width: 14px;
+    height: 14px;
+    max-width: 14px;
+    max-height: 14px;
+    fill: currentColor;
+}
+
+/* LinkedIn */
+
+.md-typeset .share-linkedin {
+    color: var(--share-linkedin-color);
+    background: var(--share-linkedin-bg);
+}
+
+/* WhatsApp */
+
+.md-typeset .share-whatsapp {
+    color: var(--share-whatsapp-color);
+    background: var(--share-whatsapp-bg);
+}
+
+/* Copy link */
+
+.md-typeset .share-copy {
+    color: var(--share-copy-color);
+    background: var(--share-copy-bg);
+}
+
+/* Hover and keyboard focus */
+
+.md-typeset .article-share-button:hover {
+    color: inherit;
+    border-color: currentColor;
+}
+
+.md-typeset .share-linkedin:hover {
+    color: var(--share-linkedin-color);
+}
+
+.md-typeset .share-whatsapp:hover {
+    color: var(--share-whatsapp-color);
+}
+
+.md-typeset .share-copy:hover {
+    color: var(--share-copy-color);
+}
+
+.article-share-button:focus-visible {
+    outline: 2px solid var(--profile-accent, #087f79);
+    outline-offset: 2px;
+}
+
+/* Article header placement */
+
+.article-header-card .article-header-badges {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+}
+
+.article-header-sharing {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-left: auto;
+}
+
+.article-share-label {
+    font-size: 0.65rem;
+    font-weight: 500;
+    color: var(--profile-body);
+    white-space: nowrap;
+}
+
+/* Author profile article table placement */
+
+.article-table-title-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+}
+
+.article-table-sharing {
+    display: flex;
+    align-items: center;
+}
+
+.article-table-sharing .article-share-button {
+    width: 26px;
+    height: 26px;
+}
+
+.article-table-sharing .article-share-button svg {
+    width: 13px;
+    height: 13px;
+}
+
+/* Copy confirmation */
+
+.article-share-status {
+    font-size: 0.6rem;
+    font-weight: 500;
+    color: var(--profile-accent, #087f79);
+}
+
+.article-share-status:empty {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+
+/* Dark theme */
+
+[data-md-color-scheme="slate"] .article-share-actions {
+    --share-linkedin-color: #72b7ff;
+    --share-linkedin-bg: rgba(10, 102, 194, 0.16);
+
+    --share-whatsapp-color: #62dba0;
+    --share-whatsapp-bg: rgba(22, 140, 88, 0.16);
+
+    --share-copy-color: #b6c2d0;
+    --share-copy-bg: rgba(148, 163, 184, 0.12);
+}
+
+/* Mobile responsiveness */
+
+@media screen and (max-width: 600px) {
+
+    .article-header-sharing {
+        margin-left: 0;
+        flex-basis: 100%;
+        margin-top: 0.2rem;
+    }
+
+    .md-typeset .article-share-button,
+    .article-table-sharing .article-share-button {
+        width: 36px;
+        height: 36px;
+    }
+
+}
+
+/* ==================================================
+   Article Sharing Alignment & Success Feedback
+   ================================================== */
+
+.md-typeset .article-header-card .article-header-badges {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+    align-self: stretch;
+}
+
+.md-typeset .article-header-card .article-header-sharing {
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-left: auto;
+}
+
+/* Copy link success feedback */
+
+.md-typeset .article-share-status {
+    color: #15803d;
+    font-weight: 600;
+    font-size: 0.6rem;
+}
+
+/* Dark theme */
+
+[data-md-color-scheme="slate"] .md-typeset .article-share-status {
+    color: #4ade80;
+}
+
+/* Mobile layout */
+
+@media screen and (max-width: 600px) {
+
+    .md-typeset .article-header-card .article-header-sharing {
+        flex-basis: 100%;
+        justify-content: flex-end;
+    }
+
+}
