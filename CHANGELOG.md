@@ -17,6 +17,10 @@ documented in this file.
 - Contributor analytics and topic distribution.
 - Achievement system with progression tracking and next milestone.
 - Author profile discovery link and contributor statistics in articles.
+- Added LinkedIn, WhatsApp and copy-link sharing actions to article headers and contributor profiles.
+- Introduced a reusable sharing component with dynamic public URLs, accessible controls and copy confirmation.
+- Added responsive sharing controls with light and dark theme support.
+  
 
 ## changed
 - Updated the Privacy Policy to disclose the discussion  integration.

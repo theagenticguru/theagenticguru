@@ -19,10 +19,12 @@ copyright: >
 
 
 extra:
+  public_site_url: https://theagenticguru.com/
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/arpansaini21
       name: GitHub Profile
+  
 
 theme:
   name: material
@@ -109,3 +111,4 @@ hooks:
 
 extra_javascript:
   - javascripts/article-table.js
+  - javascripts/article-sharing.js
