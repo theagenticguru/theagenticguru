@@ -209,3 +209,58 @@
     width: 44px;
     height: 44px;
 }
+
+/* Knowledge Library */
+
+.md-typeset .knowledge-library h1 {
+    margin: 0 0 0.4rem;
+    font-weight: 700;
+    color: var(--tag-text-primary);
+}
+
+.md-typeset .knowledge-description {
+    margin: 0 0 1.2rem;
+    color: var(--tag-text-secondary);
+}
+
+.md-typeset .knowledge-grid {
+    gap: 14px;
+}
+
+.md-typeset .knowledge-grid .career-card {
+    min-height: 170px;
+    padding: 18px;
+}
+
+.knowledge-grid .career-card-top {
+    margin-bottom: 12px;
+}
+
+.knowledge-icon svg {
+    width: 24px;
+    height: 24px;
+    fill: currentColor;
+}
+
+.md-typeset .knowledge-grid .career-card p {
+    margin-bottom: 15px;
+}
+
+.knowledge-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: auto;
+    font-size: 0.65rem;
+}
+
+.knowledge-article-count {
+    color: var(--tag-text-secondary);
+}
+
+[data-md-color-scheme="slate"] .knowledge-icon {
+    background: #29494e;
+    color: #69d8ca;
+}

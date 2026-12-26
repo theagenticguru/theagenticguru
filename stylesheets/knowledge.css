@@ -1,0 +1,635 @@
+/* ==================================================
+   Knowledge Library — Page Background
+   ================================================== */
+
+[data-md-color-scheme="default"]
+.md-main:has(.knowledge-domain, .knowledge-library) {
+    background: #f3f7f7;
+}
+
+[data-md-color-scheme="slate"]
+.md-main:has(.knowledge-domain, .knowledge-library) {
+    background: #1c232b;
+}
+
+
+/* ==================================================
+   Knowledge — Theme Colours
+   ================================================== */
+
+.knowledge-domain {
+    --knowledge-card: #ffffff;
+    --knowledge-heading: #172d3a;
+    --knowledge-text: #344154;
+    --knowledge-muted: #647783;
+    --knowledge-accent: #087e82;
+    --knowledge-border: #d7e2e4;
+    --knowledge-fold-bg: #f4f6f7;
+    --knowledge-fold-border: #d9dfe2;
+    --knowledge-highlight: #eaf5f4;
+    --knowledge-status-bg: #f0f5f5;
+
+    --knowledge-beginner-bg: #e5f3e9;
+    --knowledge-beginner-text: #267341;
+    --knowledge-intermediate-bg: #fff1da;
+    --knowledge-intermediate-text: #946200;
+    --knowledge-advanced-bg: #fce8e8;
+    --knowledge-advanced-text: #a33232;
+}
+
+[data-md-color-scheme="slate"] .knowledge-domain {
+    --knowledge-card: #242c35;
+    --knowledge-heading: #e7f0f2;
+    --knowledge-text: #dbe4eb;
+    --knowledge-muted: #b0bec5;
+    --knowledge-accent: #69d8ca;
+    --knowledge-border: #394750;
+    --knowledge-fold-bg: #252c34;
+    --knowledge-fold-border: #3d4852;
+    --knowledge-highlight: #254747;
+    --knowledge-status-bg: #293540;
+
+    --knowledge-beginner-bg: #203c2d;
+    --knowledge-beginner-text: #95d5a8;
+    --knowledge-intermediate-bg: #493b22;
+    --knowledge-intermediate-text: #f4cd83;
+    --knowledge-advanced-bg: #492b30;
+    --knowledge-advanced-text: #f2a5ae;
+}
+
+
+/* ==================================================
+   Page Layout and Header
+   ================================================== */
+
+.knowledge-domain {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 1rem 0 2rem;
+}
+
+.knowledge-domain[hidden],
+.knowledge-domain [hidden] {
+    display: none !important;
+}
+
+.knowledge-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .4rem;
+    font-size: .75rem;
+    color: var(--knowledge-muted);
+    margin-bottom: .8rem;
+}
+
+.md-typeset .knowledge-breadcrumb a {
+    color: var(--knowledge-accent);
+    text-decoration: none;
+}
+
+.md-typeset .knowledge-domain h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--knowledge-heading);
+    margin: 0 0 .5rem;
+}
+
+.md-typeset .knowledge-description {
+    color: var(--knowledge-muted);
+    margin: 0 0 .8rem;
+}
+
+.knowledge-summary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .35rem;
+    margin-bottom: 1.2rem;
+}
+
+.knowledge-badge {
+    padding: .2rem .5rem;
+    border-radius: .25rem;
+    background: var(--knowledge-status-bg);
+    color: var(--knowledge-text);
+    font-size: .65rem;
+    font-weight: 600;
+}
+
+.knowledge-badge.available {
+    background: var(--knowledge-highlight);
+    color: var(--knowledge-accent);
+}
+
+.knowledge-domain-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 250px;
+    gap: .8rem;
+    align-items: start;
+}
+
+
+/* ==================================================
+   Learning Concepts Card
+   ================================================== */
+
+.knowledge-concepts {
+    min-width: 0;
+    background: var(--knowledge-card);
+    border: 1px solid var(--knowledge-border);
+    border-radius: .45rem;
+    padding: .7rem;
+}
+
+.knowledge-concepts-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .5rem;
+    margin-bottom: .7rem;
+}
+
+.md-typeset .knowledge-concepts-heading h2 {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--knowledge-heading);
+}
+
+.knowledge-result-count,
+.knowledge-group-count {
+    color: var(--knowledge-muted);
+    font-size: .65rem;
+}
+
+
+/* ==================================================
+   Search and Filter Toolbar
+   ================================================== */
+
+.knowledge-toolbar {
+    border: 1px solid var(--knowledge-border);
+    border-radius: .35rem;
+    padding: .55rem;
+    margin-bottom: .8rem;
+}
+
+.knowledge-filter-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: .4rem;
+}
+
+.knowledge-filter-row input,
+.knowledge-filter-row select {
+    width: 100%;
+    min-width: 0;
+    height: 1.95rem;
+    padding: .3rem .45rem;
+    border: 1px solid var(--knowledge-border);
+    border-radius: .25rem;
+    background: var(--knowledge-card);
+    color: var(--knowledge-text);
+    font: inherit;
+    font-size: .7rem;
+    box-sizing: border-box;
+}
+
+.knowledge-filter-row select {
+    cursor: pointer;
+    appearance: auto;
+}
+
+.knowledge-filter-row input::placeholder {
+    color: var(--knowledge-muted);
+}
+
+.knowledge-filter-row input:focus,
+.knowledge-filter-row select:focus {
+    outline: 2px solid var(--knowledge-accent);
+    outline-offset: 1px;
+}
+
+
+/* ==================================================
+   Availability Filters
+   ================================================== */
+
+.knowledge-status-filters {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .3rem;
+    margin-top: .5rem;
+    padding-top: .5rem;
+    border-top: 1px solid var(--knowledge-border);
+}
+
+.knowledge-status-filters button {
+    display: inline-flex;
+    align-items: center;
+    gap: .25rem;
+    padding: .25rem .45rem;
+    min-height: 1.55rem;
+    border: 1px solid transparent;
+    border-radius: .25rem;
+    background: var(--knowledge-status-bg);
+    color: var(--knowledge-text);
+    font-size: .65rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.knowledge-status-filters button svg {
+    width: .75rem;
+    height: .75rem;
+    fill: currentColor;
+}
+
+.knowledge-status-filters
+button[aria-pressed="true"] {
+    background: #087e82;
+    color: #ffffff;
+}
+
+.knowledge-status-filters [data-status-count] {
+    border-radius: .2rem;
+    padding: .05rem .2rem;
+    background: rgba(127, 127, 127, .12);
+}
+
+.knowledge-status-filters .knowledge-reset {
+    margin-left: auto;
+    background: transparent;
+    color: var(--knowledge-accent);
+}
+
+
+/* ==================================================
+   Collapsible Sections — Interview Accordion Style
+   ================================================== */
+
+.md-typeset details.knowledge-group {
+    margin: 0 0 .4rem;
+    padding: 0;
+    border: 1px solid var(--knowledge-fold-border);
+    border-radius: .35rem;
+    background: var(--knowledge-card);
+    box-shadow: none;
+    overflow: hidden;
+}
+
+.md-typeset details.knowledge-group > summary {
+    display: flex;
+    align-items: center;
+    gap: .4rem;
+    min-height: 2.25rem;
+    margin: 0;
+    padding: .5rem .65rem;
+    background: var(--knowledge-fold-bg);
+    color: var(--knowledge-accent);
+    font-size: .8rem;
+    font-weight: 600;
+    list-style: none;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.knowledge-group > summary::-webkit-details-marker {
+    display: none;
+}
+
+.knowledge-group > summary::marker {
+    content: "";
+}
+
+/* Remove the default MkDocs admonition icon */
+
+.md-typeset details.knowledge-group > summary::before {
+    display: none;
+}
+
+/* Right-aligned expandable chevron */
+
+.md-typeset details.knowledge-group > summary::after {
+    content: "";
+    display: block;
+    position: static;
+    flex-shrink: 0;
+    width: .32rem;
+    height: .32rem;
+    margin: 0 .1rem .12rem .2rem;
+    background: none;
+    mask: none;
+    border-right: 2px solid var(--knowledge-text);
+    border-bottom: 2px solid var(--knowledge-text);
+    transform: rotate(45deg);
+    transition: transform .15s ease;
+}
+
+.md-typeset details.knowledge-group[open] {
+    border-color: var(--knowledge-accent);
+}
+
+.md-typeset details.knowledge-group[open] > summary {
+    border-bottom: 1px solid var(--knowledge-fold-border);
+}
+
+.md-typeset details.knowledge-group[open] > summary::after {
+    transform: rotate(225deg);
+    margin-bottom: -.12rem;
+}
+
+.knowledge-group-icon {
+    display: inline-flex;
+    align-items: center;
+    color: var(--knowledge-accent);
+}
+
+.knowledge-group-icon svg {
+    width: .95rem;
+    height: .95rem;
+    fill: currentColor;
+}
+
+.knowledge-group-title {
+    flex: 1;
+    min-width: 0;
+}
+
+.knowledge-group-count {
+    font-weight: 400;
+    white-space: nowrap;
+}
+
+.knowledge-group-content {
+    padding: 0;
+    margin: 0;
+}
+
+
+/* ==================================================
+   Individual Concept Rows
+   ================================================== */
+
+.md-typeset .knowledge-group-content
+.knowledge-concept-row {
+    display: flex;
+    align-items: center;
+    gap: .4rem;
+    padding: .45rem .65rem;
+    margin: 0;
+    min-height: 2rem;
+    border-bottom: 1px solid var(--knowledge-border);
+    color: var(--knowledge-text);
+    text-decoration: none;
+    font-size: .75rem;
+    box-sizing: border-box;
+}
+
+.knowledge-concept-row:last-child {
+    border-bottom: 0;
+}
+
+.knowledge-concept-title {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.knowledge-concept-icon {
+    display: flex;
+    color: var(--knowledge-muted);
+}
+
+.knowledge-concept-icon svg {
+    width: .85rem;
+    height: .85rem;
+    fill: currentColor;
+}
+
+.knowledge-concept-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: .25rem;
+}
+
+.knowledge-concept-meta svg {
+    width: .8rem;
+    height: .8rem;
+    fill: var(--knowledge-accent);
+}
+
+.knowledge-planned {
+    color: var(--knowledge-muted);
+    font-size: .65rem;
+}
+
+.md-typeset
+.knowledge-concept-row[data-status="available"] {
+    color: var(--knowledge-accent);
+    background: var(--knowledge-highlight);
+    font-weight: 500;
+}
+
+.knowledge-concept-row[data-status="available"]
+.knowledge-concept-icon {
+    color: var(--knowledge-accent);
+}
+
+.md-typeset
+a.knowledge-concept-row:hover {
+    background: var(--knowledge-status-bg);
+}
+
+
+/* ==================================================
+   Difficulty and Availability Badges
+   ================================================== */
+
+.knowledge-difficulty,
+.knowledge-available {
+    display: inline-block;
+    padding: .12rem .35rem;
+    border-radius: .2rem;
+    font-size: .6rem;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.knowledge-difficulty.beginner {
+    background: var(--knowledge-beginner-bg);
+    color: var(--knowledge-beginner-text);
+}
+
+.knowledge-difficulty.intermediate {
+    background: var(--knowledge-intermediate-bg);
+    color: var(--knowledge-intermediate-text);
+}
+
+.knowledge-difficulty.advanced {
+    background: var(--knowledge-advanced-bg);
+    color: var(--knowledge-advanced-text);
+}
+
+.knowledge-available {
+    background: var(--knowledge-beginner-bg);
+    color: var(--knowledge-beginner-text);
+}
+
+
+/* ==================================================
+   Module Coverage Sidebar
+   ================================================== */
+
+.knowledge-coverage {
+    padding: .8rem;
+    border: 1px solid var(--knowledge-border);
+    border-radius: .45rem;
+    background: var(--knowledge-card);
+}
+
+.md-typeset .knowledge-coverage h3 {
+    margin: 0 0 .65rem;
+    font-size: .95rem;
+    font-weight: 700;
+    color: var(--knowledge-heading);
+}
+
+.knowledge-coverage-value {
+    color: var(--knowledge-accent);
+    font-size: 1.7rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.knowledge-coverage-progress {
+    appearance: none;
+    display: block;
+    width: 100%;
+    height: .3rem;
+    margin: .4rem 0 .6rem;
+    border: 0;
+    border-radius: 1rem;
+    background: var(--knowledge-border);
+    overflow: hidden;
+}
+
+.knowledge-coverage-progress::-webkit-progress-bar {
+    background: var(--knowledge-border);
+}
+
+.knowledge-coverage-progress::-webkit-progress-value {
+    background: var(--knowledge-accent);
+}
+
+.knowledge-coverage-progress::-moz-progress-bar {
+    background: var(--knowledge-accent);
+}
+
+.md-typeset .knowledge-coverage p {
+    margin: .4rem 0 .7rem;
+    font-size: .7rem;
+    color: var(--knowledge-muted);
+}
+
+.knowledge-coverage-stat {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: .3rem 0;
+    font-size: .7rem;
+    color: var(--knowledge-text);
+}
+
+.md-typeset .knowledge-coverage hr {
+    margin: .7rem 0;
+    border-color: var(--knowledge-border);
+}
+
+.knowledge-latest-label {
+    display: block;
+    color: var(--knowledge-muted);
+    font-size: .65rem;
+}
+
+.md-typeset .knowledge-latest-article {
+    display: block;
+    margin-top: .2rem;
+    color: var(--knowledge-accent);
+    font-weight: 600;
+    font-size: .75rem;
+    text-decoration: none;
+}
+
+
+/* ==================================================
+   Empty Results and Accessibility
+   ================================================== */
+
+.knowledge-empty {
+    text-align: center;
+    padding: 1rem;
+    color: var(--knowledge-muted);
+}
+
+.md-typeset .knowledge-empty p {
+    margin: .25rem 0;
+    font-size: .7rem;
+}
+
+.knowledge-domain summary:focus-visible,
+.knowledge-domain button:focus-visible,
+.knowledge-domain a:focus-visible {
+    outline: 2px solid var(--knowledge-accent);
+    outline-offset: -2px;
+}
+
+
+/* ==================================================
+   Responsive Layout
+   ================================================== */
+
+@media screen and (max-width: 760px) {
+
+    .knowledge-domain-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .knowledge-domain {
+        padding-top: .5rem;
+    }
+
+    .md-typeset .knowledge-domain h1 {
+        font-size: 1.4rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .knowledge-filter-row {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .knowledge-filter-row input {
+        grid-column: 1 / -1;
+    }
+
+    .knowledge-concepts {
+        padding: .45rem;
+    }
+
+    .knowledge-concept-meta {
+        gap: .15rem;
+    }
+
+    .knowledge-group-count {
+        font-size: .6rem;
+    }
+
+}
