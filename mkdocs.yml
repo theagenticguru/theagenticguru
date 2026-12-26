@@ -89,6 +89,7 @@ extra_css:
   - stylesheets/contribute.css
   - stylesheets/header.css
   - stylesheets/branding.css
+  - stylesheets/knowledge.css
 
 markdown_extensions:
   - admonition
@@ -123,8 +124,10 @@ markdown_extensions:
 hooks:
   - hooks/article_metadata.py
   - hooks/interview_questions.py
+  - hooks/knowledge_library.py
 
 extra_javascript:
   - javascripts/article-table.js
   - javascripts/article-sharing.js
   - javascripts/article-quiz.js
+  - javascripts/knowledge-filter.js
