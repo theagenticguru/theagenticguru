@@ -7,7 +7,11 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you for helping improve TheAgenticGuru! Use this form to propose a new feature or an enhancement to existing functionality. Please provide as much detail as possible to help us understand your request.
+        Thank you for helping improve TheAgenticGuru!
+
+        Use this form to propose a new feature or an
+        enhancement to existing functionality.
+
   - type: dropdown
     id: category
     attributes:
