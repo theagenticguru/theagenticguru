@@ -1,0 +1,77 @@
+python:
+  name: Python Software Engineering
+  icon: material/language-python
+  description: Python foundations, OOP, design patterns and production engineering.
+  path: learn/python
+  sections:
+    foundations:
+      name: Python Foundations
+      concepts:
+        python-execution-model: Python execution model
+        mutable-immutable: Mutable vs. immutable objects
+        memory-management: Python memory management
+        functions: Functions, args and kwargs
+        type-hints: Python type hints
+
+    oop:
+      name: Object-Oriented Programming
+      concepts:
+        classes-and-objects: Classes and objects
+        constructors: Constructors and magic methods
+        encapsulation: Encapsulation
+        inheritance: Inheritance and super()
+        polymorphism: Polymorphism
+        abstract-classes: Abstract classes and interfaces
+        composition: Composition in Python
+        static-class-methods: Static and class methods
+
+    design-principles:
+      name: Software Design Principles
+      concepts:
+        single-responsibility: Single Responsibility Principle
+        open-closed: Open/Closed Principle
+        liskov-substitution: Liskov Substitution Principle
+        interface-segregation: Interface Segregation Principle
+        dependency-inversion: Dependency Inversion Principle
+        dependency-injection: Dependency Injection
+
+    production:
+      name: Production Engineering
+      concepts:
+        factory-pattern: Factory design pattern
+        strategy-pattern: Strategy design pattern
+        decorators: Decorators
+        exception-handling: Exception handling
+        unit-testing: Unit testing and mocking
+        project-architecture: Modular Python project architecture
+
+
+backend:
+  name: Backend & APIs
+  icon: material/api
+  description: HTTP, REST APIs and backend services.
+  path: learn/backend
+
+machine-learning:
+  name: Machine Learning
+  icon: material/brain
+  description: Models, algorithms and evaluation.
+  path: learn/machine-learning
+
+llm-engineering:
+  name: LLM Engineering
+  icon: material/chip
+  description: Language models, prompting and inference.
+  path: learn/llm-engineering
+
+rag-engineering:
+  name: RAG Engineering
+  icon: material/database-search
+  description: Retrieval, embeddings and grounding.
+  path: learn/rag-engineering
+
+agentic-ai:
+  name: Agentic AI
+  icon: material/robot-outline
+  description: AI agents, tools and orchestration.
+  path: learn/agentic-ai

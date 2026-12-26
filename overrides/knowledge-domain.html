@@ -1,0 +1,284 @@
+{% extends "main.html" %}
+
+{% set domain = config.extra.knowledge_domains.get(page.meta.knowledge_domain) %}
+{% set difficulties = config.extra.difficulty_registry %}
+
+{% block content %}
+
+<section class="career-section knowledge-domain">
+
+    <nav class="knowledge-breadcrumb">
+        <a href="{{ 'learn/' | url }}">Knowledge</a>
+        <span>/</span>
+        <span>{{ domain.name }}</span>
+    </nav>
+
+    <h1>{{ domain.name }}</h1>
+
+    <p class="knowledge-description">
+        {{ domain.description }}
+    </p>
+
+    <div class="knowledge-summary">
+
+        <span class="knowledge-badge available">
+            {{ domain.article_count }} published
+            {{ "article" if domain.article_count == 1 else "articles" }}
+        </span>
+
+        <span class="knowledge-badge">
+            {{ domain.planned_concepts }} planned concepts
+        </span>
+
+        {% if page.meta.knowledge_domain == "python" %}
+        <span class="knowledge-badge">
+            AI Engineer path
+        </span>
+        {% endif %}
+
+    </div>
+
+    <div class="knowledge-domain-layout">
+
+        <div class="knowledge-concepts">
+
+            <div class="knowledge-concepts-heading">
+                <h2>Learning concepts</h2>
+
+                <span class="knowledge-result-count"
+                      role="status"
+                      aria-live="polite">
+                </span>
+            </div>
+
+            <!-- Search and filters -->
+
+            <div class="knowledge-toolbar" hidden>
+
+                <div class="knowledge-filter-row">
+
+                    <input type="search"
+                           id="knowledge-search"
+                           placeholder="Search concepts..."
+                           aria-label="Search concepts">
+
+                    <select id="knowledge-section"
+                            aria-label="Filter by section">
+
+                        <option value="">All sections</option>
+
+                        {% for group in domain.groups %}
+                        <option value="{{ loop.index0 }}">
+                            {{ group.name }}
+                        </option>
+                        {% endfor %}
+
+                    </select>
+
+                    <select id="knowledge-difficulty"
+                            aria-label="Filter by difficulty">
+
+                        <option value="">All levels</option>
+
+                        {% for key, difficulty in difficulties.items() %}
+                        <option value="{{ key }}">
+                            {{ difficulty.name }}
+                        </option>
+                        {% endfor %}
+
+                    </select>
+
+                </div>
+
+                <div class="knowledge-status-filters">
+
+                    <button type="button"
+                            data-status-filter=""
+                            aria-pressed="true">
+                        All
+                        <span data-status-count></span>
+                    </button>
+
+                    <button type="button"
+                            data-status-filter="available"
+                            aria-pressed="false">
+
+                        {% include ".icons/material/check-circle-outline.svg" %}
+
+                        Available
+                        <span data-status-count></span>
+                    </button>
+
+                    <button type="button"
+                            data-status-filter="planned"
+                            aria-pressed="false">
+
+                        {% include ".icons/material/clock-outline.svg" %}
+
+                        Planned
+                        <span data-status-count></span>
+                    </button>
+
+                    <button type="button"
+                            class="knowledge-reset"
+                            hidden>
+                        Reset
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Collapsible concept sections -->
+
+            {% for group in domain.groups %}
+
+            <details class="knowledge-group"
+                     data-section="{{ loop.index0 }}">
+
+                <summary class="knowledge-group-heading">
+
+                    <span class="knowledge-group-icon">
+                        {% include ".icons/material/book-open-outline.svg" %}
+                    </span>
+
+                    <span class="knowledge-group-title">
+                        {{ group.name }}
+                    </span>
+
+                    <span class="knowledge-group-count">
+                        {{ group.rows | length }}
+                        {{ "concept" if group.rows | length == 1 else "concepts" }}
+                    </span>
+
+                </summary>
+
+                <div class="knowledge-group-content">
+
+                    {% for row in group.rows %}
+
+                    {% if row.available %}
+                    <a href="{{ row.url | url }}"
+                    {% else %}
+                    <div
+                    {% endif %}
+
+                        class="knowledge-concept-row"
+                        data-status="{{ 'available' if row.available else 'planned' }}"
+                        data-difficulty="{{ row.difficulty | default('', true) }}"
+                        data-search="{{ row.title | e }} {{ group.name | e }} {{ row.description | default('', true) | e }} {{ row.tags | default([], true) | join(' ') | e }}">
+
+                        <span class="knowledge-concept-icon">
+
+                            {% if row.available %}
+                                {% include ".icons/material/book-open-outline.svg" %}
+                            {% else %}
+                                {% include ".icons/material/file-document-outline.svg" %}
+                            {% endif %}
+
+                        </span>
+
+                        <span class="knowledge-concept-title">
+                            {{ row.title }}
+                        </span>
+
+                        <span class="knowledge-concept-meta">
+
+                            {% if row.available %}
+
+                                {% if row.difficulty in difficulties %}
+                                <span class="knowledge-difficulty {{ row.difficulty }}">
+                                    {{ difficulties[row.difficulty].name }}
+                                </span>
+                                {% endif %}
+
+                                <span class="knowledge-available">
+                                    Available
+                                </span>
+
+                                {% include ".icons/material/chevron-right.svg" %}
+
+                            {% else %}
+
+                                <span class="knowledge-planned">
+                                    Planned
+                                </span>
+
+                            {% endif %}
+
+                        </span>
+
+                    {% if row.available %}
+                    </a>
+                    {% else %}
+                    </div>
+                    {% endif %}
+
+                    {% endfor %}
+
+                </div>
+
+            </details>
+
+            {% endfor %}
+
+            <div class="knowledge-empty" hidden>
+                <strong>No matching concepts</strong>
+                <p>Try changing your search or filters.</p>
+            </div>
+
+        </div>
+
+        <!-- Module coverage -->
+
+        <aside class="knowledge-coverage">
+
+            <h3>Module coverage</h3>
+
+            <div class="knowledge-coverage-value">
+                {{ domain.coverage }}%
+            </div>
+
+            <progress class="knowledge-coverage-progress"
+                      value="{{ domain.coverage }}"
+                      max="100"
+                      aria-label="Module publication coverage">
+            </progress>
+
+            <p>
+                {{ domain.published_concepts }} of
+                {{ domain.total_concepts }} concepts published
+            </p>
+
+            <div class="knowledge-coverage-stat">
+                <span>Available</span>
+                <strong>{{ domain.published_concepts }}</strong>
+            </div>
+
+            <div class="knowledge-coverage-stat">
+                <span>Planned</span>
+                <strong>{{ domain.planned_concepts }}</strong>
+            </div>
+
+            {% if domain.latest_article %}
+
+            <hr>
+
+            <span class="knowledge-latest-label">
+                Latest article
+            </span>
+
+            <a class="knowledge-latest-article"
+               href="{{ domain.latest_article.url | url }}">
+                {{ domain.latest_article.title }}
+            </a>
+
+            {% endif %}
+
+        </aside>
+
+    </div>
+
+</section>
+
+{% endblock %}

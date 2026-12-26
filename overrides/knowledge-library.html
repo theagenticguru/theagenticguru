@@ -1,0 +1,80 @@
+{% extends "main.html" %}
+
+{% macro domain_content(domain) %}
+
+    <div class="career-card-top">
+
+        <span class="career-icon knowledge-icon"
+              aria-hidden="true">
+            {% include ".icons/" ~ domain.icon ~ ".svg" %}
+        </span>
+
+        <span class="career-status{% if domain.available %} available{% endif %}">
+            {{ "Available" if domain.available else "Planned" }}
+        </span>
+
+    </div>
+
+    <h3>{{ domain.name | e }}</h3>
+
+    <p>{{ domain.description | e }}</p>
+
+    <div class="knowledge-card-footer">
+
+        <span class="knowledge-article-count">
+            {{ domain.article_count }}
+            {{ "article" if domain.article_count == 1 else "articles" }}
+        </span>
+
+        {% if domain.available %}
+        <span class="career-action">
+            Browse concepts →
+        </span>
+        {% endif %}
+
+    </div>
+
+{% endmacro %}
+
+
+{% block content %}
+
+<section class="career-section knowledge-library">
+
+    <h1>Knowledge library</h1>
+
+    <p class="knowledge-description">
+        Explore technical concepts shared across
+        engineering career paths.
+    </p>
+
+    <div class="career-grid knowledge-grid">
+
+        {% for domain in config.extra.knowledge_domains.values() %}
+
+            {% if domain.available %}
+
+            <a class="career-card is-available"
+               href="{{ domain.url | url }}">
+
+                {{ domain_content(domain) }}
+
+            </a>
+
+            {% else %}
+
+            <div class="career-card">
+
+                {{ domain_content(domain) }}
+
+            </div>
+
+            {% endif %}
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+{% endblock %}
