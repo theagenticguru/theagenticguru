@@ -64,6 +64,20 @@
       </span>
       {% endif %}
 
+      {% if page.meta.reading_time %}
+
+      <span class="article-reading-time">
+
+        <span aria-hidden="true">
+          {% include ".icons/material/clock-outline.svg" %}
+        </span>
+
+        {{ page.meta.reading_time }} min read
+
+      </span>
+
+      {% endif %}
+
       <div class="article-header-sharing">
 
         <span class="article-share-label">

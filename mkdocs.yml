@@ -92,23 +92,39 @@ extra_css:
 
 markdown_extensions:
   - admonition
-  - attr_list # css
-  - md_in_html # html
-  - tables # table
+  - attr_list
+  - md_in_html
+  - tables
   - pymdownx.details
-  - pymdownx.superfences
+
+  - pymdownx.tabbed:
+      alternate_style: true
+
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
   - pymdownx.highlight:
       anchor_linenums: true
       line_spans: __span
+
   - toc:
-      permalink: true
+      permalink: false    
+      # permalink: '#'
+      # permalink: '¶'
+      
+
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
 
 hooks:
   - hooks/article_metadata.py
+  - hooks/interview_questions.py
 
 extra_javascript:
   - javascripts/article-table.js
   - javascripts/article-sharing.js
+  - javascripts/article-quiz.js
