@@ -25,6 +25,17 @@ on TheAgenticGuru.
 - [ ] Article discussions are enabled using `comments: true`.
 - [ ] All placeholder metadata has been replaced.
 
+## Article Sharing
+
+- [ ] LinkedIn sharing opens the correct article URL.
+- [ ] WhatsApp sharing includes the article title and URL.
+- [ ] Copy link copies the public article URL.
+- [ ] Copy confirmation displays correctly.
+- [ ] Sharing actions work from the article header.
+- [ ] Sharing actions work from the author profile.
+- [ ] Sharing icons render correctly in light and dark modes.
+- [ ] Sharing controls are usable on mobile devices.
+
 ## 3. Author Attribution
 
 - [ ] Author name and avatar render correctly.
@@ -64,11 +75,53 @@ on TheAgenticGuru.
 
 ## 7. User Experience
 
-- [ ] Article header renders correctly in light mode.
-- [ ] Article header renders correctly in dark mode.
-- [ ] Article layout is responsive on mobile devices.
-- [ ] Images, diagrams and code blocks render correctly.
-- [ ] Author links are accessible and usable.
+### Article Header
+
+- [ ] Article header renders correctly in light and dark themes.
+- [ ] Estimated reading time is generated automatically.
+- [ ] Author profile and social links work correctly.
+- [ ] LinkedIn, WhatsApp and copy-link sharing work correctly.
+
+### Learning Experience
+
+- [ ] Learn, Code, Interview and Practice tabs render correctly.
+- [ ] Content appears under the appropriate tab.
+- [ ] Section headings and table of contents links work.
+- [ ] References and further reading appear outside the tabs.
+- [ ] No placeholder content remains.
+
+### Visual Elements
+
+- [ ] Tables follow centralized table styling.
+- [ ] Mermaid diagrams render correctly, if included.
+- [ ] Images load correctly, if included.
+- [ ] Images include meaningful alternative text and attribution.
+- [ ] Code blocks and expected outputs render correctly.
+
+### Interview Questions
+
+- [ ] Referenced interview question IDs exist.
+- [ ] Questions and answers render dynamically.
+- [ ] Questions are collapsed by default.
+- [ ] Answers and code examples render on expansion.
+- [ ] Interview content is not manually duplicated.
+
+### Knowledge Checks
+
+- [ ] Quiz questions are collapsible.
+- [ ] Single-answer questions evaluate correctly.
+- [ ] Multiple-answer questions evaluate correctly, if included.
+- [ ] Correct and incorrect feedback appears appropriately.
+- [ ] Answers and explanations are hidden before evaluation
+      when JavaScript is enabled.
+
+### Responsive Design
+
+- [ ] Desktop layout is verified.
+- [ ] Mobile layout is verified.
+- [ ] Light and dark themes are verified.
+- [ ] Interactive controls are keyboard accessible.
+- [ ] No unintended horizontal overflow exists.
 
 ## 8. Technical Validation
 

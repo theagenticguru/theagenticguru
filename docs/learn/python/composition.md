@@ -5,7 +5,7 @@ authors:
   - arpan-saini
 date: 2026-12-23
 difficulty: intermediate
-topic_id : python
+topic_id: python
 tags:
   - Python
   - OOP
@@ -16,156 +16,179 @@ comments: true
 
 # Composition in Python
 
+=== "Learn"
 
-## Learning objectives
+    ## Learning objectives
 
-- Understand object composition.
-- Differentiate composition from inheritance.
-- Build flexible applications using interchangeable components.
+    - Understand object composition.
+    - Differentiate composition from inheritance.
+    - Build flexible applications using interchangeable components.
 
-## Prerequisites
+    ## Prerequisites
 
-- Python classes and objects.
-- Constructors and instance methods.
-- Basic object-oriented programming.
+    - Python classes and objects.
+    - Constructors and instance methods.
+    - Basic object-oriented programming.
 
-## Introduction
+    ## Introduction
 
-Composition is an object-oriented design technique
-that builds behavior by combining objects rather
-than inheriting their implementation.
+    Composition is an object-oriented design technique
+    that builds behavior by combining objects rather
+    than inheriting their implementation.
 
-For example, a car contains an engine. The car
-delegates engine-related behavior to the engine.
+    For example, a car contains an engine. The car
+    delegates engine-related behavior to the engine.
 
-## Core concepts
+    ## Core concepts
 
-| Inheritance | Composition |
-|---|---|
-| IS-A relationship | HAS-A relationship |
-| Inherits behavior | Delegates behavior |
-| Class-level relationship | Object-level relationship |
+    | Inheritance              | Composition               |
+    | ------------------------ | ------------------------- |
+    | IS-A relationship        | HAS-A relationship        |
+    | Inherits behavior        | Delegates behavior        |
+    | Class-level relationship | Object-level relationship |
 
-## Visual explanation
+    ## Visual explanation
 
-```text
-Car
- |
- +-- Engine
-      |
-      +-- start()
-```
+    ![Image rendering test](../../assets/articles//pythonEngineering/composition/car_engine.png)
 
-The Car uses Engine to perform an operation without
-inheriting from the Engine class.
-
-## Practical implementation
-
-### Basic composition
-
-```python
-class Engine:
-    def start(self):
-        return "Engine started"
+    The Car delegates operations to the Engine
+    without inheriting from it.
 
 
-class Car:
-    def __init__(self):
-        self.engine = Engine()
+    ## Real-world use cases
 
-    def drive(self):
-        return self.engine.start()
+    - Interchangeable LLM providers in AI applications.
+    - Database connection management.
+    - Payment processing strategies.
+    - Notification services.
+    - Reusable agent components.
 
+    ## Common mistakes and best practices
 
-print(Car().drive())
-```
+    - Avoid unnecessary inheritance.
+    - Keep components focused on their responsibilities.
+    - Prefer dependency injection when components
+      need to be interchangeable.
+    - Do not introduce unnecessary abstractions.
 
-Output:
+    ## Key takeaways
 
-```text
-Engine started
-```
+    - Composition combines objects to build behavior.
+    - Dependency injection can improve flexibility.
+    - Composition can support reusable and testable code.
+    - Inheritance and composition solve different problems.
 
-### Flexible composition with dependency injection
+=== "Code"
 
-Instead of creating the engine inside Car,
-we can supply it through the constructor.
+    ## Practical implementation
 
-```python
-class PetrolEngine:
-    def start(self):
-        return "Petrol engine started"
+    ### Basic composition
 
-
-class ElectricEngine:
-    def start(self):
-        return "Electric engine started"
-
-
-class Car:
-    def __init__(self, engine):
-        self.engine = engine
-
-    def drive(self):
-        return self.engine.start()
+    ```python
+    class Engine:
+        def start(self):
+            return "Engine started"
 
 
-print(Car(PetrolEngine()).drive())
-print(Car(ElectricEngine()).drive())
-```
+    class Car:
+        def __init__(self):
+            self.engine = Engine()
 
-Output:
+        def drive(self):
+            return self.engine.start()
 
-```text
-Petrol engine started
-Electric engine started
-```
 
-The Car class remains unchanged when we supply
-different compatible engine implementations.
+    print(Car().drive())
+    ```
 
-Externally supplied objects may represent aggregation
-rather than strict composition, depending on ownership
-and lifecycle.
+    Output:
 
-## Real-world use cases
+    ```text
+    Engine started
+    ```
 
-- Interchangeable LLM providers in AI applications.
-- Database connection management.
-- Payment processing strategies.
-- Notification services.
-- Reusable agent components.
+    ### Flexible composition with dependency injection
 
-## Common mistakes and best practices
+    Instead of creating the engine inside Car,
+    we can supply it through the constructor.
 
-- Avoid unnecessary inheritance.
-- Keep components focused on their responsibilities.
-- Prefer dependency injection when components
-  need to be interchangeable.
-- Do not introduce unnecessary abstractions.
+    ```python
+    class PetrolEngine:
+        def start(self):
+            return "Petrol engine started"
 
-## Interview questions
 
-- What is composition in Python?
-- How does composition differ from inheritance?
-- How does dependency injection improve testability?
+    class ElectricEngine:
+        def start(self):
+            return "Electric engine started"
 
-See [QL-008 — Composition](../../interview/questions/QL-008.md).
 
-## Practice exercises
+    class Car:
+        def __init__(self, engine):
+            self.engine = engine
 
-Create an AI assistant that accepts either a mock
-LLM provider or a real provider through its constructor.
+        def drive(self):
+            return self.engine.start()
 
-Test its behavior using the mock provider without
-making an external API call.
 
-## Key takeaways
+    print(Car(PetrolEngine()).drive())
+    print(Car(ElectricEngine()).drive())
+    ```
 
-- Composition combines objects to build behavior.
-- Dependency injection can improve flexibility.
-- Composition can support reusable and testable code.
-- Inheritance and composition solve different problems.
+    Output:
+
+    ```text
+    Petrol engine started
+    Electric engine started
+    ```
+
+    The Car class remains unchanged when we supply
+    different compatible engine implementations.
+
+    Externally supplied objects may represent aggregation
+    rather than strict composition, depending on ownership
+    and lifecycle.
+
+=== "Interview"
+
+    ## Interview questions
+
+    {{ interview:QL-008 }}
+
+=== "Practice"
+
+    ## Knowledge check
+
+    !!! question article-quiz "Which are potential benefits of composition and dependency injection?"
+
+        1. Interchangeable components
+        2. Improved testability
+        3. Mandatory inheritance
+        4. Reduced coupling
+
+        **Answer:** 1, 2, 4
+
+        **Explanation:** Composition and dependency injection promote interchangeable components, testability and reduced coupling without requiring inheritance.
+
+
+    !!! question article-quiz "Which relationship best represents object composition?"
+
+        1. IS-A relationship
+        2. HAS-A relationship
+        3. IS-EQUAL-TO relationship
+        4. No relationship
+
+        **Answer:** 2
+
+        **Explanation:** Composition represents a HAS-A relationship. A car has an engine, rather than being an engine.
+
+    ## Practice exercises
+
+    Create an AI assistant that accepts either a mock
+    LLM provider or a real provider through its constructor.
+
+    Test its behavior using the mock provider without
+    making an external API call.
 
 ## References
 

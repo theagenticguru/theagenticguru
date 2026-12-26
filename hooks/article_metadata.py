@@ -3,6 +3,9 @@ from mkdocs.utils import meta
 import yaml
 from collections import Counter
 from datetime import date, datetime, timezone
+import re
+import math
+from html.parser import HTMLParser
 
 
 ROOT_DIR = Path(__file__).resolve().parents[1]
@@ -185,3 +188,57 @@ def build_author_analytics(articles, achievement_registry):
         "achievements_total": len(achievements),
         "next_achievement": next_achievement,
     }
+
+
+# ==================================================
+# Article Reading Time
+# ==================================================
+
+READING_WORDS_PER_MINUTE = 200
+
+
+class ArticleTextParser(HTMLParser):
+
+    EXCLUDED_TAGS = {"pre", "script", "style"}
+
+    def __init__(self):
+        super().__init__()
+        self.text = []
+        self.skip_depth = 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag in self.EXCLUDED_TAGS:
+            self.skip_depth += 1
+
+    def handle_endtag(self, tag):
+        if tag in self.EXCLUDED_TAGS:
+            self.skip_depth = max(0, self.skip_depth - 1)
+
+    def handle_data(self, data):
+        if self.skip_depth == 0:
+            self.text.append(data)
+
+
+def calculate_reading_time(html):
+
+    parser = ArticleTextParser()
+    parser.feed(html)
+
+    text = " ".join(parser.text)
+    words = re.findall(r"\b\w+\b", text)
+
+    return max(
+        1,
+        math.ceil(len(words) / READING_WORDS_PER_MINUTE)
+    )
+
+
+def on_page_content(html, page, config, files):
+
+    if (
+        page.file.src_uri.startswith("learn/")
+        and page.meta.get("authors")
+    ):
+        page.meta["reading_time"] = calculate_reading_time(html)
+
+    return html

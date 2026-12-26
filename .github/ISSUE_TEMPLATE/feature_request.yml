@@ -1,0 +1,142 @@
+name: Feature Request
+description: Suggest a new feature or enhancement for TheAgenticGuru
+title: "[FEATURE]: "
+labels: ["enhancement"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve TheAgenticGuru! Use this form to propose a new feature or an enhancement to existing functionality. Please provide as much detail as possible to help us understand your request.
+  - type: dropdown
+    id: category
+    attributes:
+      label: Feature Category
+      description: Select the most relevant feature category.
+      options:
+        - Website or UI
+        - Learning Experience
+        - Educational Content
+        - Career Paths
+        - Interview Preparation
+        - Code Examples or Exercises
+        - Interactive Quizzes
+        - Contributor Experience
+        - Community and Achievements
+        - Personalization
+        - Search and Navigation
+        - SEO and Discoverability
+        - Analytics and Reporting
+        - Accessibility
+        - Performance
+        - Automation or CI/CD
+        - Security and Privacy
+        - Documentation
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Feature Description
+      description: Describe the feature you would like to introduce.
+      placeholder: Provide a clear summary of the proposed feature.
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Opportunity
+      description: Why is this feature needed?
+      placeholder: Explain the current limitation or opportunity.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: Describe how the feature should work.
+      placeholder: |
+        - Proposed functionality
+        - Expected user experience
+        - Integration with existing features
+    validations:
+      required: true
+
+  - type: textarea
+    id: benefits
+    attributes:
+      label: Expected Benefits
+      description: How will this feature benefit learners or contributors?
+      placeholder: |
+        - Improved learning experience
+        - Increased user engagement
+        - Reduced manual effort
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: Define the conditions for considering the feature complete.
+      placeholder: |
+        - [ ] Requirement 1
+        - [ ] Requirement 2
+        - [ ] Requirement 3
+    validations:
+      required: true
+
+  - type: input
+    id: page
+    attributes:
+      label: Affected Page or Component
+      description: Provide the relevant URL or file path, if applicable.
+      placeholder: https://theagenticguru.com/
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Suggested Priority
+      description: Final priority will be determined during maintainer review.
+      options:
+        - Critical
+        - High
+        - Medium
+        - Low
+      default: 2
+
+  - type: textarea
+    id: design
+    attributes:
+      label: Design or Screenshots
+      description: |
+        Attach mockups, screenshots, wireframes or
+        examples of the proposed feature.
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Describe any alternative approaches, if applicable.
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Context
+      description: Include dependencies, related issues or other information.
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Contributor Checklist
+      options:
+        - label: I have checked for existing duplicate feature requests.
+          required: true
+        - label: I have explained the benefits of this feature.
+          required: true
+        - label: I have not included confidential information or secrets.
+          required: true

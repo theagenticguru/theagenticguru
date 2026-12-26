@@ -17,90 +17,107 @@ comments: true
 ---
 
 <!--
-ARTICLE METADATA GUIDELINES
+ARTICLE GUIDELINES
 
-authors:
-  Use registered author IDs from data/authors.yml.
-  Multiple authors are supported.
-
-topic_id:
-  Use a registered topic ID from data/topics.yml.
-
-difficulty:
-  Use a registered difficulty ID from data/difficulties.yml.
-
-  Supported levels:
-    beginner
-    intermediate
-    advanced
-
-date:
-  Publication date in YYYY-MM-DD format.
-
-tags:
-  Relevant keywords for article discoverability.
-
-comments:
-  Enable article discussions using comments: true.
-
-The article header, author profile links, social icons,
-difficulty badges, contributor statistics and achievements
-are generated automatically.
-
-Do not manually duplicate this information in the article.
+- Use registered authors, topics and difficulty levels.
+- Reading time, author details and statistics are generated automatically.
+- Indent all content inside tabs by four spaces.
+- Remove unused optional sections and placeholder content before publishing.
 -->
 
 # Article title
 
-## Learning objectives
+=== "Learn"
 
-By the end of this article, you will be able to:
+    ## Learning objectives
 
-- Learning objective 1.
-- Learning objective 2.
+    - Learning objective 1.
+    - Learning objective 2.
 
-## Prerequisites
+    ## Prerequisites
 
-<!-- List required knowledge, if applicable. -->
+    <!-- Required knowledge, if applicable. -->
 
-## Introduction
+    ## Introduction
 
-<!-- Explain the concept and why it matters. -->
+    <!-- Explain the concept and why it matters. -->
 
-## Core concepts
+    ## Core concepts
 
-<!-- Explain the topic from first principles. -->
+    <!-- Explain the topic from first principles. -->
 
-## Visual explanation
+    ## Visual explanation
 
-<!-- Optional: diagrams, illustrations or flowcharts. -->
+    <!-- Optional: Mermaid diagrams or educational images. -->
 
-## Practical implementation
+    ## Real-world use cases
 
-<!-- Include tested code examples, explanations and output. -->
+    <!-- Describe relevant engineering applications. -->
 
-## Real-world use cases
+    ## Common mistakes and best practices
 
-<!-- Describe relevant engineering applications. -->
+    <!-- Explain pitfalls and recommended approaches. -->
 
-## Common mistakes and best practices
+    ## Key takeaways
 
-<!-- Explain pitfalls and recommended approaches. -->
+    - Key takeaway 1.
+    - Key takeaway 2.
 
-## Interview questions
+=== "Code"
 
-### Question 1
+    ## Practical implementation
 
-<!-- Include the question and its answer. -->
+    <!-- Include tested code examples and explanations. -->
 
-## Practice exercises
+    ```python
+    # Your code example
+    ```
 
-<!-- Optional: exercises to reinforce learning. -->
+    ### Expected output
 
-## Key takeaways
+    <!-- Include the expected output. -->
 
-- Key takeaway 1.
-- Key takeaway 2.
+    ### Explanation
+
+    <!-- Explain how the implementation works. -->
+
+=== "Interview"
+
+    ## Interview questions
+
+    <!-- Reference existing interview questions using the
+         syntax {{ interview:QL-008 }} on its own line.
+         Replace the ID with the relevant question ID. -->
+
+=== "Practice"
+
+    ## Knowledge check
+
+    !!! question article-quiz "Single-answer question"
+
+        1. Option one
+        2. Option two
+        3. Option three
+        4. Option four
+
+        **Answer:** 2
+
+        **Explanation:** Explain why option two is correct.
+
+    !!! question article-quiz "Multiple-answer question"
+
+        1. Option one
+        2. Option two
+        3. Option three
+        4. Option four
+
+        **Answer:** 1, 3
+
+        **Explanation:** Explain why these options are correct.
+
+    ## Practice exercises
+
+    <!-- Include a practical assignment to reinforce learning. -->
 
 ## References
 
@@ -108,4 +125,4 @@ By the end of this article, you will be able to:
 
 ## Further reading
 
-<!-- Link to related learning articles. -->
+<!-- Link related learning articles. -->
