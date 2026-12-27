@@ -264,3 +264,13 @@
     background: #29494e;
     color: #69d8ca;
 }
+
+/* Career Paths and Knowledge Library — Dark mode headings */
+
+[data-md-color-scheme="slate"]
+.md-typeset .career-path-library h1,
+
+[data-md-color-scheme="slate"]
+.md-typeset .knowledge-library h1 {
+    color: #e7f0f2;
+}

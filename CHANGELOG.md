@@ -20,9 +20,25 @@ documented in this file.
 - Added LinkedIn, WhatsApp and copy-link sharing actions to article headers and contributor profiles.
 - Introduced a reusable sharing component with dynamic public URLs, accessible controls and copy confirmation.
 - Added responsive sharing controls with light and dark theme support.
+- Introduced a dedicated GitHub feature request template with standardized acceptance criteria and contributor guidelines. (#42)
+- Introduced four standardized article learning tabs: Learn, Code, Interview and Practice. (#44)
+- Added automatic article reading time calculation.
+- Added Mermaid diagrams and educational image support.
+- Added dynamically rendered, collapsible interview questions.
+- Added interactive single-answer and multiple-answer quizzes with immediate feedback.
+- Introduced the Knowledge Library with six engineering domains. (#46)
+- Added categorized Python Software Engineering concepts with collapsible sections.
+- Added interactive knowledge search, section, difficulty and availability filters.
+- Introduced centralized knowledge domain configuration and automatic article discovery.
+- Added dynamic module publication coverage and latest article information.
+- Introduced a centralized Career Paths registry and reusable career landing page templates. (#48)
+- Added the AI Engineer roadmap with ordered learning modules, skill tags and dynamic path coverage.
+- Added contextual career breadcrumbs, Back to Career Path navigation and the Switch Module dropdown.
+- Added Material Design icons across career roles and learning modules.
+- Added contextual article breadcrumbs and back-to-module navigation, preserving the selected career path across the complete learning journey. (#48)
   
 
-## changed
+### Changed
 - Updated the Privacy Policy to disclose the discussion  integration.
 - Restricted article discussions to the production configuration.
 - template/article-template is updated to enable discussion on the article
@@ -31,6 +47,15 @@ documented in this file.
 - Standardized difficulty levels and badges.
 - Improved contributor profile layout with light and dark theme support.
 - Updated article template and publishing checklist.
+- Standardized article typography, spacing, tables and visual presentation. (#44)
+- Unified collapsible interview and practice question designs.
+- Updated the Composition in Python article to demonstrate the standardized learning experience.
+- Improved Knowledge Library navigation and content discoverability. (#46)
+- Standardized module landing page styling with the existing author profile theme.
+- Replaced hardcoded homepage career cards with dynamically generated reusable components. (#48)
+- Enabled shared knowledge modules across multiple career paths without duplicating educational content.
+- Preserved career path context when navigating to engineering modules.
+- Improved responsive layouts and light and dark theme consistency.
   
 
 

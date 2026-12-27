@@ -1,0 +1,92 @@
+{% for domain in config.extra.knowledge_domains.values() %}
+
+    {% if domain.url and page.file.url in (domain.articles | map(attribute="url") | list) %}
+
+    <div class="article-learning-navigation">
+
+        <!-- Default Knowledge navigation -->
+
+        <div data-knowledge-default>
+
+            <nav class="article-learning-breadcrumb"
+                 aria-label="Breadcrumb">
+
+                <a href="{{ 'learn/' | url }}">Knowledge</a>
+                <span>/</span>
+
+                <a href="{{ domain.url | url }}">
+                    {{ domain.name | e }}
+                </a>
+
+                <span>/</span>
+
+                <span>{{ page.title | e }}</span>
+
+            </nav>
+
+            <a class="article-learning-back"
+               href="{{ domain.url | url }}">
+
+                {% include ".icons/material/arrow-left.svg" %}
+
+                Back to {{ domain.name | e }}
+
+            </a>
+
+        </div>
+
+
+        <!-- Contextual career navigation -->
+
+        {% for role in config.extra.career_paths.values() %}
+
+            {% if role.available and domain.id in (role.modules | map(attribute="id") | list) %}
+
+            <div data-career-context="{{ role.id | e }}"
+                 hidden>
+
+                <nav class="article-learning-breadcrumb"
+                     aria-label="Breadcrumb">
+
+                    <a href="{{ 'roles/' | url }}">
+                        Career Paths
+                    </a>
+
+                    <span>/</span>
+
+                    <a href="{{ role.url | url }}">
+                        {{ role.name | e }}
+                    </a>
+
+                    <span>/</span>
+
+                    <a href="{{ domain.url | url }}?path={{ role.id | urlencode }}">
+                        {{ domain.name | e }}
+                    </a>
+
+                    <span>/</span>
+
+                    <span>{{ page.title | e }}</span>
+
+                </nav>
+
+                <a class="article-learning-back"
+                   href="{{ domain.url | url }}?path={{ role.id | urlencode }}">
+
+                    {% include ".icons/material/arrow-left.svg" %}
+
+                    Back to {{ domain.name | e }}
+
+                </a>
+
+            </div>
+
+            {% endif %}
+
+        {% endfor %}
+
+    </div>
+
+    {% endif %}
+
+{% endfor %}

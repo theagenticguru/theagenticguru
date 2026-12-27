@@ -36,7 +36,7 @@
 {% endif %}
 
 {% if page and page.file.src_path.startswith("learn/") and page.meta.authors %}
-
+{% include "partials/article-learning-navigation.html" %}
 {% set article_content = super() %}
 {% set sections = article_content.split("</h1>", 1) %}
 {% set heading = sections[0].split("<h1", 1) %} {% if sections | length==2 and heading | length==2 %} {{ heading[0] |
