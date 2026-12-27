@@ -633,3 +633,327 @@ a.knowledge-concept-row:hover {
     }
 
 }
+
+/* ==================================================
+   Contextual Career Navigation
+   ================================================== */
+
+.knowledge-context-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 250px;
+    align-items: start;
+    gap: .8rem;
+    margin-bottom: .65rem;
+}
+
+
+/* Back to career path button */
+
+.md-typeset .knowledge-back-button {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    min-height: 2rem;
+    padding: .35rem .65rem;
+    border: 1px solid var(--knowledge-accent);
+    border-radius: .3rem;
+    background: var(--knowledge-card);
+    color: var(--knowledge-accent);
+    font-size: .75rem;
+    font-weight: 500;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+.knowledge-back-button svg {
+    width: .85rem;
+    height: .85rem;
+    fill: currentColor;
+}
+
+.md-typeset .knowledge-back-button:hover {
+    background: var(--knowledge-highlight);
+}
+
+
+/* ==================================================
+   Switch Module Dropdown
+   ================================================== */
+
+.md-typeset details.knowledge-module-switch {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 1px solid var(--knowledge-border);
+    border-radius: .3rem;
+    background: var(--knowledge-card);
+    box-shadow: none;
+    overflow: visible;
+    box-sizing: border-box;
+}
+
+.md-typeset details.knowledge-module-switch > summary {
+    display: flex;
+    align-items: center;
+    gap: .4rem;
+    min-height: calc(2rem - 2px);
+    padding: .35rem .65rem;
+    margin: 0;
+    border: 0;
+    border-radius: .3rem;
+    background: transparent;
+    color: var(--knowledge-heading);
+    font-size: .75rem;
+    font-weight: 500;
+    list-style: none;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.knowledge-module-switch > summary::-webkit-details-marker {
+    display: none;
+}
+
+.knowledge-module-switch > summary::marker {
+    content: "";
+}
+
+/* Remove the default MkDocs icon */
+
+.md-typeset details.knowledge-module-switch > summary::before {
+    display: none;
+}
+
+/* Dropdown chevron */
+
+.md-typeset details.knowledge-module-switch > summary::after {
+    content: "";
+    position: static;
+    display: block;
+    flex-shrink: 0;
+    width: .32rem;
+    height: .32rem;
+    margin: 0 .1rem .12rem auto;
+    border-right: 2px solid var(--knowledge-text);
+    border-bottom: 2px solid var(--knowledge-text);
+    background: none;
+    mask: none;
+    transform: rotate(45deg);
+}
+
+.md-typeset details.knowledge-module-switch[open] {
+    border-color: var(--knowledge-accent);
+    z-index: 20;
+}
+
+.md-typeset details.knowledge-module-switch[open] > summary::after {
+    transform: rotate(225deg);
+    margin-bottom: -.12rem;
+}
+
+.knowledge-switch-icon {
+    display: inline-flex;
+    color: var(--knowledge-accent);
+}
+
+.knowledge-switch-icon svg {
+    width: .95rem;
+    height: .95rem;
+    fill: currentColor;
+}
+
+
+/* Dropdown options */
+
+.knowledge-switch-options {
+    position: absolute;
+    top: calc(100% + .3rem);
+    right: 0;
+    width: 100%;
+    padding: .25rem;
+    border: 1px solid var(--knowledge-border);
+    border-radius: .35rem;
+    background: var(--knowledge-card);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, .12);
+    box-sizing: border-box;
+}
+
+.md-typeset .knowledge-switch-option {
+    display: flex;
+    align-items: center;
+    gap: .35rem;
+    padding: .45rem;
+    margin: .1rem 0;
+    border-radius: .25rem;
+    color: var(--knowledge-text);
+    text-decoration: none;
+    font-size: .7rem;
+}
+
+.knowledge-switch-option-title {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.knowledge-switch-option-icon {
+    display: flex;
+    color: var(--knowledge-accent);
+}
+
+.knowledge-switch-option svg {
+    width: .8rem;
+    height: .8rem;
+    flex-shrink: 0;
+    fill: currentColor;
+}
+
+.md-typeset .knowledge-switch-option.is-current {
+    background: var(--knowledge-highlight);
+    color: var(--knowledge-accent);
+    font-weight: 600;
+}
+
+.md-typeset .knowledge-switch-option.is-planned {
+    color: var(--knowledge-muted);
+    cursor: default;
+}
+
+.knowledge-switch-option.is-planned
+.knowledge-switch-option-icon {
+    color: var(--knowledge-muted);
+}
+
+.knowledge-switch-option small {
+    color: var(--knowledge-muted);
+    font-size: .55rem;
+}
+
+.md-typeset a.knowledge-switch-option:hover {
+    background: var(--knowledge-highlight);
+    color: var(--knowledge-accent);
+}
+
+
+/* ==================================================
+   Mobile responsive navigation
+   ================================================== */
+
+@media screen and (max-width: 760px) {
+
+    .knowledge-context-actions {
+        grid-template-columns: minmax(0, 1fr);
+        gap: .4rem;
+    }
+
+    .md-typeset .knowledge-back-button {
+        display: flex;
+        width: 100%;
+    }
+
+}
+
+/* ==================================================
+   Contextual Article Navigation
+   ================================================== */
+
+.article-learning-navigation {
+    --article-nav-accent: #087e82;
+    --article-nav-text: #455a64;
+    --article-nav-bg: #ffffff;
+    --article-nav-hover: #eaf5f4;
+
+    margin-bottom: .75rem;
+}
+
+[data-md-color-scheme="slate"]
+.article-learning-navigation {
+    --article-nav-accent: #69d8ca;
+    --article-nav-text: #c0cdd2;
+    --article-nav-bg: #242c35;
+    --article-nav-hover: #254747;
+}
+
+
+/* Hide inactive navigation contexts */
+
+.article-learning-navigation [hidden] {
+    display: none !important;
+}
+
+
+/* Breadcrumb */
+
+.article-learning-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .35rem;
+    margin-bottom: .55rem;
+    color: var(--article-nav-text);
+    font-size: .7rem;
+    line-height: 1.5;
+}
+
+.md-typeset .article-learning-breadcrumb a {
+    color: var(--article-nav-accent);
+    text-decoration: none;
+}
+
+.md-typeset .article-learning-breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+
+/* Back to learning module button */
+
+.md-typeset .article-learning-back {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    padding: .3rem .6rem;
+    min-height: 1.7rem;
+    border: 1px solid var(--article-nav-accent);
+    border-radius: .3rem;
+    background: var(--article-nav-bg);
+    color: var(--article-nav-accent);
+    font-size: .7rem;
+    font-weight: 500;
+    line-height: 1.4;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+.article-learning-back svg {
+    width: .85rem;
+    height: .85rem;
+    fill: currentColor;
+    flex-shrink: 0;
+}
+
+.md-typeset .article-learning-back:hover {
+    background: var(--article-nav-hover);
+}
+
+.article-learning-navigation a:focus-visible {
+    outline: 2px solid var(--article-nav-accent);
+    outline-offset: 2px;
+}
+
+
+/* Mobile layout */
+
+@media screen and (max-width: 480px) {
+
+    .article-learning-breadcrumb {
+        font-size: .65rem;
+        gap: .25rem;
+    }
+
+    .md-typeset .article-learning-back {
+        font-size: .65rem;
+    }
+
+}

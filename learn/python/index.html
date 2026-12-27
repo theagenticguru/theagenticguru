@@ -74,6 +74,8 @@
     
       <link rel="stylesheet" href="../../stylesheets/knowledge.css">
     
+      <link rel="stylesheet" href="../../stylesheets/career-paths.css">
+    
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -1211,11 +1213,40 @@
 
 <section class="career-section knowledge-domain">
 
-    <nav class="knowledge-breadcrumb">
+    <!-- Default Knowledge Library breadcrumb -->
+
+    <nav class="knowledge-breadcrumb" data-knowledge-default aria-label="Breadcrumb">
+
         <a href="../">Knowledge</a>
         <span>/</span>
         <span>Python Software Engineering</span>
+
     </nav>
+
+
+    <!-- Contextual career breadcrumbs -->
+
+    
+
+    <nav class="knowledge-breadcrumb" data-career-context="ai-engineer" aria-label="Breadcrumb" hidden>
+
+        <a href="../../roles/">
+            Career Paths
+        </a>
+
+        <span>/</span>
+
+        <a href="../../roles/ai-engineer/">
+            AI Engineer
+        </a>
+
+        <span>/</span>
+
+        <span>Python Software Engineering</span>
+
+    </nav>
+
+    
 
     <h1>Python Software Engineering</h1>
 
@@ -1235,12 +1266,280 @@
         </span>
 
         
-        <span class="knowledge-badge">
+
+        <span class="knowledge-badge" data-knowledge-default>
             AI Engineer path
         </span>
+
+        
+
+
+        
+
+        
+
+        
+
+        <span class="knowledge-badge" data-career-context="ai-engineer" hidden>
+
+            Module 1 of 6
+
+        </span>
+
+        
+
+        
+
+        
+
+        
+
+        
+
+        
+
+        
+
+        
+
+        
+
+        
+
+        
+
+        
+
         
 
     </div>
+
+    <!-- Contextual module navigation -->
+
+    
+
+    <div class="knowledge-context-actions" data-career-context="ai-engineer" hidden>
+
+        <!-- Back to career path -->
+
+        <div>
+
+            <a class="knowledge-back-button" href="../../roles/ai-engineer/">
+
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+
+                Back to AI Engineer
+
+            </a>
+
+        </div>
+
+
+        <!-- Switch module dropdown -->
+
+        <details class="knowledge-module-switch">
+
+            <summary>
+
+                <span class="knowledge-switch-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 5v14h17V5zm4 2v2H5V7zm-2 6v-2h2v2zm0 2h2v2H5zm13 2H9v-2h9zm0-4H9v-2h9zm0-4H9V7h9z"/></svg>
+                </span>
+
+                <span>Switch module</span>
+
+            </summary>
+
+            <div class="knowledge-switch-options">
+
+                
+
+                
+
+                <span class="knowledge-switch-option is-current" aria-current="page">
+
+                    
+
+                            <span class="knowledge-switch-option-icon">
+
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19.14 7.5A2.86 2.86 0 0 1 22 10.36v3.78A2.86 2.86 0 0 1 19.14 17H12c0 .39.32.96.71.96H17v1.68a2.86 2.86 0 0 1-2.86 2.86H9.86A2.86 2.86 0 0 1 7 19.64v-3.75a2.85 2.85 0 0 1 2.86-2.85h5.25a2.85 2.85 0 0 0 2.85-2.86V7.5zm-4.28 11.79c-.4 0-.72.3-.72.89s.32.71.72.71a.71.71 0 0 0 .71-.71c0-.59-.32-.89-.71-.89m-10-1.79A2.86 2.86 0 0 1 2 14.64v-3.78A2.86 2.86 0 0 1 4.86 8H12c0-.39-.32-.96-.71-.96H7V5.36A2.86 2.86 0 0 1 9.86 2.5h4.28A2.86 2.86 0 0 1 17 5.36v3.75a2.85 2.85 0 0 1-2.86 2.85H8.89a2.85 2.85 0 0 0-2.85 2.86v2.68zM9.14 5.71c.4 0 .72-.3.72-.89s-.32-.71-.72-.71c-.39 0-.71.12-.71.71s.32.89.71.89"/></svg>
+
+                            </span>
+
+                            <span class="knowledge-switch-option-title">
+                                Python Software Engineering
+                            </span>
+
+                            
+
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2m0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8m4.59-12.42L10 14.17l-2.59-2.58L6 13l4 4 8-8z"/></svg>
+
+                            
+
+                            
+
+                </span>
+
+                
+
+                
+
+                
+
+                        <span class="knowledge-switch-option is-planned" aria-disabled="true">
+
+                            
+
+                            <span class="knowledge-switch-option-icon">
+
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 7H5a2 2 0 0 0-2 2v8h2v-4h2v4h2V9a2 2 0 0 0-2-2m0 4H5V9h2m7-2h-4v10h2v-4h2a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2m0 4h-2V9h2m6 0v6h1v2h-4v-2h1V9h-1V7h4v2Z"/></svg>
+
+                            </span>
+
+                            <span class="knowledge-switch-option-title">
+                                Backend &amp; APIs
+                            </span>
+
+                            
+
+                            <small>Planned</small>
+
+                            
+
+                            
+
+                </span>
+
+                
+
+                
+
+                
+
+                        <span class="knowledge-switch-option is-planned" aria-disabled="true">
+
+                            
+
+                            <span class="knowledge-switch-option-icon">
+
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.33 12.91c.09 1.55-.62 3.04-1.89 3.95l.77 1.49c.23.45.26.98.06 1.45-.19.47-.58.84-1.06 1l-.79.25a1.687 1.687 0 0 1-1.86-.55L14.44 18c-.89-.15-1.73-.53-2.44-1.1-.5.15-1 .23-1.5.23-.88 0-1.76-.27-2.5-.79-.53.16-1.07.23-1.62.22-.79.01-1.57-.15-2.3-.45a4.1 4.1 0 0 1-2.43-3.61c-.08-.72.04-1.45.35-2.11-.29-.75-.32-1.57-.07-2.33C2.3 7.11 3 6.32 3.87 5.82c.58-1.69 2.21-2.82 4-2.7 1.6-1.5 4.05-1.66 5.83-.37.42-.11.86-.17 1.3-.17 1.36-.03 2.65.57 3.5 1.64 2.04.53 3.5 2.35 3.58 4.47.05 1.11-.25 2.2-.86 3.13.07.36.11.72.11 1.09m-5-1.41c.57.07 1.02.5 1.02 1.07a1 1 0 0 1-1 1h-.63c-.32.9-.88 1.69-1.62 2.29.25.09.51.14.77.21 5.13-.07 4.53-3.2 4.53-3.25a2.59 2.59 0 0 0-2.69-2.49 1 1 0 0 1-1-1 1 1 0 0 1 1-1c1.23.03 2.41.49 3.33 1.3.05-.29.08-.59.08-.89-.06-1.24-.62-2.32-2.87-2.53-1.25-2.96-4.4-1.32-4.4-.4-.03.23.21.72.25.75a1 1 0 0 1 1 1c0 .55-.45 1-1 1-.53-.02-1.03-.22-1.43-.56-.48.31-1.03.5-1.6.56-.57.05-1.04-.35-1.07-.9a.97.97 0 0 1 .88-1.1c.16-.02.94-.14.94-.77 0-.66.25-1.29.68-1.79-.92-.25-1.91.08-2.91 1.29C6.75 5 6 5.25 5.45 7.2 4.5 7.67 4 8 3.78 9c1.08-.22 2.19-.13 3.22.25.5.19.78.75.59 1.29-.19.52-.77.78-1.29.59-.73-.32-1.55-.34-2.3-.06-.32.27-.32.83-.32 1.27 0 .74.37 1.43 1 1.83.53.27 1.12.41 1.71.4q-.225-.39-.39-.81a1.038 1.038 0 0 1 1.96-.68c.4 1.14 1.42 1.92 2.62 2.05 1.37-.07 2.59-.88 3.19-2.13.23-1.38 1.34-1.5 2.56-1.5m2 7.47-.62-1.3-.71.16 1 1.25zm-4.65-8.61a1 1 0 0 0-.91-1.03c-.71-.04-1.4.2-1.93.67-.57.58-.87 1.38-.84 2.19a1 1 0 0 0 1 1c.57 0 1-.45 1-1 0-.27.07-.54.23-.76.12-.1.27-.15.43-.15.55.03 1.02-.38 1.02-.92"/></svg>
+
+                            </span>
+
+                            <span class="knowledge-switch-option-title">
+                                Machine Learning
+                            </span>
+
+                            
+
+                            <small>Planned</small>
+
+                            
+
+                            
+
+                </span>
+
+                
+
+                
+
+                
+
+                        <span class="knowledge-switch-option is-planned" aria-disabled="true">
+
+                            
+
+                            <span class="knowledge-switch-option-icon">
+
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 4h12v1h3v2h-3v2h3v2h-3v2h3v2h-3v2h3v2h-3v1H6v-1H3v-2h3v-2H3v-2h3v-2H3V9h3V7H3V5h3zm5 11v3h1v-3zm2 0v3h1v-3zm2 0v3h1v-3z"/></svg>
+
+                            </span>
+
+                            <span class="knowledge-switch-option-title">
+                                LLM Engineering
+                            </span>
+
+                            
+
+                            <small>Planned</small>
+
+                            
+
+                            
+
+                </span>
+
+                
+
+                
+
+                
+
+                        <span class="knowledge-switch-option is-planned" aria-disabled="true">
+
+                            
+
+                            <span class="knowledge-switch-option-icon">
+
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18.68 12.32a4.49 4.49 0 0 0-6.36.01 4.49 4.49 0 0 0 0 6.36 4.51 4.51 0 0 0 5.57.63L21 22.39 22.39 21l-3.09-3.11c1.13-1.77.87-4.09-.62-5.57m-1.41 4.95c-.98.98-2.56.97-3.54 0-.97-.98-.97-2.56.01-3.54.97-.97 2.55-.97 3.53 0 .97.98.97 2.56 0 3.54M10.9 20.1a6.5 6.5 0 0 1-1.48-2.32C6.27 17.25 4 15.76 4 14v3c0 2.21 3.58 4 8 4-.4-.26-.77-.56-1.1-.9M4 9v3c0 1.68 2.07 3.12 5 3.7v-.2c0-.93.2-1.85.58-2.69C6.34 12.3 4 10.79 4 9m8-6C7.58 3 4 4.79 4 7c0 2 3 3.68 6.85 4h.05c1.2-1.26 2.86-2 4.6-2 .91 0 1.81.19 2.64.56A3.22 3.22 0 0 0 20 7c0-2.21-3.58-4-8-4"/></svg>
+
+                            </span>
+
+                            <span class="knowledge-switch-option-title">
+                                RAG Engineering
+                            </span>
+
+                            
+
+                            <small>Planned</small>
+
+                            
+
+                            
+
+                </span>
+
+                
+
+                
+
+                
+
+                        <span class="knowledge-switch-option is-planned" aria-disabled="true">
+
+                            
+
+                            <span class="knowledge-switch-option-icon">
+
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17.5 15.5c0 1.11-.89 2-2 2s-2-.89-2-2 .9-2 2-2 2 .9 2 2m-9-2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.89 2-2-.89-2-2-2M23 15v3c0 .55-.45 1-1 1h-1v1c0 1.11-.89 2-2 2H5a2 2 0 0 1-2-2v-1H2c-.55 0-1-.45-1-1v-3c0-.55.45-1 1-1h1c0-3.87 3.13-7 7-7h1V5.73c-.6-.34-1-.99-1-1.73 0-1.1.9-2 2-2s2 .9 2 2c0 .74-.4 1.39-1 1.73V7h1c3.87 0 7 3.13 7 7h1c.55 0 1 .45 1 1m-2 1h-2v-2c0-2.76-2.24-5-5-5h-4c-2.76 0-5 2.24-5 5v2H3v1h2v3h14v-3h2z"/></svg>
+
+                            </span>
+
+                            <span class="knowledge-switch-option-title">
+                                Agentic AI
+                            </span>
+
+                            
+
+                            <small>Planned</small>
+
+                            
+
+                            
+
+                </span>
+
+                
+
+                
+
+            </div>
+
+        </details>
+
+    </div>
+
+    
 
     <div class="knowledge-domain-layout">
 
@@ -1249,9 +1548,7 @@
             <div class="knowledge-concepts-heading">
                 <h2>Learning concepts</h2>
 
-                <span class="knowledge-result-count"
-                      role="status"
-                      aria-live="polite">
+                <span class="knowledge-result-count" role="status" aria-live="polite">
                 </span>
             </div>
 
@@ -1261,13 +1558,10 @@
 
                 <div class="knowledge-filter-row">
 
-                    <input type="search"
-                           id="knowledge-search"
-                           placeholder="Search concepts..."
-                           aria-label="Search concepts">
+                    <input type="search" id="knowledge-search" placeholder="Search concepts..."
+                        aria-label="Search concepts">
 
-                    <select id="knowledge-section"
-                            aria-label="Filter by section">
+                    <select id="knowledge-section" aria-label="Filter by section">
 
                         <option value="">All sections</option>
 
@@ -1291,8 +1585,7 @@
 
                     </select>
 
-                    <select id="knowledge-difficulty"
-                            aria-label="Filter by difficulty">
+                    <select id="knowledge-difficulty" aria-label="Filter by difficulty">
 
                         <option value="">All levels</option>
 
@@ -1316,16 +1609,12 @@
 
                 <div class="knowledge-status-filters">
 
-                    <button type="button"
-                            data-status-filter=""
-                            aria-pressed="true">
+                    <button type="button" data-status-filter="" aria-pressed="true">
                         All
                         <span data-status-count></span>
                     </button>
 
-                    <button type="button"
-                            data-status-filter="available"
-                            aria-pressed="false">
+                    <button type="button" data-status-filter="available" aria-pressed="false">
 
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2m0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8m4.59-12.42L10 14.17l-2.59-2.58L6 13l4 4 8-8z"/></svg>
 
@@ -1333,9 +1622,7 @@
                         <span data-status-count></span>
                     </button>
 
-                    <button type="button"
-                            data-status-filter="planned"
-                            aria-pressed="false">
+                    <button type="button" data-status-filter="planned" aria-pressed="false">
 
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 20a8 8 0 0 0 8-8 8 8 0 0 0-8-8 8 8 0 0 0-8 8 8 8 0 0 0 8 8m0-18a10 10 0 0 1 10 10 10 10 0 0 1-10 10C6.47 22 2 17.5 2 12A10 10 0 0 1 12 2m.5 5v5.25l4.5 2.67-.75 1.23L11 13V7z"/></svg>
 
@@ -1343,9 +1630,7 @@
                         <span data-status-count></span>
                     </button>
 
-                    <button type="button"
-                            class="knowledge-reset"
-                            hidden>
+                    <button type="button" class="knowledge-reset" hidden>
                         Reset
                     </button>
 
@@ -1357,8 +1642,7 @@
 
             
 
-            <details class="knowledge-group"
-                     data-section="0">
+            <details class="knowledge-group" data-section="0">
 
                 <summary class="knowledge-group-heading">
 
@@ -1381,11 +1665,7 @@
 
                     
 
-                    
-                    <div
-                    
-
-                        class="knowledge-concept-row"
+                     <div  class="knowledge-concept-row"
                         data-status="planned"
                         data-difficulty=""
                         data-search="Python execution model Python Foundations  ">
@@ -1393,7 +1673,7 @@
                         <span class="knowledge-concept-icon">
 
                             
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
                             
 
                         </span>
@@ -1406,25 +1686,21 @@
 
                             
 
-                                <span class="knowledge-planned">
-                                    Planned
-                                </span>
+                            <span class="knowledge-planned">
+                                Planned
+                            </span>
 
                             
 
                         </span>
 
-                    
-                    </div>
-                    
+                        
+                </div>
+                
 
-                    
+                
 
-                    
-                    <div
-                    
-
-                        class="knowledge-concept-row"
+                     <div  class="knowledge-concept-row"
                         data-status="planned"
                         data-difficulty=""
                         data-search="Mutable vs. immutable objects Python Foundations  ">
@@ -1432,7 +1708,7 @@
                         <span class="knowledge-concept-icon">
 
                             
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
                             
 
                         </span>
@@ -1445,25 +1721,21 @@
 
                             
 
-                                <span class="knowledge-planned">
-                                    Planned
-                                </span>
+                            <span class="knowledge-planned">
+                                Planned
+                            </span>
 
                             
 
                         </span>
 
-                    
-                    </div>
-                    
+                        
+                </div>
+                
 
-                    
+                
 
-                    
-                    <div
-                    
-
-                        class="knowledge-concept-row"
+                     <div  class="knowledge-concept-row"
                         data-status="planned"
                         data-difficulty=""
                         data-search="Python memory management Python Foundations  ">
@@ -1471,7 +1743,7 @@
                         <span class="knowledge-concept-icon">
 
                             
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
                             
 
                         </span>
@@ -1484,25 +1756,21 @@
 
                             
 
-                                <span class="knowledge-planned">
-                                    Planned
-                                </span>
+                            <span class="knowledge-planned">
+                                Planned
+                            </span>
 
                             
 
                         </span>
 
-                    
-                    </div>
-                    
+                        
+                </div>
+                
 
-                    
+                
 
-                    
-                    <div
-                    
-
-                        class="knowledge-concept-row"
+                     <div  class="knowledge-concept-row"
                         data-status="planned"
                         data-difficulty=""
                         data-search="Functions, args and kwargs Python Foundations  ">
@@ -1510,7 +1778,7 @@
                         <span class="knowledge-concept-icon">
 
                             
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
                             
 
                         </span>
@@ -1523,25 +1791,21 @@
 
                             
 
-                                <span class="knowledge-planned">
-                                    Planned
-                                </span>
+                            <span class="knowledge-planned">
+                                Planned
+                            </span>
 
                             
 
                         </span>
 
-                    
-                    </div>
-                    
+                        
+                </div>
+                
 
-                    
+                
 
-                    
-                    <div
-                    
-
-                        class="knowledge-concept-row"
+                     <div  class="knowledge-concept-row"
                         data-status="planned"
                         data-difficulty=""
                         data-search="Python type hints Python Foundations  ">
@@ -1549,7 +1813,7 @@
                         <span class="knowledge-concept-icon">
 
                             
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
                             
 
                         </span>
@@ -1562,28 +1826,27 @@
 
                             
 
-                                <span class="knowledge-planned">
-                                    Planned
-                                </span>
+                            <span class="knowledge-planned">
+                                Planned
+                            </span>
 
                             
 
                         </span>
 
-                    
-                    </div>
-                    
-
-                    
-
+                        
                 </div>
+                
 
-            </details>
+                
 
-            
+        </div>
 
-            <details class="knowledge-group"
-                     data-section="1">
+        </details>
+
+        
+
+            <details class="knowledge-group" data-section="1">
 
                 <summary class="knowledge-group-heading">
 
@@ -1606,11 +1869,7 @@
 
                     
 
-                    
-                    <div
-                    
-
-                        class="knowledge-concept-row"
+                     <div  class="knowledge-concept-row"
                         data-status="planned"
                         data-difficulty=""
                         data-search="Classes and objects Object-Oriented Programming  ">
@@ -1618,7 +1877,7 @@
                         <span class="knowledge-concept-icon">
 
                             
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
                             
 
                         </span>
@@ -1631,25 +1890,21 @@
 
                             
 
-                                <span class="knowledge-planned">
-                                    Planned
-                                </span>
+                            <span class="knowledge-planned">
+                                Planned
+                            </span>
 
                             
 
                         </span>
 
-                    
-                    </div>
-                    
+                        
+                </div>
+                
 
-                    
+                
 
-                    
-                    <div
-                    
-
-                        class="knowledge-concept-row"
+                     <div  class="knowledge-concept-row"
                         data-status="planned"
                         data-difficulty=""
                         data-search="Constructors and magic methods Object-Oriented Programming  ">
@@ -1657,7 +1912,7 @@
                         <span class="knowledge-concept-icon">
 
                             
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
                             
 
                         </span>
@@ -1670,25 +1925,21 @@
 
                             
 
-                                <span class="knowledge-planned">
-                                    Planned
-                                </span>
+                            <span class="knowledge-planned">
+                                Planned
+                            </span>
 
                             
 
                         </span>
 
-                    
-                    </div>
-                    
+                        
+                </div>
+                
 
-                    
+                
 
-                    
-                    <div
-                    
-
-                        class="knowledge-concept-row"
+                     <div  class="knowledge-concept-row"
                         data-status="planned"
                         data-difficulty=""
                         data-search="Encapsulation Object-Oriented Programming  ">
@@ -1696,7 +1947,7 @@
                         <span class="knowledge-concept-icon">
 
                             
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
                             
 
                         </span>
@@ -1709,25 +1960,21 @@
 
                             
 
-                                <span class="knowledge-planned">
-                                    Planned
-                                </span>
+                            <span class="knowledge-planned">
+                                Planned
+                            </span>
 
                             
 
                         </span>
 
-                    
-                    </div>
-                    
+                        
+                </div>
+                
 
-                    
+                
 
-                    
-                    <div
-                    
-
-                        class="knowledge-concept-row"
+                     <div  class="knowledge-concept-row"
                         data-status="planned"
                         data-difficulty=""
                         data-search="Inheritance and super() Object-Oriented Programming  ">
@@ -1735,7 +1982,7 @@
                         <span class="knowledge-concept-icon">
 
                             
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
                             
 
                         </span>
@@ -1748,25 +1995,21 @@
 
                             
 
-                                <span class="knowledge-planned">
-                                    Planned
-                                </span>
+                            <span class="knowledge-planned">
+                                Planned
+                            </span>
 
                             
 
                         </span>
 
-                    
-                    </div>
-                    
+                        
+                </div>
+                
 
-                    
+                
 
-                    
-                    <div
-                    
-
-                        class="knowledge-concept-row"
+                     <div  class="knowledge-concept-row"
                         data-status="planned"
                         data-difficulty=""
                         data-search="Polymorphism Object-Oriented Programming  ">
@@ -1774,7 +2017,7 @@
                         <span class="knowledge-concept-icon">
 
                             
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
                             
 
                         </span>
@@ -1787,25 +2030,21 @@
 
                             
 
-                                <span class="knowledge-planned">
-                                    Planned
-                                </span>
+                            <span class="knowledge-planned">
+                                Planned
+                            </span>
 
                             
 
                         </span>
 
-                    
-                    </div>
-                    
+                        
+                </div>
+                
 
-                    
+                
 
-                    
-                    <div
-                    
-
-                        class="knowledge-concept-row"
+                     <div  class="knowledge-concept-row"
                         data-status="planned"
                         data-difficulty=""
                         data-search="Abstract classes and interfaces Object-Oriented Programming  ">
@@ -1813,7 +2052,7 @@
                         <span class="knowledge-concept-icon">
 
                             
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
                             
 
                         </span>
@@ -1826,25 +2065,22 @@
 
                             
 
-                                <span class="knowledge-planned">
-                                    Planned
-                                </span>
+                            <span class="knowledge-planned">
+                                Planned
+                            </span>
 
                             
 
                         </span>
 
-                    
-                    </div>
-                    
+                        
+                </div>
+                
+
+                
 
                     
-
-                    
-                    <a href="composition/"
-                    
-
-                        class="knowledge-concept-row"
+                    <a href="composition/"  class="knowledge-concept-row"
                         data-status="available"
                         data-difficulty="intermediate"
                         data-search="Composition in Python Object-Oriented Programming Learn object composition in Python and how it improves flexibility, reusability and testability through practical examples. Python OOP Composition Dependency Injection">
@@ -1852,7 +2088,7 @@
                         <span class="knowledge-concept-icon">
 
                             
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 4H3a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2M3 19V6h8v13zm18 0h-8V6h8zm-7-9.5h6V11h-6zm0 2.5h6v1.5h-6zm0 2.5h6V16h-6z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 4H3a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2M3 19V6h8v13zm18 0h-8V6h8zm-7-9.5h6V11h-6zm0 2.5h6v1.5h-6zm0 2.5h6V16h-6z"/></svg>
                             
 
                         </span>
@@ -1865,33 +2101,29 @@
 
                             
 
-                                
-                                <span class="knowledge-difficulty intermediate">
-                                    Intermediate
-                                </span>
-                                
+                            
+                            <span class="knowledge-difficulty intermediate">
+                                Intermediate
+                            </span>
+                            
 
-                                <span class="knowledge-available">
-                                    Available
-                                </span>
+                            <span class="knowledge-available">
+                                Available
+                            </span>
 
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M8.59 16.58 13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M8.59 16.58 13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
 
                             
 
                         </span>
 
-                    
+                        
                     </a>
                     
 
-                    
+                
 
-                    
-                    <div
-                    
-
-                        class="knowledge-concept-row"
+                     <div  class="knowledge-concept-row"
                         data-status="planned"
                         data-difficulty=""
                         data-search="Static and class methods Object-Oriented Programming  ">
@@ -1899,7 +2131,7 @@
                         <span class="knowledge-concept-icon">
 
                             
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
                             
 
                         </span>
@@ -1912,28 +2144,27 @@
 
                             
 
-                                <span class="knowledge-planned">
-                                    Planned
-                                </span>
+                            <span class="knowledge-planned">
+                                Planned
+                            </span>
 
                             
 
                         </span>
 
-                    
-                    </div>
-                    
-
-                    
-
+                        
                 </div>
+                
 
-            </details>
+                
 
-            
+        </div>
 
-            <details class="knowledge-group"
-                     data-section="2">
+        </details>
+
+        
+
+            <details class="knowledge-group" data-section="2">
 
                 <summary class="knowledge-group-heading">
 
@@ -1956,11 +2187,7 @@
 
                     
 
-                    
-                    <div
-                    
-
-                        class="knowledge-concept-row"
+                     <div  class="knowledge-concept-row"
                         data-status="planned"
                         data-difficulty=""
                         data-search="Single Responsibility Principle Software Design Principles  ">
@@ -1968,7 +2195,7 @@
                         <span class="knowledge-concept-icon">
 
                             
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
                             
 
                         </span>
@@ -1981,25 +2208,21 @@
 
                             
 
-                                <span class="knowledge-planned">
-                                    Planned
-                                </span>
+                            <span class="knowledge-planned">
+                                Planned
+                            </span>
 
                             
 
                         </span>
 
-                    
-                    </div>
-                    
+                        
+                </div>
+                
 
-                    
+                
 
-                    
-                    <div
-                    
-
-                        class="knowledge-concept-row"
+                     <div  class="knowledge-concept-row"
                         data-status="planned"
                         data-difficulty=""
                         data-search="Open/Closed Principle Software Design Principles  ">
@@ -2007,7 +2230,7 @@
                         <span class="knowledge-concept-icon">
 
                             
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
                             
 
                         </span>
@@ -2020,25 +2243,21 @@
 
                             
 
-                                <span class="knowledge-planned">
-                                    Planned
-                                </span>
+                            <span class="knowledge-planned">
+                                Planned
+                            </span>
 
                             
 
                         </span>
 
-                    
-                    </div>
-                    
+                        
+                </div>
+                
 
-                    
+                
 
-                    
-                    <div
-                    
-
-                        class="knowledge-concept-row"
+                     <div  class="knowledge-concept-row"
                         data-status="planned"
                         data-difficulty=""
                         data-search="Liskov Substitution Principle Software Design Principles  ">
@@ -2046,7 +2265,7 @@
                         <span class="knowledge-concept-icon">
 
                             
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
                             
 
                         </span>
@@ -2059,25 +2278,21 @@
 
                             
 
-                                <span class="knowledge-planned">
-                                    Planned
-                                </span>
+                            <span class="knowledge-planned">
+                                Planned
+                            </span>
 
                             
 
                         </span>
 
-                    
-                    </div>
-                    
+                        
+                </div>
+                
 
-                    
+                
 
-                    
-                    <div
-                    
-
-                        class="knowledge-concept-row"
+                     <div  class="knowledge-concept-row"
                         data-status="planned"
                         data-difficulty=""
                         data-search="Interface Segregation Principle Software Design Principles  ">
@@ -2085,7 +2300,7 @@
                         <span class="knowledge-concept-icon">
 
                             
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
                             
 
                         </span>
@@ -2098,25 +2313,21 @@
 
                             
 
-                                <span class="knowledge-planned">
-                                    Planned
-                                </span>
+                            <span class="knowledge-planned">
+                                Planned
+                            </span>
 
                             
 
                         </span>
 
-                    
-                    </div>
-                    
+                        
+                </div>
+                
 
-                    
+                
 
-                    
-                    <div
-                    
-
-                        class="knowledge-concept-row"
+                     <div  class="knowledge-concept-row"
                         data-status="planned"
                         data-difficulty=""
                         data-search="Dependency Inversion Principle Software Design Principles  ">
@@ -2124,7 +2335,7 @@
                         <span class="knowledge-concept-icon">
 
                             
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
                             
 
                         </span>
@@ -2137,25 +2348,21 @@
 
                             
 
-                                <span class="knowledge-planned">
-                                    Planned
-                                </span>
+                            <span class="knowledge-planned">
+                                Planned
+                            </span>
 
                             
 
                         </span>
 
-                    
-                    </div>
-                    
+                        
+                </div>
+                
 
-                    
+                
 
-                    
-                    <div
-                    
-
-                        class="knowledge-concept-row"
+                     <div  class="knowledge-concept-row"
                         data-status="planned"
                         data-difficulty=""
                         data-search="Dependency Injection Software Design Principles  ">
@@ -2163,7 +2370,7 @@
                         <span class="knowledge-concept-icon">
 
                             
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
                             
 
                         </span>
@@ -2176,28 +2383,27 @@
 
                             
 
-                                <span class="knowledge-planned">
-                                    Planned
-                                </span>
+                            <span class="knowledge-planned">
+                                Planned
+                            </span>
 
                             
 
                         </span>
 
-                    
-                    </div>
-                    
-
-                    
-
+                        
                 </div>
+                
 
-            </details>
+                
 
-            
+        </div>
 
-            <details class="knowledge-group"
-                     data-section="3">
+        </details>
+
+        
+
+            <details class="knowledge-group" data-section="3">
 
                 <summary class="knowledge-group-heading">
 
@@ -2220,11 +2426,7 @@
 
                     
 
-                    
-                    <div
-                    
-
-                        class="knowledge-concept-row"
+                     <div  class="knowledge-concept-row"
                         data-status="planned"
                         data-difficulty=""
                         data-search="Factory design pattern Production Engineering  ">
@@ -2232,7 +2434,7 @@
                         <span class="knowledge-concept-icon">
 
                             
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
                             
 
                         </span>
@@ -2245,25 +2447,21 @@
 
                             
 
-                                <span class="knowledge-planned">
-                                    Planned
-                                </span>
+                            <span class="knowledge-planned">
+                                Planned
+                            </span>
 
                             
 
                         </span>
 
-                    
-                    </div>
-                    
+                        
+                </div>
+                
 
-                    
+                
 
-                    
-                    <div
-                    
-
-                        class="knowledge-concept-row"
+                     <div  class="knowledge-concept-row"
                         data-status="planned"
                         data-difficulty=""
                         data-search="Strategy design pattern Production Engineering  ">
@@ -2271,7 +2469,7 @@
                         <span class="knowledge-concept-icon">
 
                             
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
                             
 
                         </span>
@@ -2284,25 +2482,21 @@
 
                             
 
-                                <span class="knowledge-planned">
-                                    Planned
-                                </span>
+                            <span class="knowledge-planned">
+                                Planned
+                            </span>
 
                             
 
                         </span>
 
-                    
-                    </div>
-                    
+                        
+                </div>
+                
 
-                    
+                
 
-                    
-                    <div
-                    
-
-                        class="knowledge-concept-row"
+                     <div  class="knowledge-concept-row"
                         data-status="planned"
                         data-difficulty=""
                         data-search="Decorators Production Engineering  ">
@@ -2310,7 +2504,7 @@
                         <span class="knowledge-concept-icon">
 
                             
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
                             
 
                         </span>
@@ -2323,25 +2517,21 @@
 
                             
 
-                                <span class="knowledge-planned">
-                                    Planned
-                                </span>
+                            <span class="knowledge-planned">
+                                Planned
+                            </span>
 
                             
 
                         </span>
 
-                    
-                    </div>
-                    
+                        
+                </div>
+                
 
-                    
+                
 
-                    
-                    <div
-                    
-
-                        class="knowledge-concept-row"
+                     <div  class="knowledge-concept-row"
                         data-status="planned"
                         data-difficulty=""
                         data-search="Exception handling Production Engineering  ">
@@ -2349,7 +2539,7 @@
                         <span class="knowledge-concept-icon">
 
                             
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
                             
 
                         </span>
@@ -2362,25 +2552,21 @@
 
                             
 
-                                <span class="knowledge-planned">
-                                    Planned
-                                </span>
+                            <span class="knowledge-planned">
+                                Planned
+                            </span>
 
                             
 
                         </span>
 
-                    
-                    </div>
-                    
+                        
+                </div>
+                
 
-                    
+                
 
-                    
-                    <div
-                    
-
-                        class="knowledge-concept-row"
+                     <div  class="knowledge-concept-row"
                         data-status="planned"
                         data-difficulty=""
                         data-search="Unit testing and mocking Production Engineering  ">
@@ -2388,7 +2574,7 @@
                         <span class="knowledge-concept-icon">
 
                             
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
                             
 
                         </span>
@@ -2401,25 +2587,21 @@
 
                             
 
-                                <span class="knowledge-planned">
-                                    Planned
-                                </span>
+                            <span class="knowledge-planned">
+                                Planned
+                            </span>
 
                             
 
                         </span>
 
-                    
-                    </div>
-                    
+                        
+                </div>
+                
 
-                    
+                
 
-                    
-                    <div
-                    
-
-                        class="knowledge-concept-row"
+                     <div  class="knowledge-concept-row"
                         data-status="planned"
                         data-difficulty=""
                         data-search="Modular Python project architecture Production Engineering  ">
@@ -2427,7 +2609,7 @@
                         <span class="knowledge-concept-icon">
 
                             
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm0 2h7v5h5v11H6zm2 8v2h8v-2zm0 4v2h5v-2z"/></svg>
                             
 
                         </span>
@@ -2440,80 +2622,77 @@
 
                             
 
-                                <span class="knowledge-planned">
-                                    Planned
-                                </span>
+                            <span class="knowledge-planned">
+                                Planned
+                            </span>
 
                             
 
                         </span>
 
-                    
-                    </div>
-                    
-
-                    
-
+                        
                 </div>
+                
 
-            </details>
-
-            
-
-            <div class="knowledge-empty" hidden>
-                <strong>No matching concepts</strong>
-                <p>Try changing your search or filters.</p>
-            </div>
+                
 
         </div>
 
-        <!-- Module coverage -->
+        </details>
 
-        <aside class="knowledge-coverage">
+        
 
-            <h3>Module coverage</h3>
+        <div class="knowledge-empty" hidden>
+            <strong>No matching concepts</strong>
+            <p>Try changing your search or filters.</p>
+        </div>
 
-            <div class="knowledge-coverage-value">
-                4%
-            </div>
+    </div>
 
-            <progress class="knowledge-coverage-progress"
-                      value="4"
-                      max="100"
-                      aria-label="Module publication coverage">
-            </progress>
+    <!-- Module coverage -->
 
-            <p>
-                1 of
-                25 concepts published
-            </p>
+    <aside class="knowledge-coverage">
 
-            <div class="knowledge-coverage-stat">
-                <span>Available</span>
-                <strong>1</strong>
-            </div>
+        <h3>Module coverage</h3>
 
-            <div class="knowledge-coverage-stat">
-                <span>Planned</span>
-                <strong>24</strong>
-            </div>
+        <div class="knowledge-coverage-value">
+            4%
+        </div>
 
-            
+        <progress class="knowledge-coverage-progress" value="4" max="100"
+            aria-label="Module publication coverage">
+        </progress>
 
-            <hr>
+        <p>
+            1 of
+            25 concepts published
+        </p>
 
-            <span class="knowledge-latest-label">
-                Latest article
-            </span>
+        <div class="knowledge-coverage-stat">
+            <span>Available</span>
+            <strong>1</strong>
+        </div>
 
-            <a class="knowledge-latest-article"
-               href="composition/">
-                Composition in Python
-            </a>
+        <div class="knowledge-coverage-stat">
+            <span>Planned</span>
+            <strong>24</strong>
+        </div>
 
-            
+        
 
-        </aside>
+        <hr>
+
+        <span class="knowledge-latest-label">
+            Latest article
+        </span>
+
+        <a class="knowledge-latest-article" href="composition/">
+            Composition in Python
+        </a>
+
+        
+
+    </aside>
 
     </div>
 
@@ -2671,6 +2850,8 @@
         <script src="../../javascripts/article-quiz.js"></script>
       
         <script src="../../javascripts/knowledge-filter.js"></script>
+      
+        <script src="../../javascripts/career-navigation.js"></script>
       
     
   </body>
