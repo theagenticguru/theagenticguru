@@ -1,0 +1,217 @@
+{% extends "main.html" %}
+
+{% set role = config.extra.career_paths.get(page.meta.career_path) %}
+
+{% block content %}
+
+<section class="career-section career-path-detail">
+
+    <nav class="career-path-breadcrumb">
+        <a href="{{ '' | url }}">Home</a>
+        <span>/</span>
+        <a href="{{ 'roles/' | url }}">Career Paths</a>
+        <span>/</span>
+        <span>{{ role.name | e }}</span>
+    </nav>
+
+    <div class="career-path-heading">
+
+        <span class="career-icon career-role-icon">
+            {% include ".icons/" ~ role.icon ~ ".svg" %}
+        </span>
+
+        <div>
+            <h1>{{ role.name | e }}</h1>
+            <p>{{ role.description | e }}</p>
+        </div>
+
+    </div>
+
+    <div class="career-path-summary">
+
+        <span class="career-status available">
+            Available
+        </span>
+
+        <span class="career-status">
+            {{ role.total_modules }} learning modules
+        </span>
+
+        <span class="career-status">
+            Self-paced learning
+        </span>
+
+    </div>
+
+    <div class="career-path-layout">
+
+        <div class="career-roadmap">
+
+            <div class="career-roadmap-heading">
+                <h2>Learning roadmap</h2>
+                <span>Recommended sequence</span>
+            </div>
+
+            {% for module in role.modules %}
+
+            <div class="career-roadmap-item">
+
+                <span class="career-module-number{% if module.available %} available{% endif %}">
+                    {{ "%02d" | format(loop.index) }}
+                </span>
+
+                {% if module.available %}
+                <a href="{{ module.url | url }}?path={{ role.id | urlencode }}"
+                {% else %}
+                <div
+                {% endif %}
+
+                    class="career-module-card{% if module.available %} is-available{% endif %}">
+
+                    <div class="career-module-heading">
+
+                        <span class="career-module-icon">
+                            {% include ".icons/" ~ module.icon ~ ".svg" %}
+                        </span>
+
+                        <h3>{{ module.name | e }}</h3>
+
+                        <span class="career-status{% if module.available %} available{% endif %}">
+                            {{ "Available" if module.available else "Planned" }}
+                        </span>
+
+                    </div>
+
+                    <p>{{ module.description | e }}</p>
+
+                    <div class="career-module-skills">
+
+                        {% for skill in module.skills %}
+                        <span>{{ skill | e }}</span>
+                        {% endfor %}
+
+                    </div>
+
+                    {% if module.available %}
+
+                    <div class="career-module-footer">
+
+                        <span>
+                            {{ module.published_concepts }} of
+                            {{ module.total_concepts }}
+                            concepts published
+                        </span>
+
+                        <strong>Explore module →</strong>
+
+                    </div>
+
+                    {% endif %}
+
+                {% if module.available %}
+                </a>
+                {% else %}
+                </div>
+                {% endif %}
+
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+        <aside class="career-path-sidebar">
+
+            <div class="career-path-panel">
+
+                <h3>Path coverage</h3>
+
+                <div class="career-path-coverage">
+                    {{ role.available_modules }} /
+                    {{ role.total_modules }}
+                </div>
+
+                <progress class="career-path-progress"
+                          value="{{ role.coverage }}"
+                          max="100"
+                          aria-label="Available module coverage">
+                </progress>
+
+                <p>Modules with published content</p>
+
+                <hr>
+
+                <div class="career-path-stat">
+                    <span>Total modules</span>
+                    <strong>{{ role.total_modules }}</strong>
+                </div>
+
+                <div class="career-path-stat">
+                    <span>Available</span>
+                    <strong>{{ role.available_modules }}</strong>
+                </div>
+
+                <div class="career-path-stat">
+                    <span>Planned</span>
+                    <strong>{{ role.planned_modules }}</strong>
+                </div>
+
+                <div class="career-path-stat">
+                    <span>Published articles</span>
+                    <strong>{{ role.article_count }}</strong>
+                </div>
+
+                {% if role.start_module %}
+
+                <a class="career-path-button"
+                   href="{{ role.start_module.url | url }}?path={{ role.id | urlencode }}">
+                    Start learning
+                </a>
+
+                {% endif %}
+
+            </div>
+
+            <div class="career-path-panel">
+
+                <h3>Learning approach</h3>
+
+                {% for icon, label in [
+                    ("book-open-outline", "Learn concepts"),
+                    ("code-tags", "Implement code"),
+                    ("message-text-outline", "Interview preparation"),
+                    ("clipboard-check-outline", "Practice and validate")
+                ] %}
+
+                <div class="career-learning-step">
+
+                    {% include ".icons/material/" ~ icon ~ ".svg" %}
+
+                    <span>{{ label }}</span>
+
+                </div>
+
+                {% endfor %}
+
+            </div>
+
+            <div class="career-path-panel">
+
+                <h3>Interview preparation</h3>
+
+                <p>Prepare alongside your learning roadmap.</p>
+
+                <a class="career-path-link"
+                   href="{{ 'interview/' | url }}">
+                    Browse questions →
+                </a>
+
+            </div>
+
+        </aside>
+
+    </div>
+
+</section>
+
+{% endblock %}

@@ -1,0 +1,82 @@
+ai-engineer:
+  name: AI Engineer
+  icon: material/brain
+  description: Python, APIs, LLMs, RAG and production AI systems.
+  path: roles/ai-engineer
+  enabled: true
+
+  modules:
+    - domain: python
+      skills:
+        - Python
+        - OOP
+        - Design Patterns
+
+    - domain: backend
+      skills:
+        - HTTP
+        - REST
+        - FastAPI
+
+    - domain: machine-learning
+      skills:
+        - ML Foundations
+        - Evaluation
+
+    - domain: llm-engineering
+      skills:
+        - LLMs
+        - Prompting
+        - Inference
+
+    - domain: rag-engineering
+      skills:
+        - Embeddings
+        - Vector Search
+        - Retrieval
+
+    - domain: agentic-ai
+      skills:
+        - Agents
+        - Tools
+        - Orchestration
+
+
+agentic-ai-engineer:
+  name: Agentic AI Engineer
+  icon: material/robot-outline
+  description: Agent architectures, tools, orchestration and workflows.
+  path: roles/agentic-ai-engineer
+  enabled: false
+
+
+machine-learning-engineer:
+  name: Machine Learning Engineer
+  icon: material/chart-bell-curve
+  description: Model training, deployment, evaluation and MLOps.
+  path: roles/machine-learning-engineer
+  enabled: false
+
+
+data-scientist:
+  name: Data Scientist
+  icon: material/chart-line
+  description: Statistics, data analysis, machine learning and experimentation.
+  path: roles/data-scientist
+  enabled: false
+
+
+ai-solution-architect:
+  name: AI Solution Architect
+  icon: material/sitemap
+  description: Scalable, secure and reliable AI architecture.
+  path: roles/ai-solution-architect
+  enabled: false
+
+
+llmops-engineer:
+  name: LLMOps Engineer
+  icon: material/server
+  description: AI infrastructure, monitoring, deployment and operations.
+  path: roles/llmops-engineer
+  enabled: false

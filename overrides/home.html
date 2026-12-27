@@ -1,0 +1,87 @@
+{% extends "main.html" %}
+
+{% from "partials/career-role-card.html" import career_card with context %}
+
+{% block content %}
+
+<!-- Existing homepage hero -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>
+            Build the skills.<br>
+            Master the interview.
+        </h1>
+
+        <p>
+            Structured learning paths, practical engineering
+            concepts and interview preparation for AI professionals.
+        </p>
+
+        {% set ai_role = config.extra.career_paths.get("ai-engineer") %}
+
+        {% if ai_role and ai_role.available %}
+
+        <a href="{{ ai_role.url | url }}"
+           class="hero-button">
+
+            Explore AI Engineer
+
+        </a>
+
+        {% endif %}
+
+        <a href="{{ 'interview/' | url }}"
+           class="hero-button secondary">
+
+            Interview Preparation
+
+        </a>
+
+    </div>
+
+    <div class="hero-visual">
+
+        <img src="{{ 'assets/brand/hero-illustration.png' | url }}"
+             alt="AI engineering and continuous learning">
+
+    </div>
+
+</section>
+
+
+<!-- Dynamic career cards -->
+
+<section class="career-section">
+
+    <div class="career-section-header">
+
+        <div>
+
+            <h2>Choose your career path</h2>
+
+            <p>Learn in a sequence designed around your target role.</p>
+
+        </div>
+
+        <a href="{{ 'roles/' | url }}">
+            View all career paths
+        </a>
+
+    </div>
+
+    <div class="career-grid career-role-grid">
+
+        {% for role in config.extra.career_paths.values() %}
+
+            {{ career_card(role) }}
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+{% endblock %}

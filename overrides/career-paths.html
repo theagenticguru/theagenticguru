@@ -1,0 +1,28 @@
+{% extends "main.html" %}
+
+{% from "partials/career-role-card.html" import career_card with context %}
+
+{% block content %}
+
+<section class="career-section career-path-library">
+
+    <h1>Career paths</h1>
+
+    <p class="career-path-description">
+        Structured learning roadmaps designed around
+        your target engineering role.
+    </p>
+
+    <div class="career-grid career-role-grid">
+
+        {% for role in config.extra.career_paths.values() %}
+
+            {{ career_card(role) }}
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+{% endblock %}

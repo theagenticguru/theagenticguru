@@ -2,16 +2,56 @@
 
 {% set domain = config.extra.knowledge_domains.get(page.meta.knowledge_domain) %}
 {% set difficulties = config.extra.difficulty_registry %}
+{% set context = namespace(paths=[]) %}
+
+{% for role in config.extra.career_paths.values() %}
+
+{% if role.available and domain.id in (role.modules | map(attribute="id") | list) %}
+
+{% set context.paths = context.paths + [role] %}
+
+{% endif %}
+
+{% endfor %}
 
 {% block content %}
 
 <section class="career-section knowledge-domain">
 
-    <nav class="knowledge-breadcrumb">
+    <!-- Default Knowledge Library breadcrumb -->
+
+    <nav class="knowledge-breadcrumb" data-knowledge-default aria-label="Breadcrumb">
+
         <a href="{{ 'learn/' | url }}">Knowledge</a>
         <span>/</span>
-        <span>{{ domain.name }}</span>
+        <span>{{ domain.name | e }}</span>
+
     </nav>
+
+
+    <!-- Contextual career breadcrumbs -->
+
+    {% for role in context.paths %}
+
+    <nav class="knowledge-breadcrumb" data-career-context="{{ role.id | e }}" aria-label="Breadcrumb" hidden>
+
+        <a href="{{ 'roles/' | url }}">
+            Career Paths
+        </a>
+
+        <span>/</span>
+
+        <a href="{{ role.url | url }}">
+            {{ role.name | e }}
+        </a>
+
+        <span>/</span>
+
+        <span>{{ domain.name | e }}</span>
+
+    </nav>
+
+    {% endfor %}
 
     <h1>{{ domain.name }}</h1>
 
@@ -31,12 +71,130 @@
         </span>
 
         {% if page.meta.knowledge_domain == "python" %}
-        <span class="knowledge-badge">
+
+        <span class="knowledge-badge" data-knowledge-default>
             AI Engineer path
         </span>
+
         {% endif %}
 
+
+        {% for role in context.paths %}
+
+        {% for module in role.modules %}
+
+        {% if module.id == domain.id %}
+
+        <span class="knowledge-badge" data-career-context="{{ role.id | e }}" hidden>
+
+            Module {{ loop.index }} of {{ role.total_modules }}
+
+        </span>
+
+        {% endif %}
+
+        {% endfor %}
+
+        {% endfor %}
+
     </div>
+
+    <!-- Contextual module navigation -->
+
+    {% for role in context.paths %}
+
+    <div class="knowledge-context-actions" data-career-context="{{ role.id | e }}" hidden>
+
+        <!-- Back to career path -->
+
+        <div>
+
+            <a class="knowledge-back-button" href="{{ role.url | url }}">
+
+                {% include ".icons/material/arrow-left.svg" %}
+
+                Back to {{ role.name | e }}
+
+            </a>
+
+        </div>
+
+
+        <!-- Switch module dropdown -->
+
+        <details class="knowledge-module-switch">
+
+            <summary>
+
+                <span class="knowledge-switch-icon">
+                    {% include ".icons/material/view-list-outline.svg" %}
+                </span>
+
+                <span>Switch module</span>
+
+            </summary>
+
+            <div class="knowledge-switch-options">
+
+                {% for module in role.modules %}
+
+                {% if module.id == domain.id %}
+
+                <span class="knowledge-switch-option is-current" aria-current="page">
+
+                    {% elif module.available %}
+
+                    <a class="knowledge-switch-option" href="{{ module.url | url }}?path={{ role.id | urlencode }}">
+
+                        {% else %}
+
+                        <span class="knowledge-switch-option is-planned" aria-disabled="true">
+
+                            {% endif %}
+
+                            <span class="knowledge-switch-option-icon">
+
+                                {% include ".icons/" ~ module.icon ~ ".svg" %}
+
+                            </span>
+
+                            <span class="knowledge-switch-option-title">
+                                {{ module.name | e }}
+                            </span>
+
+                            {% if module.id == domain.id %}
+
+                            {% include ".icons/material/check-circle-outline.svg" %}
+
+                            {% elif not module.available %}
+
+                            <small>Planned</small>
+
+                            {% else %}
+
+                            {% include ".icons/material/chevron-right.svg" %}
+
+                            {% endif %}
+
+                            {% if module.available and module.id != domain.id %}
+
+                    </a>
+
+                    {% else %}
+
+                </span>
+
+                {% endif %}
+
+                {% endfor %}
+
+            </div>
+
+        </details>
+
+    </div>
+
+    {% endfor %}
 
     <div class="knowledge-domain-layout">
 
@@ -45,9 +203,7 @@
             <div class="knowledge-concepts-heading">
                 <h2>Learning concepts</h2>
 
-                <span class="knowledge-result-count"
-                      role="status"
-                      aria-live="polite">
+                <span class="knowledge-result-count" role="status" aria-live="polite">
                 </span>
             </div>
 
@@ -57,13 +213,10 @@
 
                 <div class="knowledge-filter-row">
 
-                    <input type="search"
-                           id="knowledge-search"
-                           placeholder="Search concepts..."
-                           aria-label="Search concepts">
+                    <input type="search" id="knowledge-search" placeholder="Search concepts..."
+                        aria-label="Search concepts">
 
-                    <select id="knowledge-section"
-                            aria-label="Filter by section">
+                    <select id="knowledge-section" aria-label="Filter by section">
 
                         <option value="">All sections</option>
 
@@ -75,8 +228,7 @@
 
                     </select>
 
-                    <select id="knowledge-difficulty"
-                            aria-label="Filter by difficulty">
+                    <select id="knowledge-difficulty" aria-label="Filter by difficulty">
 
                         <option value="">All levels</option>
 
@@ -92,16 +244,12 @@
 
                 <div class="knowledge-status-filters">
 
-                    <button type="button"
-                            data-status-filter=""
-                            aria-pressed="true">
+                    <button type="button" data-status-filter="" aria-pressed="true">
                         All
                         <span data-status-count></span>
                     </button>
 
-                    <button type="button"
-                            data-status-filter="available"
-                            aria-pressed="false">
+                    <button type="button" data-status-filter="available" aria-pressed="false">
 
                         {% include ".icons/material/check-circle-outline.svg" %}
 
@@ -109,9 +257,7 @@
                         <span data-status-count></span>
                     </button>
 
-                    <button type="button"
-                            data-status-filter="planned"
-                            aria-pressed="false">
+                    <button type="button" data-status-filter="planned" aria-pressed="false">
 
                         {% include ".icons/material/clock-outline.svg" %}
 
@@ -119,9 +265,7 @@
                         <span data-status-count></span>
                     </button>
 
-                    <button type="button"
-                            class="knowledge-reset"
-                            hidden>
+                    <button type="button" class="knowledge-reset" hidden>
                         Reset
                     </button>
 
@@ -133,8 +277,7 @@
 
             {% for group in domain.groups %}
 
-            <details class="knowledge-group"
-                     data-section="{{ loop.index0 }}">
+            <details class="knowledge-group" data-section="{{ loop.index0 }}">
 
                 <summary class="knowledge-group-heading">
 
@@ -158,12 +301,7 @@
                     {% for row in group.rows %}
 
                     {% if row.available %}
-                    <a href="{{ row.url | url }}"
-                    {% else %}
-                    <div
-                    {% endif %}
-
-                        class="knowledge-concept-row"
+                    <a href="{{ row.url | url }}" {% else %} <div {% endif %} class="knowledge-concept-row"
                         data-status="{{ 'available' if row.available else 'planned' }}"
                         data-difficulty="{{ row.difficulty | default('', true) }}"
                         data-search="{{ row.title | e }} {{ group.name | e }} {{ row.description | default('', true) | e }} {{ row.tags | default([], true) | join(' ') | e }}">
@@ -171,9 +309,9 @@
                         <span class="knowledge-concept-icon">
 
                             {% if row.available %}
-                                {% include ".icons/material/book-open-outline.svg" %}
+                            {% include ".icons/material/book-open-outline.svg" %}
                             {% else %}
-                                {% include ".icons/material/file-document-outline.svg" %}
+                            {% include ".icons/material/file-document-outline.svg" %}
                             {% endif %}
 
                         </span>
@@ -186,96 +324,93 @@
 
                             {% if row.available %}
 
-                                {% if row.difficulty in difficulties %}
-                                <span class="knowledge-difficulty {{ row.difficulty }}">
-                                    {{ difficulties[row.difficulty].name }}
-                                </span>
-                                {% endif %}
+                            {% if row.difficulty in difficulties %}
+                            <span class="knowledge-difficulty {{ row.difficulty }}">
+                                {{ difficulties[row.difficulty].name }}
+                            </span>
+                            {% endif %}
 
-                                <span class="knowledge-available">
-                                    Available
-                                </span>
+                            <span class="knowledge-available">
+                                Available
+                            </span>
 
-                                {% include ".icons/material/chevron-right.svg" %}
+                            {% include ".icons/material/chevron-right.svg" %}
 
                             {% else %}
 
-                                <span class="knowledge-planned">
-                                    Planned
-                                </span>
+                            <span class="knowledge-planned">
+                                Planned
+                            </span>
 
                             {% endif %}
 
                         </span>
 
-                    {% if row.available %}
+                        {% if row.available %}
                     </a>
                     {% else %}
-                    </div>
-                    {% endif %}
-
-                    {% endfor %}
-
                 </div>
+                {% endif %}
 
-            </details>
-
-            {% endfor %}
-
-            <div class="knowledge-empty" hidden>
-                <strong>No matching concepts</strong>
-                <p>Try changing your search or filters.</p>
-            </div>
+                {% endfor %}
 
         </div>
 
-        <!-- Module coverage -->
+        </details>
 
-        <aside class="knowledge-coverage">
+        {% endfor %}
 
-            <h3>Module coverage</h3>
+        <div class="knowledge-empty" hidden>
+            <strong>No matching concepts</strong>
+            <p>Try changing your search or filters.</p>
+        </div>
 
-            <div class="knowledge-coverage-value">
-                {{ domain.coverage }}%
-            </div>
+    </div>
 
-            <progress class="knowledge-coverage-progress"
-                      value="{{ domain.coverage }}"
-                      max="100"
-                      aria-label="Module publication coverage">
-            </progress>
+    <!-- Module coverage -->
 
-            <p>
-                {{ domain.published_concepts }} of
-                {{ domain.total_concepts }} concepts published
-            </p>
+    <aside class="knowledge-coverage">
 
-            <div class="knowledge-coverage-stat">
-                <span>Available</span>
-                <strong>{{ domain.published_concepts }}</strong>
-            </div>
+        <h3>Module coverage</h3>
 
-            <div class="knowledge-coverage-stat">
-                <span>Planned</span>
-                <strong>{{ domain.planned_concepts }}</strong>
-            </div>
+        <div class="knowledge-coverage-value">
+            {{ domain.coverage }}%
+        </div>
 
-            {% if domain.latest_article %}
+        <progress class="knowledge-coverage-progress" value="{{ domain.coverage }}" max="100"
+            aria-label="Module publication coverage">
+        </progress>
 
-            <hr>
+        <p>
+            {{ domain.published_concepts }} of
+            {{ domain.total_concepts }} concepts published
+        </p>
 
-            <span class="knowledge-latest-label">
-                Latest article
-            </span>
+        <div class="knowledge-coverage-stat">
+            <span>Available</span>
+            <strong>{{ domain.published_concepts }}</strong>
+        </div>
 
-            <a class="knowledge-latest-article"
-               href="{{ domain.latest_article.url | url }}">
-                {{ domain.latest_article.title }}
-            </a>
+        <div class="knowledge-coverage-stat">
+            <span>Planned</span>
+            <strong>{{ domain.planned_concepts }}</strong>
+        </div>
 
-            {% endif %}
+        {% if domain.latest_article %}
 
-        </aside>
+        <hr>
+
+        <span class="knowledge-latest-label">
+            Latest article
+        </span>
+
+        <a class="knowledge-latest-article" href="{{ domain.latest_article.url | url }}">
+            {{ domain.latest_article.title }}
+        </a>
+
+        {% endif %}
+
+    </aside>
 
     </div>
 

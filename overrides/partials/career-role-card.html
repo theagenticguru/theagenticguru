@@ -1,0 +1,51 @@
+{% macro career_card(role) %}
+
+    {% if role.available %}
+    <a href="{{ role.url | url }}"
+       class="career-card is-available">
+    {% else %}
+    <div class="career-card">
+    {% endif %}
+
+        <div class="career-card-top">
+
+            <span class="career-icon career-role-icon"
+                  aria-hidden="true">
+
+                {% include ".icons/" ~ role.icon ~ ".svg" %}
+
+            </span>
+
+            <span class="career-status{% if role.available %} available{% endif %}">
+
+                {{ "Available" if role.available else "Planned" }}
+
+            </span>
+
+        </div>
+
+        <h3>{{ role.name | e }}</h3>
+
+        <p>{{ role.description | e }}</p>
+
+        {% if role.available %}
+
+        <span class="career-action">
+            Explore learning path →
+        </span>
+
+        {% else %}
+
+        <span class="career-action">
+            Curriculum in development
+        </span>
+
+        {% endif %}
+
+    {% if role.available %}
+    </a>
+    {% else %}
+    </div>
+    {% endif %}
+
+{% endmacro %}
