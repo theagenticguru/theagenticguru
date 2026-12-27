@@ -5,6 +5,7 @@ documented in this file.
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-26
 ### Added
 - Article discussions and comments powered by Giscus and GitHub Discussions.
 - GitHub authentication and article reactions.
