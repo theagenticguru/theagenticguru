@@ -154,7 +154,48 @@
                         </div>
                     </div>
                 </div>
+                <!-- Cloudflare Turnstile verification -->
 
+                <div style="padding: 8px 0;">
+
+                    <div class="sib-captcha sib-form-block">
+
+                        <div class="form__entry entry_block">
+
+                            <div class="form__label-row">
+
+                                <script>
+                                    function handleCaptchaResponse() {
+                                        var event = new Event('captchaChange');
+
+                                        document.getElementById('sib-captcha')
+                                            .dispatchEvent(event);
+
+                                        window.grecaptcha = window.turnstile;
+                                    }
+                                </script>
+
+                                <div class="cf-turnstile g-recaptcha" data-sitekey="0x4AAAAAAHKIQI5I3-fSEdY7"
+                                    id="sib-captcha" data-callback="handleCaptchaResponse" data-language="en">
+                                </div>
+
+                            </div>
+
+                            <div id="sib-field-3e67c755bb32b29c51aa9485b6108d40-5-error"
+                                class="entry__error entry__error--primary" style="font-family:Helvetica, sans-serif;
+                        font-size:16px;
+                        text-align:left;
+                        color:#661d1d;
+                        background-color:#ffeded;
+                        border-color:#ff4949;
+                        border-radius:3px;">
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
                 <!-- Subscribe button -->
                 <div style="padding: 8px 0;">
 
@@ -235,10 +276,10 @@
     window.LOCALE = 'en';
 
     window.EMAIL_INVALID_MESSAGE =
-    "Please enter a valid email address.";
+        "Please enter a valid email address.";
 
     window.SMS_INVALID_MESSAGE =
-    "Please enter a valid phone number.";
+        "Please enter a valid phone number.";
 
     window.REQUIRED_ERROR_MESSAGE =
         "This field is required.";
@@ -272,3 +313,10 @@
 </script>
 
 <!-- End Brevo Form -->
+
+<!-- Cloudflare Turnstile JavaScript -->
+
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js"
+        async
+        defer>
+</script>

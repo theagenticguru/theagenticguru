@@ -5,6 +5,24 @@ documented in this file.
 
 ## [Unreleased]
 
+### Added
+- Introduced a dedicated newsletter subscription landing page with responsive design and light and dark theme support.
+- Integrated Brevo for newsletter subscription managementm and double opt-in email verification.
+- Configured an authenticated newsletter sender using the theagenticguru.com domain.
+- Added a branded double opt-in confirmation email template.
+- Added a dedicated subscription confirmation page with navigation to the Knowledge Library and Career Paths.
+- Integrated Cloudflare Turnstile for protection against automated submissions and spam.
+- Added newsletter discovery through the main website navigation.
+
+### Changed
+
+- Enhanced subscription form validation with user-friendly error and success messages.
+- Updated the Privacy Policy to disclose newsletter data processing, consent management, and spam protection.
+
+### Removed
+
+- Removed unused test directory placeholders andtemporary newsletter prototype files.
+
 ## [1.0.0] - 2026-12-26
 ### Added
 - Article discussions and comments powered by Giscus and GitHub Discussions.

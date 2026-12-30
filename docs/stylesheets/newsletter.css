@@ -407,3 +407,125 @@
     padding: 0.4rem 0.6rem;
     border-radius: 4px !important;
 }
+
+/* ========================================
+   Newsletter confirmation page
+   ======================================== */
+
+.newsletter-confirmed {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 2.5rem;
+  text-align: center;
+  background: var(--newsletter-card);
+  border: 1px solid var(--newsletter-border);
+  border-radius: 16px;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.06);
+}
+
+.newsletter-confirmed-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 1.5rem;
+  border-radius: 50%;
+  background: #e6f5ee;
+  color: #21865d;
+}
+
+.newsletter-confirmed-icon svg {
+  width: 44px;
+  height: 44px;
+  fill: currentColor;
+}
+
+.newsletter-confirmed h1 {
+  margin: 0 0 0.75rem;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--newsletter-heading) !important;
+}
+
+.newsletter-confirmed-welcome {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--newsletter-heading);
+}
+
+.newsletter-confirmed-description {
+  font-size: 0.8rem;
+  line-height: 1.7;
+  color: var(--newsletter-text);
+}
+
+.newsletter-confirmed-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin: 1.5rem 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--newsletter-border);
+}
+
+.newsletter-confirmed-primary,
+.newsletter-confirmed-secondary {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none !important;
+}
+
+.newsletter-confirmed-primary {
+  background: #087e82;
+  color: #ffffff !important;
+}
+
+.newsletter-confirmed-primary:hover {
+  background: #066568;
+}
+
+.newsletter-confirmed-primary svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+.newsletter-confirmed-secondary {
+  border: 1px solid var(--newsletter-accent);
+  color: var(--newsletter-accent) !important;
+}
+
+.newsletter-confirmed-secondary:hover {
+  background: var(--newsletter-bg);
+}
+
+[data-md-color-scheme="slate"] .newsletter-confirmed-icon {
+  background: #1b4537;
+  color: #81d8b0;
+}
+
+@media (max-width: 600px) {
+  .newsletter-confirmed {
+    padding: 1.5rem;
+  }
+}
+
+/* Newsletter CAPTCHA integration */
+
+.newsletter-subscription .sib-captcha {
+    margin: 0;
+    padding: 0 !important;
+    text-align: left;
+}
+
+.newsletter-subscription .cf-turnstile {
+    margin: 0.4rem 0;
+    max-width: 100%;
+}
