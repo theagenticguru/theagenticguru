@@ -1,0 +1,14 @@
+{% extends "main.html" %}
+
+{% block extrahead %}
+  {{ super() }}
+  {% include "partials/newsletter-head.html" %}
+  <link rel="stylesheet"
+        href="{{ 'stylesheets/newsletter.css' | url }}">
+{% endblock %}
+
+{% block content %}
+  <section class="newsletter-page">
+    {% include "partials/newsletter-form.html" %}
+  </section>
+{% endblock %}
