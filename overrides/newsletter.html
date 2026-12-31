@@ -1,0 +1,75 @@
+{% extends "main.html" %}
+
+{% block extrahead %}
+  {{ super() }}
+  {% include "partials/newsletter-head.html" %}
+  <link rel="stylesheet"
+        href="{{ 'stylesheets/newsletter.css' | url }}">
+{% endblock %}
+
+{% block content %}
+<section class="newsletter-page">
+  <div class="newsletter-layout">
+
+    <div class="newsletter-editorial">
+
+      <div class="newsletter-eyebrow">
+        {% include ".icons/material/email-outline.svg" %}
+        <span>TheAgenticGuru Newsletter</span>
+      </div>
+
+      <h1>
+        Stay ahead in
+        <span>AI Engineering.</span>
+      </h1>
+
+      <p class="newsletter-description">
+        Deepen your engineering knowledge with practical
+        insights, hands-on learning and thoughtfully
+        crafted technical articles.
+      </p>
+
+      <div class="newsletter-benefits">
+
+        <div class="newsletter-benefit">
+          {% include ".icons/material/book-open-variant.svg" %}
+          <span>In-depth technical articles</span>
+        </div>
+
+        <div class="newsletter-benefit">
+          {% include ".icons/material/code-braces.svg" %}
+          <span>Hands-on engineering tutorials</span>
+        </div>
+
+        <div class="newsletter-benefit">
+          {% include ".icons/material/clipboard-check-outline.svg" %}
+          <span>Technical interview preparation</span>
+        </div>
+
+      </div>
+
+      <div class="newsletter-mission">
+        Open knowledge. Continuous learning.
+      </div>
+
+    </div>
+
+    <div class="newsletter-subscription">
+
+      <div class="newsletter-icon" aria-hidden="true">
+        {% include ".icons/material/email-outline.svg" %}
+      </div>
+
+      <h2>Subscribe for free</h2>
+
+      <p class="newsletter-subtitle">
+        Get the latest learning resources in your inbox.
+      </p>
+
+      {% include "partials/newsletter-form.html" %}
+
+    </div>
+
+  </div>
+</section>
+{% endblock %}

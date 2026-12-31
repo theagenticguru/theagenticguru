@@ -1,0 +1,53 @@
+{% extends "main.html" %}
+
+{% block extrahead %}
+{{ super() }}
+
+<meta name="robots" content="noindex">
+
+<link rel="stylesheet" href="{{ 'stylesheets/newsletter.css' | url }}">
+{% endblock %}
+
+{% block content %}
+
+<section class="newsletter-page">
+
+    <div class="newsletter-confirmed">
+
+        <div class="newsletter-confirmed-icon" aria-hidden="true">
+            {% include ".icons/material/check-circle-outline.svg" %}
+        </div>
+
+        <h1>You're subscribed!</h1>
+
+        <p class="newsletter-confirmed-welcome">
+            Welcome to TheAgenticGuru.
+        </p>
+
+        <p class="newsletter-confirmed-description">
+            Look forward to technical articles, practical tutorials
+            and interview preparation resources in your inbox.
+        </p>
+
+        <div class="newsletter-confirmed-actions">
+
+            <a class="newsletter-confirmed-primary" href="/learn/">
+                Explore Knowledge Library
+                {% include ".icons/material/arrow-right.svg" %}
+            </a>
+
+            <a class="newsletter-confirmed-secondary" href="/roles/">
+                Explore Career Paths
+            </a>
+
+        </div>
+
+        <p class="newsletter-note">
+            Free to subscribe. Unsubscribe anytime.
+        </p>
+
+    </div>
+
+</section>
+
+{% endblock %}

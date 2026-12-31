@@ -19,6 +19,7 @@ nav:
           - interview/questions/index.md
           - "interview/questions/QL-*.md"
 
+  - Newsletter: newsletter/index.md
+
   - About: welcome/author.md
   - Contribute: contribute/index.md
-
