@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="486" viewBox="0 0 740 300" role="img" aria-labelledby="title desc">
+  <title id="title">Loosely coupled architecture using dependency injection</title>
+  <desc id="desc">The main function creates simulated OpenAI and Claude clients and injects one selected client into TicketService. Both implementations conform to BaseLLM; TicketService depends on that abstraction. Solid arrows indicate creation, injection and dependency. Dashed arrows indicate implementation of the shared contract.</desc>
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 3.5 L0 7 Z" fill="#087F83"/></marker></defs>
+  <rect width="740" height="300" rx="9" fill="#FFFFFF"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle">
+    <rect x="270" y="10" width="200" height="43" rx="5" fill="#103E44"/>
+    <text x="370" y="29" fill="#FFFFFF" font-size="14" font-weight="700">main()</text>
+    <text x="370" y="45" fill="#B7E3DF" font-size="11">Dependency Assembly</text>
+    <rect x="18" y="126" width="208" height="47" rx="5" fill="#E9F3F3" stroke="#87B7B6"/>
+    <rect x="266" y="126" width="208" height="47" rx="5" fill="#E9F3F3" stroke="#87B7B6"/>
+    <rect x="514" y="126" width="208" height="47" rx="5" fill="#D8EDE9" stroke="#87B7B6"/>
+    <text x="122" y="154" fill="#103E44" font-weight="600">SimulatedOpenAILLM</text>
+    <text x="370" y="154" fill="#103E44" font-weight="600">SimulatedClaudeLLM</text>
+    <text x="618" y="154" fill="#103E44" font-weight="600">TicketService</text>
+    <rect x="266" y="242" width="208" height="42" rx="5" fill="#E4F4E9" stroke="#70B98D"/>
+    <text x="370" y="259" fill="#103E44" font-weight="700">BaseLLM</text>
+    <text x="370" y="274" fill="#276348" font-family="Menlo, Consolas, monospace" font-size="10">generate(prompt)</text>
+    <g fill="none" stroke="#087F83" stroke-width="1.75" marker-end="url(#arrow)">
+      <path d="M320 53 V82 H122 V125"/>
+      <path d="M370 53 V125"/>
+      <path d="M420 53 V82 H618 V125"/>
+      <path d="M122 173 V218 H310 V241" stroke-dasharray="5 4"/>
+      <path d="M370 173 V241" stroke-dasharray="5 4"/>
+      <path d="M618 173 V218 H430 V241"/>
+    </g>
+    <g fill="#087F83" font-size="12">
+      <text x="190" y="75">Creates</text>
+      <text x="397" y="94" text-anchor="start">Creates</text>
+      <text x="558" y="75">Injects selected client</text>
+      <text x="206" y="210">Implements</text>
+      <text x="376" y="195" text-anchor="start" font-size="10">Implements</text>
+      <text x="524" y="210">Depends on</text>
+    </g>
+  </g>
+</svg>

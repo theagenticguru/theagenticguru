@@ -19,6 +19,10 @@ documented in this file.
 - Added automated validation for duplicate IDs, duplicate paths, invalid identifiers, unregistered articles and metadata inconsistencies.
 - Integrated article registry validation into development and production MkDocs builds.
 - Added article ID badges to educational article headers.
+- Published ARTICLE-2: Dependency Injection in Python — Build a Testable LLM Client.
+- Added architecture diagrams demonstrating tight coupling, dependency injection, and isolated unit testing.
+- Added hands-on tutorial instructions and source code repository links.
+- Added tab-aware article table of contents.
 
 ### Changed
 
@@ -26,10 +30,19 @@ documented in this file.
 - Updated the Privacy Policy to disclose newsletter data processing, consent management, and spam protection.
 - Adopted a hybrid article metadata architecture with centralized identity management and article-specific Markdown front matter.
 - Registered the existing Composition in Python article as ARTICLE-1.
+- Redesigned article pages with a three-panel layout.
+- Improved article navigation tabs with clearly identifiable interactive buttons.
+- Enhanced section heading styling and table of contents readability.
+- Improved active article highlighting in the navigation sidebar.
 
 ### Removed
 
 - Removed unused test directory placeholders andtemporary newsletter prototype files.
+
+### Fixed
+
+- Resolved table of contents links pointing to inactive article tabs.
+- Corrected inconsistent navigation item alignment when selecting articles.
 
 ## [1.0.0] - 2026-12-26
 ### Added

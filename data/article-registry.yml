@@ -3,3 +3,7 @@ articles:
   - article_id: ARTICLE-1
     path: learn/python/composition.md
     status: published
+
+  - article_id: ARTICLE-2
+    path: learn/python/dependency-injection.md
+    status: published
