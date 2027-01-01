@@ -13,11 +13,19 @@ documented in this file.
 - Added a dedicated subscription confirmation page with navigation to the Knowledge Library and Career Paths.
 - Integrated Cloudflare Turnstile for protection against automated submissions and spam.
 - Added newsletter discovery through the main website navigation.
+- Introduced a centralized article registry for managing unique article identifiers and lifecycle states.
+- Established a standardized, sequential ARTICLE-{sequence} identifier convention.
+- Added a utility for generating the next available article ID.
+- Added automated validation for duplicate IDs, duplicate paths, invalid identifiers, unregistered articles and metadata inconsistencies.
+- Integrated article registry validation into development and production MkDocs builds.
+- Added article ID badges to educational article headers.
 
 ### Changed
 
 - Enhanced subscription form validation with user-friendly error and success messages.
 - Updated the Privacy Policy to disclose newsletter data processing, consent management, and spam protection.
+- Adopted a hybrid article metadata architecture with centralized identity management and article-specific Markdown front matter.
+- Registered the existing Composition in Python article as ARTICLE-1.
 
 ### Removed
 

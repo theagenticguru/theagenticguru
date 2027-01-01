@@ -128,6 +128,7 @@ hooks:
   - hooks/interview_questions.py
   - hooks/knowledge_library.py
   - hooks/career_paths.py
+  - hooks/article_registry.py
 
 extra_javascript:
   - javascripts/article-table.js

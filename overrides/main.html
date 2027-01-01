@@ -52,6 +52,12 @@
 
     <div class="article-header-badges">
 
+      {% if page.meta.article_id %}
+      <span class="article-header-badge" title="Article ID">
+        {{ page.meta.article_id | e }}
+      </span>
+      {% endif %}
+
       {% if topic %}
       <span class="article-header-badge">
         {{ topic.name | e }}

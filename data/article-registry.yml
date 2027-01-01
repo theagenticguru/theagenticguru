@@ -1,0 +1,5 @@
+articles:
+
+  - article_id: ARTICLE-1
+    path: learn/python/composition.md
+    status: published
