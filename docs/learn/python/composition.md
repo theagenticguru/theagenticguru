@@ -1,4 +1,5 @@
 ---
+article_id: ARTICLE-1
 title: "Composition in Python"
 description: "Learn object composition in Python and how it improves flexibility, reusability and testability through practical examples."
 authors:
@@ -6,6 +7,8 @@ authors:
 date: 2026-12-23
 difficulty: intermediate
 topic_id: python
+section_id: oop
+concept_id: composition
 tags:
   - Python
   - OOP
