@@ -136,3 +136,4 @@ extra_javascript:
   - javascripts/article-quiz.js
   - javascripts/knowledge-filter.js
   - javascripts/career-navigation.js
+  - javascripts/article-toc.js

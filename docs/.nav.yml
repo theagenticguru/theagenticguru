@@ -12,6 +12,7 @@ nav:
       - Python Engineering:
           - learn/python/index.md
           - Composition: learn/python/composition.md
+          - Dependency Injection: learn/python/dependency-injection.md
 
   - Interview Prep:
       - Overview: interview/index.md
